@@ -1,778 +1,1602 @@
 <!DOCTYPE html>
-<html lang="kn">
+<html lang="mr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SmartGuruji FLN Kannada Maths Action Plan Generator (Classes 4 to 10)</title>
-<style>
-/* =========================================================
-   FLN MATHS Action Plan Generator (4-10)
-   Isolated Namespace: sgkmath26-
-   GitHub Pages & Blogger Compatible | Zero External Libraries
-   ========================================================= */
-body {
-  margin: 0;
-  padding: 0;
-  background: #f1f5f9;
-}
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>इयत्ता 7 वी विज्ञान - संकलित मूल्यमापन (SA-2) प्रश्नपत्रिका जनरेटर | SmartGuruji</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    /* ============================================================
+       SCOPED STYLES — GITHUB PAGES & WEBSITE EMBEDDING READY
+       Root ID: #sg_sa2_sci7_root | Prefix: .sg_sa2_
+       ============================================================ */
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #f1f5f9;
+      color: #1e293b;
+      font-family: 'Noto Sans Devanagari', 'Segoe UI', Roboto, sans-serif;
+    }
 
-#sgkmath26-root {
-  --sgkm-navy: #0f172a;
-  --sgkm-primary: #0f766e;
-  --sgkm-accent: #0284c7;
-  --sgkm-green: #15803d;
-  --sgkm-bg: #f8fafc;
-  --sgkm-card: #ffffff;
-  --sgkm-text: #1e293b;
-  --sgkm-muted: #475569;
-  --sgkm-border: #cbd5e1;
-  font-family: "Noto Sans Kannada", "Nirmala UI", "Tunga", "Segoe UI", Arial, sans-serif;
-  color: var(--sgkm-text);
-  background: var(--sgkm-bg);
-  padding: 18px;
-  line-height: 1.65;
-  box-sizing: border-box;
-  max-width: 1160px;
-  margin: 18px auto;
-  border-radius: 16px;
-}
+    #sg_sa2_sci7_root,
+    #sg_sa2_sci7_root * {
+      box-sizing: border-box;
+    }
 
-#sgkmath26-root * { box-sizing: border-box; }
-#sgkmath26-root h2, #sgkmath26-root h3, #sgkmath26-root h4 { margin: 0 0 10px; }
+    #sg_sa2_sci7_root {
+      font-family: 'Noto Sans Devanagari', 'Segoe UI', Roboto, sans-serif;
+      font-size: 1.2rem;
+      line-height: 1.75;
+      color: #1e293b;
+      background-color: #f1f5f9;
+      margin: 0;
+      padding: 16px;
+      width: 100%;
+    }
 
-/* HERO BANNER */
-#sgkmath26-root .sgkmath26-hero {
-  background: linear-gradient(135deg, var(--sgkm-navy), var(--sgkm-primary), var(--sgkm-accent));
-  color: #ffffff;
-  border-radius: 14px;
-  padding: 24px 18px;
-  text-align: center;
-  margin-bottom: 18px;
-  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.14);
-}
-#sgkmath26-root .sgkmath26-hero h2 { font-size: 1.65rem; color: #ffffff; margin-bottom: 6px; font-weight: 800; }
-#sgkmath26-root .sgkmath26-hero p { margin: 0; font-size: 1.02rem; opacity: 0.95; }
-#sgkmath26-root .sgkmath26-pills {
-  display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 14px;
-}
-#sgkmath26-root .sgkmath26-pill {
-  background: rgba(255,255,255,0.16);
-  border: 1px solid rgba(255,255,255,0.32);
-  padding: 5px 14px;
-  border-radius: 999px;
-  font-size: 0.88rem;
-  font-weight: 700;
-}
+    .sg_sa2_container {
+      max-width: 1040px;
+      margin: 0 auto;
+    }
 
-/* PANELS */
-#sgkmath26-root .sgkmath26-panel {
-  background: var(--sgkm-card);
-  border: 1px solid var(--sgkm-border);
-  border-radius: 14px;
-  padding: 20px;
-  margin-top: 16px;
-  box-shadow: 0 4px 10px rgba(15, 23, 42, 0.04);
-}
-#sgkmath26-root .sgkmath26-panel h3 {
-  font-size: 1.15rem;
-  color: var(--sgkm-navy);
-  border-bottom: 2px solid #e2e8f0;
-  padding-bottom: 8px;
-  margin-bottom: 16px;
-}
+    /* Hero Banner */
+    .sg_sa2_hero {
+      background: linear-gradient(135deg, #0f172a 0%, #1d4ed8 100%);
+      color: #ffffff;
+      border-radius: 14px;
+      padding: 28px 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.2);
+      position: relative;
+      overflow: hidden;
+    }
 
-/* FORM GRID */
-#sgkmath26-root .sgkmath26-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 16px;
-}
-#sgkmath26-root .sgkmath26-field { display: flex; flex-direction: column; }
-#sgkmath26-root label { font-weight: 700; margin-bottom: 6px; color: var(--sgkm-navy); font-size: 0.96rem; }
-#sgkmath26-root input, #sgkmath26-root select {
-  padding: 11px 13px;
-  border: 1.5px solid #cbd5e1;
-  border-radius: 8px;
-  font: inherit;
-  font-size: 0.98rem;
-  background: #ffffff;
-  color: var(--sgkm-text);
-  outline: none;
-  transition: border-color 0.2s, box-shadow 0.2s;
-}
-#sgkmath26-root input:focus, #sgkmath26-root select:focus {
-  border-color: var(--sgkm-primary);
-  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.14);
-}
+    .sg_sa2_hero_badge {
+      display: inline-block;
+      background-color: #fde047;
+      color: #0f172a;
+      font-weight: 800;
+      font-size: 0.95rem;
+      padding: 4px 14px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+      letter-spacing: 0.3px;
+    }
 
-/* LO TABS */
-#sgkmath26-root .sgkmath26-tabs { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
-#sgkmath26-root .sgkmath26-tab {
-  background: #f1f5f9;
-  color: var(--sgkm-text);
-  border: 1.5px solid #cbd5e1;
-  padding: 10px 15px;
-  border-radius: 9px;
-  cursor: pointer;
-  font-weight: 700;
-  font-size: 0.95rem;
-  font-family: inherit;
-  transition: all 0.2s;
-}
-#sgkmath26-root .sgkmath26-tab:hover { background: #e2e8f0; }
-#sgkmath26-root .sgkmath26-tab.sgkmath26-active {
-  background: var(--sgkm-primary);
-  color: #ffffff;
-  border-color: var(--sgkm-primary);
-}
-#sgkmath26-root .sgkmath26-lo-note {
-  padding: 14px 16px;
-  background: #f0fdfa;
-  border-left: 4px solid var(--sgkm-primary);
-  border-radius: 8px;
-  margin-top: 14px;
-  font-size: 0.98rem;
-}
+    .sg_sa2_hero_title {
+      margin: 0 0 8px 0;
+      font-size: 1.75rem;
+      font-weight: 800;
+      line-height: 1.35;
+      color: #ffffff;
+    }
 
-/* BUTTONS */
-#sgkmath26-root .sgkmath26-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
-#sgkmath26-root .sgkmath26-btn {
-  border: none;
-  border-radius: 9px;
-  padding: 12px 20px;
-  font-weight: 700;
-  font-size: 0.98rem;
-  cursor: pointer;
-  color: #ffffff;
-  font-family: inherit;
-  transition: opacity 0.2s, transform 0.1s;
-}
-#sgkmath26-root .sgkmath26-btn:hover { opacity: 0.92; transform: translateY(-1px); }
-#sgkmath26-root .sgkmath26-btn-teal { background: var(--sgkm-primary); }
-#sgkmath26-root .sgkmath26-btn-green { background: var(--sgkm-green); }
-#sgkmath26-root .sgkmath26-btn-light { background: #e2e8f0; color: var(--sgkm-text); }
-#sgkmath26-root .sgkmath26-hidden { display: none !important; }
+    .sg_sa2_hero_sub {
+      margin: 0;
+      font-size: 1.1rem;
+      color: #e2e8f0;
+      font-weight: 500;
+    }
 
-/* OUTPUT PREVIEW */
-#sgkmath26-root .sgkmath26-print-area {
-  margin-top: 22px;
-  padding: 24px;
-  background: #ffffff;
-  border: 1.5px solid #cbd5e1;
-  border-radius: 12px;
-  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.06);
-}
-#sgkmath26-root .sgkmath26-doc-header {
-  text-align: center;
-  border-bottom: 2.5px solid var(--sgkm-navy);
-  padding-bottom: 14px;
-  margin-bottom: 18px;
-}
-#sgkmath26-root .sgkmath26-doc-meta {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-  gap: 10px;
-  background: #f1f5f9;
-  padding: 13px;
-  border-radius: 8px;
-  font-size: 0.98rem;
-  margin-top: 14px;
-  text-align: left;
-}
-#sgkmath26-root .sgkmath26-strategy {
-  background: #eff6ff;
-  border-left: 4px solid var(--sgkm-accent);
-  padding: 13px 15px;
-  border-radius: 8px;
-  margin-bottom: 18px;
-  font-size: 0.98rem;
-}
-#sgkmath26-root .sgkmath26-table-wrap { overflow-x: auto; width: 100%; margin-top: 14px; }
-#sgkmath26-root table { width: 100%; border-collapse: collapse; min-width: 680px; font-size: 0.96rem; }
-#sgkmath26-root th, #sgkmath26-root td {
-  border: 1px solid #cbd5e1;
-  padding: 10px 12px;
-  text-align: left;
-  vertical-align: top;
-}
-#sgkmath26-root th { background: var(--sgkm-navy); color: #ffffff; font-weight: 700; }
-#sgkmath26-root tr:nth-child(even) { background: #f8fafc; }
-#sgkmath26-root .sgkmath26-badge {
-  display: inline-block;
-  background: #ccfbf1;
-  color: var(--sgkm-primary);
-  border-radius: 16px;
-  padding: 3px 10px;
-  font-size: 0.84rem;
-  font-weight: 700;
-  margin-bottom: 4px;
-}
-#sgkmath26-root .sgkmath26-ref-box {
-  margin-top: 22px;
-  padding: 16px 18px;
-  background: #f8fafc;
-  border: 1.5px dashed #94a3b8;
-  border-radius: 10px;
-}
-#sgkmath26-root .sgkmath26-ref-box ul { margin: 8px 0 0; padding-left: 22px; }
-#sgkmath26-root .sgkmath26-ref-box li { margin-bottom: 6px; font-size: 0.95rem; }
-#sgkmath26-root .sgkmath26-sign-row {
-  display: flex;
-  justify-content: space-between;
-  margin-top: 40px;
-  padding-top: 12px;
-  font-weight: 700;
-  font-size: 0.98rem;
-}
-#sgkmath26-root .sgkmath26-checklist { margin: 0; padding-left: 22px; font-size: 0.96rem; }
-#sgkmath26-root .sgkmath26-checklist li { margin-bottom: 7px; }
+    /* Callouts */
+    .sg_sa2_callout_green {
+      background-color: #ecfdf5;
+      border-left: 5px solid #059669;
+      color: #065f46;
+      padding: 14px 18px;
+      border-radius: 8px;
+      margin-bottom: 16px;
+      font-size: 1.1rem;
+    }
 
-@media (max-width: 768px) {
-  #sgkmath26-root { padding: 10px; margin: 8px auto; }
-  #sgkmath26-root .sgkmath26-hero h2 { font-size: 1.32rem; }
-  #sgkmath26-root .sgkmath26-sign-row { flex-direction: column; gap: 24px; }
-}
-@media print {
-  #sgkmath26-root .sgkmath26-no-print { display: none !important; }
-}
-</style>
+    .sg_sa2_callout_amber {
+      background-color: #fffbeb;
+      border-left: 5px solid #d97706;
+      color: #92400e;
+      padding: 14px 18px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+      font-size: 1.1rem;
+    }
+
+    /* Cards */
+    .sg_sa2_card {
+      background: #ffffff;
+      border-radius: 12px;
+      border-top: 4px solid #f59e0b;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
+      padding: 20px 22px;
+      margin-bottom: 20px;
+    }
+
+    .sg_sa2_sec_header {
+      background: linear-gradient(90deg, #7c3aed 0%, #4f46e5 100%);
+      color: #ffffff;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin: 0 0 16px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    /* Responsive Form Grid */
+    .sg_sa2_grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 16px;
+    }
+
+    .sg_sa2_field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .sg_sa2_label {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #334155;
+    }
+
+    .sg_sa2_input {
+      width: 100%;
+      padding: 10px 14px;
+      font-size: 1.1rem;
+      font-family: inherit;
+      border: 2px solid #cbd5e1;
+      border-radius: 8px;
+      color: #0f172a;
+      background-color: #f8fafc;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .sg_sa2_input:focus {
+      outline: none;
+      border-color: #4f46e5;
+      background-color: #ffffff;
+      box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+    }
+
+    /* Marks Selector Tabs (30 / 40 / 50) */
+    .sg_sa2_marks_bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px dashed #cbd5e1;
+    }
+
+    .sg_sa2_marks_label {
+      font-weight: 700;
+      color: #0f172a;
+      font-size: 1.1rem;
+    }
+
+    .sg_sa2_marks_btn {
+      padding: 10px 20px;
+      border: 2px solid #cbd5e1;
+      background-color: #f8fafc;
+      color: #334155;
+      font-family: inherit;
+      font-size: 1.1rem;
+      font-weight: 700;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .sg_sa2_marks_btn:hover {
+      border-color: #4f46e5;
+      color: #4f46e5;
+    }
+
+    .sg_sa2_marks_btn.sg_sa2_active {
+      background: linear-gradient(135deg, #0f766e 0%, #0d9488 100%);
+      color: #ffffff;
+      border-color: #0f766e;
+      box-shadow: 0 4px 12px rgba(15, 118, 110, 0.3);
+    }
+
+    /* Action Buttons */
+    .sg_sa2_actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .sg_sa2_btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border: none;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 1.12rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.2s ease, opacity 0.2s;
+    }
+
+    .sg_sa2_btn:active {
+      transform: scale(0.98);
+    }
+
+    .sg_sa2_btn_primary {
+      background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+      color: #ffffff;
+      box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);
+    }
+
+    .sg_sa2_btn_primary:hover {
+      box-shadow: 0 6px 18px rgba(37, 99, 235, 0.45);
+    }
+
+    .sg_sa2_btn_print {
+      background: linear-gradient(135deg, #059669 0%, #047857 100%);
+      color: #ffffff;
+      box-shadow: 0 4px 14px rgba(5, 150, 105, 0.35);
+    }
+
+    .sg_sa2_btn_print:hover {
+      box-shadow: 0 6px 18px rgba(5, 150, 105, 0.45);
+    }
+
+    /* Mode Tabs */
+    .sg_sa2_tabs {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .sg_sa2_tab_btn {
+      padding: 14px 16px;
+      background-color: #ffffff;
+      color: #334155;
+      border: 2px solid #cbd5e1;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 1.08rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      text-align: center;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
+    }
+
+    .sg_sa2_tab_btn:hover {
+      border-color: #4f46e5;
+      color: #4f46e5;
+      transform: translateY(-1px);
+    }
+
+    .sg_sa2_tab_btn.sg_sa2_active {
+      background: linear-gradient(90deg, #7c3aed 0%, #4f46e5 100%);
+      color: #ffffff;
+      border-color: #4f46e5;
+      box-shadow: 0 6px 16px rgba(79, 70, 229, 0.32);
+    }
+
+    /* Paper Preview Sheet (Screen) */
+    .sg_sa2_paper_sheet {
+      background: #ffffff;
+      border: 2px solid #1e293b;
+      border-radius: 8px;
+      padding: 28px 30px;
+      box-shadow: 0 8px 28px rgba(15, 23, 42, 0.12);
+      position: relative;
+      color: #000000;
+    }
+
+    .sg_sa2_watermark_screen {
+      position: absolute;
+      bottom: 10px;
+      right: 16px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: rgba(15, 23, 42, 0.35);
+      pointer-events: none;
+      letter-spacing: 0.5px;
+    }
+
+    /* Print Header Box */
+    .sg_sa2_exam_header {
+      border: 2px solid #000000;
+      padding: 14px 16px;
+      margin-bottom: 18px;
+      text-align: center;
+    }
+
+    .sg_sa2_school_title {
+      font-size: 1.45rem;
+      font-weight: 800;
+      margin: 0 0 4px 0;
+      color: #000000;
+    }
+
+    .sg_sa2_exam_title {
+      font-size: 1.22rem;
+      font-weight: 700;
+      margin: 0 0 8px 0;
+      color: #000000;
+    }
+
+    .sg_sa2_meta_row {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      border-top: 1.5px solid #000000;
+      padding-top: 8px;
+      margin-top: 6px;
+      font-size: 1.05rem;
+      font-weight: 600;
+      text-align: left;
+    }
+
+    .sg_sa2_student_row {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      border-top: 1px dashed #334155;
+      padding-top: 10px;
+      margin-top: 8px;
+      font-size: 1.05rem;
+      font-weight: 600;
+      text-align: left;
+    }
+
+    /* Question Sections */
+    .sg_sa2_q_section {
+      margin-bottom: 18px;
+    }
+
+    .sg_sa2_q_sec_title {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      border-bottom: 2px solid #000000;
+      padding-bottom: 4px;
+      margin: 14px 0 10px 0;
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: #000000;
+    }
+
+    .sg_sa2_q_sec_marks {
+      white-space: nowrap;
+      font-weight: 800;
+    }
+
+    .sg_sa2_q_block {
+      margin-bottom: 12px;
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+
+    .sg_sa2_q_text {
+      font-size: 1.12rem;
+      font-weight: 500;
+      margin: 0 0 6px 0;
+      color: #000000;
+    }
+
+    .sg_sa2_q_num {
+      font-weight: 800;
+      margin-right: 4px;
+    }
+
+    /* MCQ Grid */
+    .sg_sa2_mcq_grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px 18px;
+      padding-left: 24px;
+      margin-top: 4px;
+      font-size: 1.08rem;
+    }
+
+    /* Match Table inside Question */
+    .sg_sa2_match_wrap {
+      overflow-x: auto;
+      margin: 6px 0 6px 24px;
+    }
+
+    .sg_sa2_match_table {
+      width: 100%;
+      max-width: 680px;
+      border-collapse: collapse;
+      font-size: 1.02rem;
+    }
+
+    .sg_sa2_match_table th,
+    .sg_sa2_match_table td {
+      border: 1px solid #000000;
+      padding: 5px 10px;
+      text-align: left;
+    }
+
+    .sg_sa2_match_table th {
+      background-color: #f1f5f9;
+      font-weight: 700;
+    }
+
+    /* Answer Writing Lines (Sufficient Space) */
+    .sg_sa2_ans_mcq_line {
+      margin: 8px 0 12px 24px;
+      font-size: 1.06rem;
+      font-weight: 600;
+      line-height: 2.1;
+    }
+
+    .sg_sa2_ans_lines_box {
+      margin: 6px 0 14px 20px;
+    }
+
+    .sg_sa2_ruled_line {
+      height: 34px;
+      border-bottom: 1.3px dotted #334155;
+      width: 100%;
+    }
+
+    /* Answer Key Styling */
+    .sg_sa2_ak_item {
+      margin-bottom: 10px;
+      padding-bottom: 8px;
+      border-bottom: 1px dashed #cbd5e1;
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+
+    .sg_sa2_ak_q {
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 2px;
+      font-size: 1.08rem;
+    }
+
+    .sg_sa2_ak_a {
+      color: #000000;
+      padding-left: 18px;
+      font-size: 1.08rem;
+    }
+
+    /* Blueprint & Responsive Tables */
+    .sg_sa2_table_wrap {
+      overflow-x: auto;
+      margin: 12px 0 20px 0;
+    }
+
+    .sg_sa2_table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 1.04rem;
+      background: #ffffff;
+    }
+
+    .sg_sa2_table th {
+      background-color: #0f766e;
+      color: #ffffff;
+      font-weight: 700;
+      padding: 10px 12px;
+      border: 1.5px solid #0f172a;
+      text-align: center;
+    }
+
+    .sg_sa2_table td {
+      padding: 9px 12px;
+      border: 1px solid #334155;
+      text-align: center;
+      color: #000000;
+    }
+
+    .sg_sa2_table td.sg_sa2_td_left {
+      text-align: left;
+      font-weight: 600;
+    }
+
+    .sg_sa2_table tr.sg_sa2_total_row td {
+      font-weight: 800;
+      background-color: #f1f5f9;
+      border-top: 2px solid #000000;
+    }
+
+    .sg_sa2_bp_heading {
+      font-size: 1.15rem;
+      font-weight: 800;
+      margin: 16px 0 8px 0;
+      color: #0f172a;
+      border-left: 4px solid #0f766e;
+      padding-left: 10px;
+    }
+
+    /* Print-only border & watermark elements (hidden on screen) */
+    .sg_sa2_print_page_border,
+    .sg_sa2_print_watermark {
+      display: none;
+    }
+
+    @media (max-width: 640px) {
+      #sg_sa2_sci7_root {
+        padding: 10px;
+      }
+      .sg_sa2_paper_sheet {
+        padding: 16px 14px;
+      }
+      .sg_sa2_mcq_grid {
+        grid-template-columns: 1fr;
+      }
+      .sg_sa2_hero_title {
+        font-size: 1.45rem;
+      }
+    }
+
+    /* ============================================================
+       A4 PRINT / PDF LAYOUT RULES
+       ============================================================ */
+    @media print {
+      @page {
+        size: A4 portrait;
+        margin: 10mm;
+      }
+
+      html, body {
+        margin: 0 !important;
+        padding: 0 !important;
+        background: #ffffff !important;
+        color: #000000 !important;
+      }
+
+      #sg_sa2_sci7_root {
+        background: #ffffff !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        font-size: 11.5pt !important;
+        line-height: 1.55 !important;
+      }
+
+      .sg_sa2_no_print {
+        display: none !important;
+      }
+
+      .sg_sa2_container {
+        max-width: 100% !important;
+        width: 100% !important;
+        margin: 0 !important;
+      }
+
+      /* Full Page Border on Every Printed A4 Page */
+      .sg_sa2_print_page_border {
+        display: block !important;
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        border: 2px solid #000000;
+        pointer-events: none;
+        z-index: 9999;
+      }
+
+      /* Subtle SmartGuruji Corner Watermark on Every Printed Page */
+      .sg_sa2_print_watermark {
+        display: block !important;
+        position: fixed;
+        bottom: 3mm;
+        right: 5mm;
+        font-size: 8.5pt;
+        font-weight: 700;
+        color: rgba(0, 0, 0, 0.42);
+        letter-spacing: 0.4px;
+        z-index: 10000;
+      }
+
+      .sg_sa2_watermark_screen {
+        display: none !important;
+      }
+
+      .sg_sa2_paper_sheet {
+        border: none !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        padding: 6mm 7mm 10mm 7mm !important;
+        margin: 0 !important;
+        background: #ffffff !important;
+      }
+
+      .sg_sa2_exam_header {
+        border: 1.8px solid #000000 !important;
+        padding: 10px 12px !important;
+        margin-bottom: 12px !important;
+      }
+
+      .sg_sa2_school_title {
+        font-size: 14pt !important;
+      }
+
+      .sg_sa2_exam_title {
+        font-size: 12pt !important;
+      }
+
+      .sg_sa2_meta_row,
+      .sg_sa2_student_row {
+        font-size: 10.5pt !important;
+      }
+
+      .sg_sa2_q_sec_title {
+        font-size: 11.5pt !important;
+        margin: 10px 0 7px 0 !important;
+        border-bottom: 1.5px solid #000000 !important;
+        page-break-after: avoid;
+        break-after: avoid;
+      }
+
+      .sg_sa2_q_text,
+      .sg_sa2_mcq_grid,
+      .sg_sa2_ak_q,
+      .sg_sa2_ak_a {
+        font-size: 11pt !important;
+        color: #000000 !important;
+      }
+
+      .sg_sa2_q_block,
+      .sg_sa2_ak_item {
+        page-break-inside: avoid !important;
+        break-inside: avoid !important;
+      }
+
+      /* Generous Space Between Answer Lines for Class 7 Handwriting */
+      .sg_sa2_ruled_line {
+        height: 9.2mm !important;
+        border-bottom: 1px dotted #000000 !important;
+      }
+
+      .sg_sa2_ans_mcq_line {
+        margin: 6px 0 10px 20px !important;
+        font-size: 11pt !important;
+      }
+
+      .sg_sa2_table {
+        font-size: 10pt !important;
+      }
+
+      .sg_sa2_table th {
+        background-color: #e2e8f0 !important;
+        color: #000000 !important;
+        border: 1.2px solid #000000 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      .sg_sa2_table td {
+        border: 1px solid #000000 !important;
+        color: #000000 !important;
+      }
+
+      .sg_sa2_bp_heading {
+        font-size: 11.5pt !important;
+        color: #000000 !important;
+        border-left: 3px solid #000000 !important;
+      }
+    }
+  </style>
 </head>
 <body>
 
-<div id="sgkmath26-root">
-  <!-- HERO HEADER -->
-  <div class="sgkmath26-hero sgkmath26-no-print">
-    <h2>SmartGuruji — FLN ಗಣಿತ ಕ್ರಿಯಾ ಯೋಜನೆ ಜನರೇಟರ್</h2>
-    <p>ವಿಷಯ: ಗಣಿತ (ಕನ್ನಡ ಮಾಧ್ಯಮ) • ತರಗತಿ 4 ರಿಂದ 10 • ದಿನವಾರು ಮತ್ತು ಕಲಿಕಾ ಫಲ (LO) ಆಧಾರಿತ ಕ್ರಿಯಾ ಯೋಜನೆ</p>
-    <div class="sgkmath26-pills">
-      <span class="sgkmath26-pill">LO-1 ರಿಂದ LO-4 ಸಂಪೂರ್ಣ ವ್ಯಾಪ್ತಿ</span>
-      <span class="sgkmath26-pill">ತರಗತಿ 4-5 &amp; 6-10 ಪ್ರತ್ಯೇಕ ಮಟ್ಟ</span>
-      <span class="sgkmath26-pill">ದಿನಗಳ ಆಯ್ಕೆ (5 ರಿಂದ 30 ದಿನ)</span>
-      <span class="sgkmath26-pill">ಸ್ವಚ್ಛ A4 PDF ಪ್ರಿಂಟ್</span>
-    </div>
-  </div>
+  <div id="sg_sa2_sci7_root">
+    <!-- Print-only page border and watermark -->
+    <div class="sg_sa2_print_page_border" aria-hidden="true"></div>
+    <div class="sg_sa2_print_watermark" aria-hidden="true">SmartGuruji</div>
 
-  <!-- STEP 1: DETAILS -->
-  <div class="sgkmath26-panel sgkmath26-no-print">
-    <h3>1. ಶಾಲೆ, ಶಿಕ್ಷಕರು, ತರಗತಿ ಮತ್ತು ಅವಧಿಯ ವಿವರಗಳು</h3>
-    <div class="sgkmath26-grid">
-      <div class="sgkmath26-field">
-        <label for="sgkmath26-school">ಶಾಲೆಯ ಹೆಸರು (School Name)</label>
-        <input type="text" id="sgkmath26-school" placeholder="ಉದಾ. ಸರ್ಕಾರಿ ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ">
+    <div class="sg_sa2_container">
+      <!-- Hero Banner -->
+      <header class="sg_sa2_hero sg_sa2_no_print">
+        <span class="sg_sa2_hero_badge">कर्नाटक राज्य अभ्यासक्रम | मराठी माध्यम | LBA भाग-2</span>
+        <h1 class="sg_sa2_hero_title">इयत्ता 7 वी विज्ञान — संकलित मूल्यमापन (SA-2) प्रश्नपत्रिका जनरेटर</h1>
+        <p class="sg_sa2_hero_sub">प्रकरण 7 ते 12 (LBA प्रश्नसंच आधारित) | 30, 40 व 50 गुण पर्याय | उत्तरसूची व ब्लूप्रिंटसह</p>
+      </header>
+
+      <!-- Callouts -->
+      <div class="sg_sa2_callout_green sg_sa2_no_print">
+        <strong>वैशिष्ट्य:</strong> या जनरेटरमधील सर्व प्रश्न व उत्तरे केवळ अधिकृत <strong>इयत्ता 7 वी विज्ञान LBA प्रश्नसंच (भाग-2: प्रकरण 7 ते 12)</strong> मधूनच निवडलेली असून विद्यार्थ्यांसाठी सोपे व स्पष्ट प्रश्न समाविष्ट केले आहेत.
       </div>
-      <div class="sgkmath26-field">
-        <label for="sgkmath26-teacher">ವಿಷಯ ಶಿಕ್ಷಕರ ಹೆಸರು (Subject Teacher)</label>
-        <input type="text" id="sgkmath26-teacher" placeholder="ಉದಾ. ಶ್ರೀ / ಶ್ರೀಮತಿ ಶಿಕ್ಷಕರ ಹೆಸರು">
+
+      <div class="sg_sa2_callout_amber sg_sa2_no_print">
+        <strong>सूचना:</strong> खाली शाळेचे नाव, दिनांक व एकूण गुण (30 / 40 / 50) निवडा. त्यानंतर हव्या त्या टॅबवर क्लिक करून थेट <strong>प्रिंट / PDF डाउनलोड करा</strong>.
       </div>
-      <div class="sgkmath26-field">
-        <label for="sgkmath26-class">ತರಗತಿ ಆಯ್ಕೆಮಾಡಿ (Class 4 to 10)</label>
-        <select id="sgkmath26-class">
-          <option value="4">ತರಗತಿ 4 (Class 4)</option>
-          <option value="5">ತರಗತಿ 5 (Class 5)</option>
-          <option value="6" selected>ತರಗತಿ 6 (Class 6)</option>
-          <option value="7">ತರಗತಿ 7 (Class 7)</option>
-          <option value="8">ತರಗತಿ 8 (Class 8)</option>
-          <option value="9">ತರಗತಿ 9 (Class 9)</option>
-          <option value="10">ತರಗತಿ 10 (Class 10)</option>
-        </select>
-      </div>
-      <div class="sgkmath26-field">
-        <label for="sgkmath26-days">ದಿನಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ (Select Days)</label>
-        <select id="sgkmath26-days">
-          <option value="5">5 ದಿನಗಳ ಕ್ರಿಯಾ ಯೋಜನೆ</option>
-          <option value="10">10 ದಿನಗಳ ಕ್ರಿಯಾ ಯೋಜನೆ</option>
-          <option value="15" selected>15 ದಿನಗಳ ಕ್ರಿಯಾ ಯೋಜನೆ</option>
-          <option value="20">20 ದಿನಗಳ ಕ್ರಿಯಾ ಯೋಜನೆ</option>
-          <option value="30">30 ದಿನಗಳ ಕ್ರಿಯಾ ಯೋಜನೆ</option>
-        </select>
-      </div>
-      <div class="sgkmath26-field">
-        <label for="sgkmath26-from">ದಿನಾಂಕದಿಂದ (From Date)</label>
-        <input type="date" id="sgkmath26-from">
-      </div>
-      <div class="sgkmath26-field">
-        <label for="sgkmath26-to">ದಿನಾಂಕದವರೆಗೆ (To Date)</label>
-        <input type="date" id="sgkmath26-to">
-      </div>
-    </div>
-  </div>
 
-  <!-- STEP 2: LEARNING OUTCOME TABS -->
-  <div class="sgkmath26-panel sgkmath26-no-print">
-    <h3>2. ಕಲಿಕಾ ಫಲ (Learning Outcome) ಆಯ್ಕೆಮಾಡಿ ಮತ್ತು ಕ್ರಿಯಾ ಯೋಜನೆ ತಯಾರಿಸಿ</h3>
-    <div id="sgkmath26-loTabs" class="sgkmath26-tabs"></div>
-    <div id="sgkmath26-loDesc" class="sgkmath26-lo-note">ಮೇಲಿನ ಟ್ಯಾಬ್‌ಗಳಿಂದ ಕಲಿಕಾ ಫಲವನ್ನು ಆಯ್ಕೆಮಾಡಿ.</div>
-    <div class="sgkmath26-actions">
-      <button type="button" class="sgkmath26-btn sgkmath26-btn-teal" onclick="sgkmath26_generatePlan()">ದಿನವಾರು ಕ್ರಿಯಾ ಯೋಜನೆ ತಯಾರಿಸಿ</button>
-      <button type="button" class="sgkmath26-btn sgkmath26-btn-green" onclick="sgkmath26_printPlan()">Print / Save Action Plan PDF</button>
-      <button type="button" class="sgkmath26-btn sgkmath26-btn-light" onclick="sgkmath26_reset()">ಮರುಹೊಂದಿಸಿ (Reset)</button>
-    </div>
-  </div>
+      <!-- Controls Card -->
+      <section class="sg_sa2_card sg_sa2_no_print">
+        <h2 class="sg_sa2_sec_header">
+          <span>प्रश्नपत्रिका तपशील व सेटिंग्ज</span>
+          <span id="sg_sa2_paper_badge">40 गुण | 24 प्रश्न</span>
+        </h2>
 
-  <!-- OUTPUT AREA -->
-  <div id="sgkmath26-plan-wrap" class="sgkmath26-print-area sgkmath26-hidden">
-    <div id="sgkmath26-plan-content"></div>
-  </div>
-
-  <!-- TEACHER GUIDELINES -->
-  <div class="sgkmath26-panel sgkmath26-no-print">
-    <h3>3. FLN ಗಣಿತ ಶಿಕ್ಷಕರಿಗೆ ಮಾರ್ಗದರ್ಶಿ ಸೂಚನೆಗಳು</h3>
-    <ul class="sgkmath26-checklist">
-      <li><b>ಕಲಿಕಾ ಮಟ್ಟದ ಗುಂಪುಗಳು (Ability Grouping):</b> 4 ರಿಂದ 10ನೇ ತರಗತಿಯಲ್ಲಿ ಇನ್ನೂ <b>LO-1</b> (ಸಂಖ್ಯಾ ಜ್ಞಾನ) ಸಾಧಿಸದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಮೊದಲು LO-1 ರ ಅಭ್ಯಾಸ ನೀಡಿ, ನಂತರ ಕ್ರಮವಾಗಿ LO-2, LO-3, LO-4 ಕಡೆಗೆ ಕೊಂಡೊಯ್ಯಬೇಕು.</li>
-      <li><b>ಸಂಖ್ಯಾ ಮಿತಿ:</b> ತರಗತಿ 4-5 ಕ್ಕೆ 1 ರಿಂದ 999 (3 ಅಂಕಿ) ಮತ್ತು ತರಗತಿ 6-10 ಕ್ಕೆ 1 ರಿಂದ 9999 (4 ಅಂಕಿ) ವ್ಯಾಪ್ತಿಯಲ್ಲಿ ಸಂಕಲನ, ವ್ಯವಕಲನ, ಗುಣಾಕಾರ, ಭಾಗಾಕಾರ, ವಾಕ್ಯರೂಪದ ಲೆಕ್ಕ ಹಾಗೂ ನಿತ್ಯಜೀವನದ ಅನ್ವಯ ಅಭ್ಯಾಸ ನೀಡಬೇಕು.</li>
-      <li><b>ಮೌಖಿಕ ಅಭ್ಯಾಸ:</b> ಪ್ರತಿ ಹಂತದಲ್ಲೂ ಮೌಖಿಕ ಲೆಕ್ಕಗಳಿಗೆ (3-5, 7-9, 11-14, 16-19) ನಿತ್ಯ 10 ನಿಮಿಷ ಮೀಸಲಿಡಬೇಕು.</li>
-    </ul>
-  </div>
-</div>
-
-<script>
-(function() {
-  "use strict";
-
-  /* ---------- FORCE ENGLISH NUMERALS (0-9) ---------- */
-  function toEngNums(str) {
-    if (!str) return "";
-    const kn = ["೦", "೧", "೨", "೩", "೪", "೫", "೬", "೭", "೮", "೯"];
-    return String(str).replace(/[೦-೯]/g, m => kn.indexOf(m));
-  }
-
-  /* ---------- LEARNING OUTCOMES METADATA (FROM UPLOADED IMAGES) ---------- */
-  const LOs = {
-    lo1: {
-      short: "LO-1: ಅಂಕಿ/ಸಂಖ್ಯೆಗಳ ಹಂತ",
-      title: "FLN LO-1: ಮೂರು ಅಂಕಿಯ (4-5) / ನಾಲ್ಕು ಅಂಕಿಯ (6-10) ಸಂಖ್ಯೆಯನ್ನು ಓದುವರು, ಬರೆಯುವರು ಮತ್ತು ಅರ್ಥೈಸಿಕೊಳ್ಳುವರು.",
-      stages: "ಗುರ್ತಿಸು/ಓದು | ಬರವಣಿಗೆ | ಅರ್ಥೈಸಿಕೊಳ್ಳುವಿಕೆ | ಮೌಖಿಕವಾಗಿ (3-5) & (7-9) [4-5: 1-99, 100-999 | 6-10: 1-999, 100-9999]",
-      goal: "ಸಂಖ್ಯೆಗಳನ್ನು ಗುರುತಿಸುವುದು, ಓದುವುದು, ಬರೆಯುವುದು, ಸ್ಥಾನಬೆಲೆ ಅರ್ಥೈಸಿಕೊಳ್ಳುವುದು ಮತ್ತು ಮೌಖಿಕ ಸಂಖ್ಯಾ ಜ್ಞಾನ ಬೆಳೆಸುವುದು."
-    },
-    lo2: {
-      short: "LO-2: ಮೂಲ ಕ್ರಿಯೆಗಳ ಹಂತ",
-      title: "FLN LO-2: ಕನಿಷ್ಠ ಮೂರು ಅಂಕಿಗಳ (4-5) / ನಾಲ್ಕು ಅಂಕಿಗಳ (6-10) ಸಂಕಲನ, ವ್ಯವಕಲನ, ಗುಣಾಕಾರ ಮತ್ತು ಭಾಗಾಕಾರದ ಲೆಕ್ಕಗಳನ್ನು ಮಾಡುವರು.",
-      stages: "ಸಂಕಲನ (1-4 ಅಂಕಿ, ಮೌಖಿಕ 11-14) | ವ್ಯವಕಲನ (1-4 ಅಂಕಿ, ಮೌಖಿಕ 16-19) | ಗುಣಾಕಾರ (1-3 ಅಂಕಿ, ಮೌಖಿಕ 3-5) | ಭಾಗಾಕಾರ (1-4 ಅಂಕಿ, ಮೌಖಿಕ 7-9)",
-      goal: "ಸಂಕಲನ, ವ್ಯವಕಲನ, ಗುಣಾಕಾರ ಮತ್ತು ಭಾಗಾಕಾರದ ನಾಲ್ಕು ಮೂಲ ಕ್ರಿಯೆಗಳನ್ನು ನಿಖರವಾಗಿ ಮತ್ತು ವೇಗವಾಗಿ ಬಿಡಿಸುವ ಸಾಮರ್ಥ್ಯ."
-    },
-    lo3: {
-      short: "LO-3: ವಾಕ್ಯರೂಪದ ಲೆಕ್ಕಗಳ ಹಂತ",
-      title: "FLN LO-3: ಗಣಿತದ ಮೂಲ ಕ್ರಿಯೆಗಳನ್ನು ಬಳಸಿ ವಾಕ್ಯ ರೂಪದ ಲೆಕ್ಕಗಳನ್ನು ಬಿಡಿಸುವರು.",
-      stages: "ವಾಕ್ಯರೂಪದ ಮೂಲಕ್ರಿಯೆಗಳು: ಸಂಕಲನ | ವ್ಯವಕಲನ | ಗುಣಾಕಾರ | ಭಾಗಾಕಾರ | ಮೌಖಿಕವಾಗಿ (11-14) [4-5: 1-999 | 6-10: 1-9999]",
-      goal: "ವಾಕ್ಯರೂಪದ ಲೆಕ್ಕವನ್ನು ಓದಿ ಅರ್ಥೈಸಿಕೊಂಡು, ಸೂಕ್ತ ಗಣಿತದ ಕ್ರಿಯೆಯನ್ನು ಆರಿಸಿ ನಿಖರ ಉತ್ತರ ಕಂಡುಹಿಡಿಯುವುದು."
-    },
-    lo4: {
-      short: "LO-4: ನಿತ್ಯಜೀವನದಲ್ಲಿ ಅನ್ವಯ ಹಂತ",
-      title: "FLN LO-4: ನಿತ್ಯ ಜೀವನದಲ್ಲಿ ಗಣಿತದ ಕ್ರಿಯೆಗಳನ್ನು ಅನ್ವಯಿಸುವರು (ಸಮಯ, ಹಣ, ಅಳತೆ ಮತ್ತು ದತ್ತಾಂಶ).",
-      stages: "ನಿತ್ಯಜೀವನದ ಕ್ರಿಯೆಗಳು: ಸಮಯ | ಹಣ | ಅಳತೆ | ದತ್ತಾಂಶ | ಮೌಖಿಕವಾಗಿ (16-19) [4-5: 1-999 | 6-10: 1-9999]",
-      goal: "ಗಡಿಯಾರ, ಹಣದ ವ್ಯವಹಾರ, ಉದ್ದ-ತೂಕ-ಸಾಮರ್ಥ್ಯದ ಅಳತೆ ಮತ್ತು ದತ್ತಾಂಶ ನಿರ್ವಹಣೆಯಲ್ಲಿ ಗಣಿತವನ್ನು ಬಳಸುವುದು."
-    }
-  };
-
-  const loKeys = ["lo1", "lo2", "lo3", "lo4"];
-
-  /* ---------- 15 ACTIVITIES PER LO (DIFFERENTIATED 4-5 vs 6-10) ---------- */
-  const activitiesDB = {
-    lo1: {
-      "4-5": [
-        ["1 ರಿಂದ 99 ಸಂಖ್ಯೆ ಗುರ್ತಿಸು/ಓದು", "ಮಣಿಮಾಲೆ ಮತ್ತು ಕಡ್ಡಿ ಕಟ್ಟುಗಳ ಸಹಾಯದಿಂದ 1 ರಿಂದ 99 ಸಂಖ್ಯೆಗಳನ್ನು ಗುರುತಿಸಿ ಓದುವುದು.", "ಮಣಿಮಾಲೆ & ಕಡ್ಡಿ", "ಗುರ್ತಿಸುವಿಕೆ"],
-        ["1 ರಿಂದ 99 ಬರವಣಿಗೆ ಅಭ್ಯಾಸ", "1 ರಿಂದ 99 ರವರೆಗಿನ ಸಂಖ್ಯೆಗಳನ್ನು ಅಂಕಿಗಳಲ್ಲಿ ಮತ್ತು ಪದಗಳಲ್ಲಿ ಬರೆಯುವ ಅಭ್ಯಾಸ.", "ಸಂಖ್ಯಾ ಕಾರ್ಡ್", "ಬರವಣಿಗೆ"],
-        ["ಬಿಡಿ-ಹತ್ತು ಅರ್ಥೈಸಿಕೊಳ್ಳುವಿಕೆ", "ಎರಡು ಅಂಕಿಯ ಸಂಖ್ಯೆಗಳಲ್ಲಿ ಬಿಡಿ ಮತ್ತು ಹತ್ತು ಸ್ಥಾನಬೆಲೆಯನ್ನು ವಿಸ್ತೃತ ರೂಪದಲ್ಲಿ ತಿಳಿಸುವುದು.", "ಸ್ಥಾನಬೆಲೆ ಚಾರ್ಟ್", "ಅರ್ಥೈಸಿಕೊಳ್ಳುವಿಕೆ"],
-        ["ಮೌಖಿಕ ಅಭ್ಯಾಸ (3-5)", "1 ರಿಂದ 99 ರೊಳಗಿನ ಹಿಂದಿನ, ಮುಂದಿನ ಮತ್ತು ನಡುವಿನ ಸಂಖ್ಯೆಗಳನ್ನು ಮೌಖಿಕವಾಗಿ ಕೇಳುವುದು.", "ಮೌಖಿಕ ಪ್ರಶ್ನೆ", "ಮೌಖಿಕ (3-5)"],
-        ["100 (ನೂರು) ಪರಿಕಲ್ಪನೆ", "10 ಹತ್ತುಗಳು = 1 ನೂರು (100) ಎಂಬ ಪರಿಕಲ್ಪನೆಯನ್ನು ಬ್ಲಾಕ್‌ಗಳ ಮೂಲಕ ವಿವರಿಸುವುದು.", "ಬೇಸ್-ಟೆನ್ ಬ್ಲಾಕ್", "ನೂರು ಪರಿಕಲ್ಪನೆ"],
-        ["100 ರಿಂದ 999 ಗುರ್ತಿಸು/ಓದು", "ಮೂರು ಅಂಕಿಯ ಸಂಖ್ಯೆಗಳನ್ನು ಕಪ್ಪುಹಲಗೆಯ ಮೇಲೆ ಬರೆದು ಸಾಮೂಹಿಕ ಹಾಗೂ ವೈಯಕ್ತಿಕ ಓದು.", "ಸಂಖ್ಯಾ ಪಟ್ಟಿ", "3 ಅಂಕಿ ಓದು"],
-        ["100 ರಿಂದ 999 ಬರವಣಿಗೆ", "ಶಿಕ್ಷಕರು ಹೇಳುವ 3 ಅಂಕಿಯ ಸಂಖ್ಯೆಗಳನ್ನು (ಉದಾ: 405, 789) ವಿದ್ಯಾರ್ಥಿಗಳು ಉಕ್ತಲೇಖನ ಬರೆಯುವುದು.", "ನೋಟ್‌ಬುಕ್", "ಬರವಣಿಗೆ ನಿಖರತೆ"],
-        ["3 ಅಂಕಿ ಸ್ಥಾನಬೆಲೆ ಮತ್ತು ವಿಸ್ತೃತ ರೂಪ", "ಬಿಡಿ, ಹತ್ತು, ನೂರು ಸ್ಥಾನಬೆಲೆ ಕಾರ್ಡ್ ಬಳಸಿ 3 ಅಂಕಿ ಸಂಖ್ಯೆ ಅರ್ಥೈಸಿಕೊಳ್ಳುವುದು.", "ಸ್ಥಾನಬೆಲೆ ಕಾರ್ಡ್", "ಅರ್ಥೈಸಿಕೊಳ್ಳುವಿಕೆ"],
-        ["ದೊಡ್ಡ-ಸಣ್ಣ ಸಂಖ್ಯೆ (<, >, =)", "ಎರಡು 3 ಅಂಕಿಯ ಸಂಖ್ಯೆಗಳನ್ನು ಹೋಲಿಸಿ ದೊಡ್ಡ ಮತ್ತು ಸಣ್ಣ ಸಂಖ್ಯೆ ಗುರುತಿಸುವುದು.", "ಕಾರ್ಯಹಾಳೆ", "ಹೋಲಿಕೆ ಕೌಶಲ್ಯ"],
-        ["ಏರಿಕೆ ಮತ್ತು ಇಳಿಕೆ ಕ್ರಮ", "ಸಂಖ್ಯಾ ಕಾರ್ಡ್‌ಗಳನ್ನು ಬಳಸಿ 3 ಅಂಕಿಯ ಸಂಖ್ಯೆಗಳನ್ನು ಏರಿಕೆ ಮತ್ತು ಇಳಿಕೆ ಕ್ರಮದಲ್ಲಿ ಜೋಡಿಸುವುದು.", "ಫ್ಲ್ಯಾಶ್‌ಕಾರ್ಡ್", "ಕ್ರಮಬದ್ಧತೆ"],
-        ["ಸಮ ಮತ್ತು ಬೆಸ ಸಂಖ್ಯೆಗಳು", "ಬಿಡಿ ಸ್ಥಾನದ ಅಂಕಿಯ ಆಧಾರದ ಮೇಲೆ 3 ಅಂಕಿಯ ಸಮ ಮತ್ತು ಬೆಸ ಸಂಖ್ಯೆ ವಿಂಗಡಿಸುವುದು.", "ಕಪ್ಪುಹಲಗೆ", "ವರ್ಗೀಕರಣ"],
-        ["ಅಂಕಿಗಳಿಂದ ಸಂಖ್ಯೆ ರಚನೆ", "3 ಅಂಕಿಗಳನ್ನು (ಉದಾ: 5, 2, 8) ನೀಡಿ ಅತಿ ದೊಡ್ಡ ಮತ್ತು ಅತಿ ಚಿಕ್ಕ ಸಂಖ್ಯೆ ರಚಿಸುವುದು.", "ಅಂಕಿ ಕಾರ್ಡ್", "ತಾರ್ಕಿಕ ಚಿಂತನೆ"],
-        ["ಸಂಖ್ಯಾ ಬಿಂಗೊ ಆಟ", "100 ರಿಂದ 999 ರೊಳಗಿನ ಸಂಖ್ಯೆಗಳ ಬಿಂಗೊ ಆಟದ ಮೂಲಕ ಆಸಕ್ತಿದಾಯಕ ಪುನರಾವರ್ತನೆ.", "ಬಿಂಗೊ ಹಾಳೆ", "ಸಕ್ರಿಯ ಕಲಿಕೆ"],
-        ["ಮೌಖಿಕ ಅಭ್ಯಾಸ (7-9)", "100 ರಿಂದ 999 ರೊಳಗಿನ ಸ್ಥಾನಬೆಲೆ, 10 ಹೆಚ್ಚು/ಕಡಿಮೆ ಮೌಖಿಕ ಪ್ರಶ್ನೆಗಳ ಅಭ್ಯಾಸ.", "ಮೌಖಿಕ ಕಾರ್ಡ್", "ಮೌಖಿಕ (7-9)"],
-        ["LO-1 ಸಂಖ್ಯಾ ಜ್ಞಾನ ಮೌಲ್ಯಮಾಪನ", "3 ಅಂಕಿಯ ಸಂಖ್ಯೆಗಳ ಓದು, ಬರವಣಿಗೆ, ಅರ್ಥೈಸಿಕೊಳ್ಳುವಿಕೆ ಮತ್ತು ಮೌಖಿಕ ಪರಿಶೀಲನೆ.", "ಮೌಲ್ಯಮಾಪನ ಪಟ್ಟಿ", "LO-1 ಸಾಧನೆ"]
-      ],
-      "6-10": [
-        ["1 ರಿಂದ 999 ಪುನರಾವರ್ತನೆ", "3 ಅಂಕಿಯ ಸಂಖ್ಯೆಗಳ ವೇಗವಾದ ಓದು, ಬರವಣಿಗೆ ಮತ್ತು ಸ್ಥಾನಬೆಲೆ ಪುನರಾವರ್ತನೆ.", "ಸಂಖ್ಯಾ ಚಾರ್ಟ್", "ಪುನರಾವರ್ತನೆ"],
-        ["1000 (ಸಾವಿರ) ಪರಿಕಲ್ಪನೆ", "10 ನೂರುಗಳು = 1 ಸಾವಿರ (1000) ಎಂಬುದನ್ನು ಸ್ಥಾನಬೆಲೆ ಪಟ್ಟಿಯ ಮೂಲಕ ವಿವರಿಸುವುದು.", "ಸ್ಥಾನಬೆಲೆ ಪಟ್ಟಿ", "ಸಾವಿರ ಪರಿಕಲ್ಪನೆ"],
-        ["100 ರಿಂದ 9999 ಗುರ್ತಿಸು/ಓದು", "ನಾಲ್ಕು ಅಂಕಿಯ ಸಂಖ್ಯೆಗಳನ್ನು (ಉದಾ: 4056, 8900) ಸರಾಗವಾಗಿ ಗುರುತಿಸಿ ಓದುವ ಅಭ್ಯಾಸ.", "ಸಂಖ್ಯಾ ಕಾರ್ಡ್", "4 ಅಂಕಿ ಓದು"],
-        ["100 ರಿಂದ 9999 ಬರವಣಿಗೆ", "ನಾಲ್ಕು ಅಂಕಿಯ ಸಂಖ್ಯೆಗಳನ್ನು ಅಂಕಿಗಳಿಂದ ಪದಗಳಿಗೆ ಮತ್ತು ಪದಗಳಿಂದ ಅಂಕಿಗಳಿಗೆ ಬರೆಯುವುದು.", "ನೋಟ್‌ಬುಕ್", "ಬರವಣಿಗೆ ನಿಖರತೆ"],
-        ["ಸ್ಥಾನಬೆಲೆ ಮತ್ತು ಮುಖಬೆಲೆ", "4 ಅಂಕಿಯ ಸಂಖ್ಯೆಯಲ್ಲಿ ಪ್ರತಿ ಅಂಕಿಯ ಸ್ಥಾನಬೆಲೆ (Place Value) ಮತ್ತು ಮುಖಬೆಲೆ ವ್ಯತ್ಯಾಸ ತಿಳಿಯುವುದು.", "ಸ್ಥಾನಬೆಲೆ ಕಾರ್ಡ್", "ಅರ್ಥೈಸಿಕೊಳ್ಳುವಿಕೆ"],
-        ["ವಿಸ್ತೃತ ಮತ್ತು ಸಂಕ್ಷಿಪ್ತ ರೂಪ", "4 ಅಂಕಿಯ ಸಂಖ್ಯೆಗಳನ್ನು ವಿಸ್ತೃತ ರೂಪದಲ್ಲಿ (ಉದಾ: 5402 = 5000+400+2) ಬರೆಯುವುದು.", "ಕಾರ್ಯಹಾಳೆ", "ವಿಸ್ತೃತ ರೂಪ"],
-        ["ಮೌಖಿಕ ಅಭ್ಯಾಸ (3-5)", "1 ರಿಂದ 999 ರೊಳಗಿನ ಸ್ಥಾನಬೆಲೆ ಮತ್ತು ಸಂಖ್ಯಾ ಹೋಲಿಕೆಯ ಮೌಖಿಕ ಪ್ರಶ್ನೆಗಳು.", "ಮೌಖಿಕ ಪ್ರಶ್ನೆ", "ಮೌಖಿಕ (3-5)"],
-        ["4 ಅಂಕಿ ಸಂಖ್ಯೆಗಳ ಹೋಲಿಕೆ", "<, >, = ಚಿಹ್ನೆಗಳನ್ನು ಬಳಸಿ 4 ಅಂಕಿಯ ಸಂಖ್ಯೆಗಳ ಹೋಲಿಕೆ ಅಭ್ಯಾಸ.", "ಕಪ್ಪುಹಲಗೆ", "ಹೋಲಿಕೆ ಕೌಶಲ್ಯ"],
-        ["ಏರಿಕೆ ಮತ್ತು ಇಳಿಕೆ ಕ್ರಮ", "4 ಅಂಕಿಯ 5 ಸಂಖ್ಯೆಗಳನ್ನು ಏರಿಕೆ ಮತ್ತು ಇಳಿಕೆ ಕ್ರಮದಲ್ಲಿ ಬರೆಯುವ ಚಟುವಟಿಕೆ.", "ಸಂಖ್ಯಾ ಪಟ್ಟಿ", "ಕ್ರಮಬದ್ಧತೆ"],
-        ["ಅತಿ ದೊಡ್ಡ & ಅತಿ ಚಿಕ್ಕ 4 ಅಂಕಿ ಸಂಖ್ಯೆ", "ಕೊಟ್ಟಿರುವ 4 ಅಂಕಿಗಳಿಂದ (ಶೂನ್ಯ ಸಹಿತ) ದೊಡ್ಡ ಮತ್ತು ಚಿಕ್ಕ ಸಂಖ್ಯೆ ರಚಿಸುವುದು.", "ಅಂಕಿ ಕಾರ್ಡ್", "ಸಂಖ್ಯೆ ರಚನೆ"],
-        ["ಸಮೀಪದ ಹತ್ತು/ನೂರು/ಸಾವಿರಕ್ಕೆ ಅಂದಾಜು", "4 ಅಂಕಿಯ ಸಂಖ್ಯೆಗಳನ್ನು ಸಮೀಪದ 10, 100, 1000 ಕ್ಕೆ ಅಂದಾಜಿಸುವ (Rounding off) ಅಭ್ಯಾಸ.", "ಸಂಖ್ಯಾ ರೇಖೆ", "ಅಂದಾಜು ಜ್ಞಾನ"],
-        ["ಪತ್ರಿಕೆಯಲ್ಲಿನ ಸಂಖ್ಯೆಗಳ ಓದು", "ದಿನಪತ್ರಿಕೆಯಲ್ಲಿ ಬರುವ 4 ಅಂಕಿಯ ಬೆಲೆ, ಜನಸಂಖ್ಯೆ, ವರ್ಷಗಳನ್ನು ಗುರುತಿಸಿ ಓದುವುದು.", "ದಿನಪತ್ರಿಕೆ", "ವ್ಯಾವಹಾರಿಕ ಓದು"],
-        ["ಜೋಡಿ ಸಂಖ್ಯಾ ರಸಪ್ರಶ್ನೆ", "ಇಬ್ಬರು ವಿದ್ಯಾರ್ಥಿಗಳು ಪರಸ್ಪರ 4 ಅಂಕಿಯ ಸಂಖ್ಯೆಗಳನ್ನು ಕೇಳಿ ಬರೆಯಿಸುವ ಜೋಡಿ ಚಟುವಟಿಕೆ.", "ಜೋಡಿ ಹಾಳೆ", "ಸಹಪಾಠಿ ಕಲಿಕೆ"],
-        ["ಮೌಖಿಕ ಅಭ್ಯಾಸ (7-9)", "100 ರಿಂದ 9999 ರೊಳಗಿನ 100 ಹೆಚ್ಚು/ಕಡಿಮೆ, 1000 ಹೆಚ್ಚು/ಕಡಿಮೆ ಮೌಖಿಕ ಅಭ್ಯಾಸ.", "ಮೌಖಿಕ ಕಾರ್ಡ್", "ಮೌಖಿಕ (7-9)"],
-        ["LO-1 ಸಂಖ್ಯಾ ಜ್ಞಾನ ಮೌಲ್ಯಮಾಪನ", "4 ಅಂಕಿಯ ಸಂಖ್ಯೆಗಳ ಓದು, ಬರವಣಿಗೆ, ಅರ್ಥೈಸಿಕೊಳ್ಳುವಿಕೆ ಮತ್ತು ಮೌಖಿಕ ಪರಿಶೀಲನೆ.", "ಮೌಲ್ಯಮಾಪನ ಪಟ್ಟಿ", "LO-1 ಸಾಧನೆ"]
-      ]
-    },
-    lo2: {
-      "4-5": [
-        ["1 & 2 ಅಂಕಿ ಸಂಕಲನ (ದಶಕ ರಹಿತ/ಸಹಿತ)", "1 ರಿಂದ 999 ವ್ಯಾಪ್ತಿಯಲ್ಲಿ 1 ಮತ್ತು 2 ಅಂಕಿಗಳ ಸಂಕಲನ ಹಾಗೂ ದಶಕದ ಪರಿಕಲ್ಪನೆ.", "ಕಡ್ಡಿ ಕಟ್ಟುಗಳು", "ಸಂಕಲನ ಪಾಯ"],
-        ["3 ಅಂಕಿ ಸಂಕಲನ ಅಭ್ಯಾಸ", "100 ರಿಂದ 999 ರೊಳಗಿನ 3 ಅಂಕಿಗಳ ದಶಕ ಸಹಿತ ಸಂಕಲನ (ಉದಾ: 456 + 278).", "ಕಾರ್ಯಹಾಳೆ", "3 ಅಂಕಿ ಸಂಕಲನ"],
-        ["ಮೌಖಿಕ ಸಂಕಲನ (11-14)", "ಸಣ್ಣ ಸಂಖ್ಯೆಗಳ ಹಾಗೂ 10, 100 ರ ಗುಣಕಗಳ ಮೌಖಿಕ ಸಂಕಲನ ಅಭ್ಯಾಸ.", "ಮೌಖಿಕ ಪ್ರಶ್ನೆ", "ಮೌಖಿಕ (11-14)"],
-        ["1 & 2 ಅಂಕಿ ವ್ಯವಕಲನ (ದಶಕ ರಹಿತ/ಸಹಿತ)", "ದಶಕ (ಸಾಲ) ಪಡೆದು 2 ಅಂಕಿಯ ವ್ಯವಕಲನ ಮಾಡುವ ವಿಧಾನವನ್ನು ಬ್ಲಾಕ್‌ಗಳಿಂದ ತಿಳಿಸುವುದು.", "ಬೇಸ್-ಟೆನ್ ಬ್ಲಾಕ್", "ವ್ಯವಕಲನ ಪಾಯ"],
-        ["3 ಅಂಕಿ ವ್ಯವಕಲನ ಅಭ್ಯಾಸ", "100 ರಿಂದ 999 ರೊಳಗಿನ 3 ಅಂಕಿಗಳ ದಶಕ ಸಹಿತ ವ್ಯವಕಲನ (ಶೂನ್ಯ ಸಹಿತ: 500 - 235).", "ಕಾರ್ಯಹಾಳೆ", "3 ಅಂಕಿ ವ್ಯವಕಲನ"],
-        ["ಮೌಖಿಕ ವ್ಯವಕಲನ (16-19)", "100 ರೊಳಗಿನ ಸರಳ ವ್ಯವಕಲನಗಳನ್ನು ಮೌಖಿಕವಾಗಿ ವೇಗವಾಗಿ ಹೇಳುವ ಅಭ್ಯಾಸ.", "ಮೌಖಿಕ ಕಾರ್ಡ್", "ಮೌಖಿಕ (16-19)"],
-        ["ಮಗ್ಗಿಗಳ ಅಭ್ಯಾಸ (2 ರಿಂದ 10)", "2 ರಿಂದ 10 ರವರೆಗಿನ ಮಗ್ಗಿಗಳನ್ನು ಲಯಬದ್ಧವಾಗಿ ಹೇಳುವುದು ಮತ್ತು ನಡುವಿನ ಮಗ್ಗಿ ಕೇಳುವುದು.", "ಮಗ್ಗಿ ಚಾರ್ಟ್", "ಮಗ್ಗಿ ವೇಗ"],
-        ["1 ಅಂಕಿ ಗುಣಾಕಾರ", "ಗುಣಾಕಾರ ಎಂದರೆ ಪುನರಾವರ್ತಿತ ಸಂಕಲನ ಎಂದು ತಿಳಿಸಿ, 2 ಅಂಕಿಗೆ 1 ಅಂಕಿಯಿಂದ ಗುಣಿಸುವುದು.", "ಮಣಿಗಳು", "1 ಅಂಕಿ ಗುಣಾಕಾರ"],
-        ["2 ಅಂಕಿ ಗುಣಾಕಾರ (ಮೊತ್ತ 999 ಮೀರದಂತೆ)", "2 ಅಂಕಿಯ ಸಂಖ್ಯೆಗೆ 2 ಅಂಕಿಯಿಂದ ಗುಣಿಸುವ ಅಭ್ಯಾಸ (ಉದಾ: 24 x 15).", "ನೋಟ್‌ಬುಕ್", "2 ಅಂಕಿ ಗುಣಾಕಾರ"],
-        ["3 ಅಂಕಿ ಗುಣಾಕಾರ & ಮೌಖಿಕ (3-5)", "3 ಅಂಕಿಗೆ 1 ಅಂಕಿಯಿಂದ ಗುಣಿಸುವುದು (ಉದಾ: 215 x 4) ಮತ್ತು ಮೌಖಿಕ ಗುಣಾಕಾರ (3-5).", "ಕಾರ್ಯಹಾಳೆ", "ಮೌಖಿಕ (3-5)"],
-        ["ಭಾಗಾಕಾರ ಪರಿಕಲ್ಪನೆ (ಸಮ ಹಂಚಿಕೆ)", "ವಸ್ತುಗಳನ್ನು ಸಮವಾಗಿ ಹಂಚುವ ಮೂಲಕ ಭಾಗಾಕಾರದ ಅರ್ಥವನ್ನು ಪ್ರಾಯೋಗಿಕವಾಗಿ ತಿಳಿಸುವುದು.", "ಬಳಪ/ಗೋಲಿ", "ಭಾಗಾಕಾರ ಅರ್ಥ"],
-        ["1 ಅಂಕಿ ಭಾಗಾಕಾರ (ಶೇಷ ರಹಿತ/ಸಹಿತ)", "2 ಅಂಕಿಯ ಸಂಖ್ಯೆಯನ್ನು 1 ಅಂಕಿಯಿಂದ ಭಾಗಿಸುವುದು ಮತ್ತು ಶೇಷ ಗುರುತಿಸುವುದು.", "ಕಪ್ಪುಹಲಗೆ", "1 ಅಂಕಿ ಭಾಗಾಕಾರ"],
-        ["2 & 3 ಅಂಕಿ ಭಾಗಾಕಾರ (1-999)", "3 ಅಂಕಿಯ ಸಂಖ್ಯೆಯನ್ನು 1 ಅಥವಾ 2 ಅಂಕಿಯಿಂದ ಭಾಗಿಸುವುದು (ಉದಾ: 365 ÷ 5).", "ಕಾರ್ಯಹಾಳೆ", "3 ಅಂಕಿ ಭಾಗಾಕಾರ"],
-        ["ಮೌಖಿಕ ಭಾಗಾಕಾರ (7-9)", "ಮಗ್ಗಿ ಆಧಾರಿತ ಸರಳ ಭಾಗಾಕಾರಗಳನ್ನು (ಉದಾ: 45 ÷ 5, 100 ÷ 10) ಮೌಖಿಕವಾಗಿ ಕೇಳುವುದು.", "ಮೌಖಿಕ ಕಾರ್ಡ್", "ಮೌಖಿಕ (7-9)"],
-        ["LO-2 ನಾಲ್ಕು ಮೂಲ ಕ್ರಿಯೆ ಮೌಲ್ಯಮಾಪನ", "3 ಅಂಕಿಯ ಸಂಕಲನ, ವ್ಯವಕಲನ, ಗುಣಾಕಾರ, ಭಾಗಾಕಾರ ಮತ್ತು ಮೌಖಿಕ ಪರಿಶೀಲನೆ.", "ಮೌಲ್ಯಮಾಪನ ಪಟ್ಟಿ", "LO-2 ಸಾಧನೆ"]
-      ],
-      "6-10": [
-        ["3 & 4 ಅಂಕಿ ಸಂಕಲನ ಅಭ್ಯಾಸ", "1 ರಿಂದ 9999 ವ್ಯಾಪ್ತಿಯಲ್ಲಿ 4 ಅಂಕಿಯ ದಶಕ ಸಹಿತ ಸಂಕಲನ (ಉದಾ: 4567 + 2895).", "ಕಾರ್ಯಹಾಳೆ", "4 ಅಂಕಿ ಸಂಕಲನ"],
-        ["ಮೂರು ಸಂಖ್ಯೆಗಳ ಸಂಕಲನ & ಮೌಖಿಕ (11-14)", "ಮೂರು 4 ಅಂಕಿ ಸಂಖ್ಯೆಗಳ ಸಂಕಲನ ಮತ್ತು 100/1000 ಗುಣಕಗಳ ಮೌಖಿಕ ಸಂಕಲನ.", "ಮೌಖಿಕ ಪ್ರಶ್ನೆ", "ಮೌಖಿಕ (11-14)"],
-        ["3 & 4 ಅಂಕಿ ವ್ಯವಕಲನ ಅಭ್ಯಾಸ", "1 ರಿಂದ 9999 ವ್ಯಾಪ್ತಿಯಲ್ಲಿ 4 ಅಂಕಿಯ ದಶಕ ಸಹಿತ ವ್ಯವಕಲನ (ಉದಾ: 8000 - 3456).", "ಕಾರ್ಯಹಾಳೆ", "4 ಅಂಕಿ ವ್ಯವಕಲನ"],
-        ["ವ್ಯವಕಲನ ತಾಳೆ & ಮೌಖಿಕ (16-19)", "ಸಂಕಲನದ ಮೂಲಕ ವ್ಯವಕಲನ ಉತ್ತರ ತಾಳೆ ನೋಡುವುದು ಮತ್ತು ಮೌಖಿಕ ವ್ಯವಕಲನ (16-19).", "ಕಪ್ಪುಹಲಗೆ", "ಮೌಖಿಕ (16-19)"],
-        ["ಮಗ್ಗಿಗಳ ಪುನರಾವರ್ತನೆ (2 ರಿಂದ 20)", "11 ರಿಂದ 20 ರವರೆಗಿನ ಮಗ್ಗಿಗಳ ವೇಗವಾದ ಮೌಖಿಕ ಅಭ್ಯಾಸ.", "ಮಗ್ಗಿ ಚಾರ್ಟ್", "ಮಗ್ಗಿ ನಿಖರತೆ"],
-        ["1 & 2 ಅಂಕಿ ಗುಣಾಕಾರ ಪುನರಾವರ್ತನೆ", "3 ಅಂಕಿಯ ಸಂಖ್ಯೆಗೆ 1 ಮತ್ತು 2 ಅಂಕಿಯಿಂದ ಗುಣಿಸುವ ವೇಗದ ಅಭ್ಯಾಸ.", "ನೋಟ್‌ಬುಕ್", "ಗುಣಾಕಾರ ವೇಗ"],
-        ["3 ಅಂಕಿ ಗುಣಾಕಾರ (ಮೊತ್ತ 9999 ಮೀರದಂತೆ)", "3 ಅಂಕಿ x 2 ಅಂಕಿ ಮತ್ತು 4 ಅಂಕಿ x 1 ಅಂಕಿ ಗುಣಾಕಾರ (ಉದಾ: 325 x 24).", "ಕಾರ್ಯಹಾಳೆ", "3/4 ಅಂಕಿ ಗುಣಾಕಾರ"],
-        ["10, 100, 1000 ರಿಂದ ಗುಣಾಕಾರ & ಮೌಖಿಕ (3-5)", "ಶೂನ್ಯಗಳಿರುವ ಸಂಖ್ಯೆಗಳಿಂದ ತ್ವರಿತ ಗುಣಾಕಾರ ಹಾಗೂ ಮೌಖಿಕ ಗುಣಾಕಾರ (3-5).", "ಫ್ಲ್ಯಾಶ್‌ಕಾರ್ಡ್", "ಮೌಖಿಕ (3-5)"],
-        ["ಭಾಜ್ಯತೆಯ ನಿಯಮಗಳು (2, 3, 5, 10)", "ಭಾಗಾಕಾರವನ್ನು ಸುಲಭಗೊಳಿಸಲು 2, 3, 5, 10 ರ ಭಾಜ್ಯತೆಯ ನಿಯಮಗಳನ್ನು ತಿಳಿಸುವುದು.", "ನಿಯಮ ಚಾರ್ಟ್", "ಭಾಗಾಕಾರ ಸುಲಭ"],
-        ["1 & 2 ಅಂಕಿ ಭಾಗಾಕಾರ ಪುನರಾವರ್ತನೆ", "3 ಅಂಕಿಯ ಸಂಖ್ಯೆಯನ್ನು 1 ಮತ್ತು 2 ಅಂಕಿಯಿಂದ ಭಾಗಿಸುವ ಅಭ್ಯಾಸ.", "ನೋಟ್‌ಬುಕ್", "ಭಾಗಾಕಾರ ಪಾಯ"],
-        ["3 & 4 ಅಂಕಿ ಭಾಗಾಕಾರ (1-9999)", "4 ಅಂಕಿಯ ಸಂಖ್ಯೆಯನ್ನು 1 ಅಂಕಿಯಿಂದ ಭಾಗಿಸುವುದು (ಉದಾ: 4824 ÷ 6).", "ಕಾರ್ಯಹಾಳೆ", "4 ಅಂಕಿ ಭಾಗಾಕಾರ"],
-        ["4 ಅಂಕಿಗೆ 2 ಅಂಕಿ ಭಾಗಾಕಾರ", "4 ಅಂಕಿಯ ಸಂಖ್ಯೆಯನ್ನು 2 ಅಂಕಿಯಿಂದ ಭಾಗಿಸುವುದು (ಉದಾ: 6480 ÷ 15) ಮತ್ತು ಮಧ್ಯದಲ್ಲಿ 0 ಬರುವ ನಿಯಮ.", "ಕಪ್ಪುಹಲಗೆ", "2 ಅಂಕಿ ಭಾಜಕ"],
-        ["ಭಾಗಾಕಾರದ ತಾಳೆ ಸೂತ್ರ", "ಭಾಜ್ಯ = (ಭಾಜಕ × ಭಾಗಲಬ್ಧ) + ಶೇಷ ಎಂಬ ಸೂತ್ರದಿಂದ ಸ್ವಯಂ ತಾಳೆ ನೋಡುವುದು.", "ನೋಟ್‌ಬುಕ್", "ಸ್ವಯಂ ಪರಿಶೀಲನೆ"],
-        ["ಮೌಖಿಕ ಭಾಗಾಕಾರ (7-9) & ಮಿಶ್ರ ಲೆಕ್ಕ", "1000 ÷ 10, 500 ÷ 5 ಮೌಖಿಕ ಭಾಗಾಕಾರ ಮತ್ತು ನಾಲ್ಕೂ ಕ್ರಿಯೆಗಳ ಮಿಶ್ರ ಅಭ್ಯಾಸ.", "ಮೌಖಿಕ ಕಾರ್ಡ್", "ಮೌಖಿಕ (7-9)"],
-        ["LO-2 ನಾಲ್ಕು ಮೂಲ ಕ್ರಿಯೆ ಮೌಲ್ಯಮಾಪನ", "4 ಅಂಕಿಯ ಸಂಕಲನ, ವ್ಯವಕಲನ, ಗುಣಾಕಾರ, ಭಾಗಾಕಾರ ಮತ್ತು ಮೌಖಿಕ ಪರಿಶೀಲನೆ.", "ಮೌಲ್ಯಮಾಪನ ಪಟ್ಟಿ", "LO-2 ಸಾಧನೆ"]
-      ]
-    },
-    lo3: {
-      "4-5": [
-        ["ವಾಕ್ಯರೂಪದ ಲೆಕ್ಕ ಓದುವ ವಿಧಾನ", "ಲೆಕ್ಕವನ್ನು ನಿಧಾನವಾಗಿ ಓದಿ 'ಏನು ಕೊಟ್ಟಿದ್ದಾರೆ?' ಮತ್ತು 'ಏನು ಕೇಳಿದ್ದಾರೆ?' ಗುರುತಿಸುವುದು.", "ಲೆಕ್ಕದ ಕಾರ್ಡ್", "ಅರ್ಥಗ್ರಹಣ"],
-        ["ಸೂಚಕ ಪದಗಳ (Keywords) ಪರಿಚಯ", "ಒಟ್ಟು, ಸೇರಿಸಿ (ಸಂಕಲನ); ಉಳಿದವು, ವ್ಯತ್ಯಾಸ (ವ್ಯವಕಲನ) ಎಂಬ ಪದಗಳನ್ನು ಗುರುತಿಸುವುದು.", "ಪದಗಳ ಚಾರ್ಟ್", "ಕ್ರಿಯೆ ಆಯ್ಕೆ"],
-        ["ಸಂಕಲನದ ವಾಕ್ಯರೂಪದ ಲೆಕ್ಕಗಳು (1-999)", "ಶಾಲೆ, ಹಣ್ಣು, ಪುಸ್ತಕ ಆಧಾರಿತ 3 ಅಂಕಿಯ ಸಂಕಲನದ ವಾಕ್ಯರೂಪದ ಲೆಕ್ಕಗಳು.", "ಕಾರ್ಯಹಾಳೆ", "ಸಂಕಲನ ಅನ್ವಯ"],
-        ["ವ್ಯವಕಲನದ ವಾಕ್ಯರೂಪದ ಲೆಕ್ಕಗಳು (1-999)", "ಖರ್ಚು, ಉಳಿಕೆ, ಹೋಲಿಕೆ ಆಧಾರಿತ 3 ಅಂಕಿಯ ವ್ಯವಕಲನದ ವಾಕ್ಯರೂಪದ ಲೆಕ್ಕಗಳು.", "ಕಾರ್ಯಹಾಳೆ", "ವ್ಯವಕಲನ ಅನ್ವಯ"],
-        ["ಸಂಕಲನ-ವ್ಯವಕಲನ ವ್ಯತ್ಯಾಸ ಗುರುತಿಸು", "4 ಲೆಕ್ಕಗಳನ್ನು ನೀಡಿ ಯಾವ ಕ್ರಿಯೆ ಮಾಡಬೇಕು ಎಂದು ಮಾತ್ರ ಗುರುತಿಸುವ ಜೋಡಿ ಆಟ.", "ಜೋಡಿ ಹಾಳೆ", "ತಾರ್ಕಿಕ ಆಯ್ಕೆ"],
-        ["ಗುಣಾಕಾರದ ವಾಕ್ಯರೂಪದ ಲೆಕ್ಕಗಳು", "'ಒಂದರ ಬೆಲೆಯಿಂದ ಹಲವು ವಸ್ತುಗಳ ಬೆಲೆ' ಕಂಡುಹಿಡಿಯುವ 1-999 ವ್ಯಾಪ್ತಿಯ ಲೆಕ್ಕಗಳು.", "ಅಂಗಡಿ ಕಾರ್ಡ್", "ಗುಣಾಕಾರ ಅನ್ವಯ"],
-        ["ಸಾಲು ಮತ್ತು ಗುಂಪುಗಳ ಲೆಕ್ಕಗಳು", "ಒಂದು ಸಾಲಿನಲ್ಲಿ 15 ಗಿಡಗಳಿದ್ದರೆ 6 ಸಾಲುಗಳಲ್ಲಿ ಎಷ್ಟು? ಎಂಬಂತಹ ಗುಣಾಕಾರದ ಲೆಕ್ಕಗಳು.", "ಚಿತ್ರ ಕಾರ್ಡ್", "ದೃಶ್ಯ ಗಣಿತ"],
-        ["ಭಾಗಾಕಾರದ ವಾಕ್ಯರೂಪದ ಲೆಕ್ಕಗಳು", "'ಸಮ ಹಂಚಿಕೆ' ಮತ್ತು 'ಹಲವರಿಂದ ಒಂದರ ಬೆಲೆ' ಕಂಡುಹಿಡಿಯುವ ಲೆಕ್ಕಗಳು.", "ನೋಟ್‌ಬುಕ್", "ಭಾಗಾಕಾರ ಅನ್ವಯ"],
-        ["ಹಂಚಿಕೆ ಮತ್ತು ಉಳಿಕೆ (ಶೇಷ)", "ಚಾಕೊಲೇಟ್ ಅಥವಾ ನೋಟ್‌ಬುಕ್ ಸಮವಾಗಿ ಹಂಚಿದಾಗ ಎಷ್ಟು ಉಳಿಯುತ್ತದೆ ಎಂಬ ಲೆಕ್ಕ.", "ನೈಜ ವಸ್ತುಗಳು", "ಶೇಷದ ಅರ್ಥ"],
-        ["U-P-S-C ಹಂತಗಳ ಅಭ್ಯಾಸ", "ಅರ್ಥೈಸಿಕೊ, ಯೋಜಿಸು, ಬಿಡಿಸು, ಪರಿಶೀಲಿಸು ಎಂಬ 4 ಹಂತಗಳಲ್ಲಿ ಲೆಕ್ಕ ಬಿಡಿಸುವುದು.", "ಹಂತಗಳ ಚಾರ್ಟ್", "ಕ್ರಮಬದ್ಧತೆ"],
-        ["ಎರಡು ಹಂತದ ಸರಳ ಲೆಕ್ಕಗಳು", "ಮೊದಲು ಸಂಕಲನ ಮಾಡಿ ನಂತರ ವ್ಯವಕಲನ ಮಾಡುವ 2 ಹಂತದ ಸರಳ ಲೆಕ್ಕಗಳು.", "ಕಪ್ಪುಹಲಗೆ", "ಬಹು-ಹಂತದ ಚಿಂತನೆ"],
-        ["ಚಿತ್ರ ನೋಡಿ ವಾಕ್ಯರೂಪದ ಲೆಕ್ಕ ರಚನೆ", "ಮಾರುಕಟ್ಟೆ ಚಿತ್ರ ನೋಡಿ ವಿದ್ಯಾರ್ಥಿಗಳೇ ಸ್ವತಃ 1 ವಾಕ್ಯರೂಪದ ಲೆಕ್ಕ ತಯಾರಿಸುವುದು.", "ಚಿತ್ರ ಚಾರ್ಟ್", "ಸೃಜನಶೀಲತೆ"],
-        ["ಮೌಖಿಕ ವಾಕ್ಯರೂಪದ ಲೆಕ್ಕಗಳು (11-14)", "ಸಣ್ಣ ವಾಕ್ಯರೂಪದ ಲೆಕ್ಕಗಳನ್ನು ಮೌಖಿಕವಾಗಿ ಕೇಳಿ ತಕ್ಷಣ ಉತ್ತರ ಪಡೆಯುವ ಅಭ್ಯಾಸ.", "ಮೌಖಿಕ ಪ್ರಶ್ನೆ", "ಮೌಖಿಕ (11-14)"],
-        ["ಗುಂಪು ಕಾರ್ಯ ಮತ್ತು ಪ್ರಸ್ತುತಿ", "ಗುಂಪಿನಲ್ಲಿ 4 ಲೆಕ್ಕ ಬಿಡಿಸಿ ಪ್ರತಿ ಗುಂಪು 1 ಲೆಕ್ಕವನ್ನು ಕಪ್ಪುಹಲಗೆಯ ಮೇಲೆ ವಿವರಿಸುವುದು.", "ಗುಂಪು ಹಾಳೆ", "ಪ್ರಸ್ತುತಿ ಕೌಶಲ್ಯ"],
-        ["LO-3 ವಾಕ್ಯರೂಪದ ಲೆಕ್ಕ ಮೌಲ್ಯಮಾಪನ", "ನಾಲ್ಕೂ ಮೂಲ ಕ್ರಿಯೆಗಳು ಮತ್ತು ಮೌಖಿಕ (11-14) ವಾಕ್ಯರೂಪದ ಲೆಕ್ಕಗಳ ಪರಿಶೀಲನೆ.", "ಮೌಲ್ಯಮಾಪನ ಪಟ್ಟಿ", "LO-3 ಸಾಧನೆ"]
-      ],
-      "6-10": [
-        ["ವಾಕ್ಯರೂಪದ ಲೆಕ್ಕದ ಆಳವಾದ ವಿಶ್ಲೇಷಣೆ", "ದೊಡ್ಡ ಲೆಕ್ಕಗಳಲ್ಲಿ ಕೊಟ್ಟಿರುವ ದತ್ತಾಂಶ, ಷರತ್ತು ಮತ್ತು ಕೇಳಿರುವ ಪ್ರಶ್ನೆಯನ್ನು ಪ್ರತ್ಯೇಕಿಸುವುದು.", "ಲೆಕ್ಕದ ಕಾರ್ಡ್", "ವಿಶ್ಲೇಷಣಾ ಶಕ್ತಿ"],
-        ["ಸಂಕಲನದ ಲೆಕ್ಕಗಳು (1-9999)", "ಊರಿನ ಜನಸಂಖ್ಯೆ, ಚುನಾವಣಾ ಮತಗಳು, ಒಟ್ಟು ಆದಾಯದ 4 ಅಂಕಿ ಸಂಕಲನ ಲೆಕ್ಕಗಳು.", "ಕಾರ್ಯಹಾಳೆ", "ಸಂಕಲನ ನಿಖರತೆ"],
-        ["ವ್ಯವಕಲನದ ಲೆಕ್ಕಗಳು (1-9999)", "ವಾರ್ಷಿಕ ಉಳಿತಾಯ, ಎರಡು ನಗರಗಳ ಜನಸಂಖ್ಯೆ ವ್ಯತ್ಯಾಸದ 4 ಅಂಕಿ ಲೆಕ್ಕಗಳು.", "ಕಾರ್ಯಹಾಳೆ", "ವ್ಯವಕಲನ ನಿಖರತೆ"],
-        ["ಗುಣಾಕಾರದ ಲೆಕ್ಕಗಳು (1-9999)", "ಕಾರ್ಖಾನೆ ಉತ್ಪಾದನೆ, ಶಾಲಾ ಪ್ರವಾಸದ ಒಟ್ಟು ಖರ್ಚು ಕಂಡುಹಿಡಿಯುವ ಲೆಕ್ಕಗಳು.", "ನೋಟ್‌ಬುಕ್", "ಗುಣಾಕಾರ ಅನ್ವಯ"],
-        ["ಭಾಗಾಕಾರದ ಲೆಕ್ಕಗಳು (1-9999)", "ದೊಡ್ಡ ಮೊತ್ತವನ್ನು ಸಮವಾಗಿ ಹಂಚುವುದು ಮತ್ತು ಏಕಮಾನ ಪದ್ಧತಿ (Unitary Method) ಲೆಕ್ಕಗಳು.", "ನೋಟ್‌ಬುಕ್", "ಭಾಗಾಕಾರ ಅನ್ವಯ"],
-        ["ಮಿಶ್ರ ಕ್ರಿಯೆ (ಸಂಕಲನ + ವ್ಯವಕಲನ)", "ಬ್ಯಾಂಕ್ ಖಾತೆಯಲ್ಲಿ ಹಣ ಜಮೆ ಮತ್ತು ಹಿಂಪಡೆಯುವಿಕೆಯ 2 ಹಂತದ ಲೆಕ್ಕಗಳು.", "ಸನ್ನಿವೇಶ ಕಾರ್ಡ್", "ಬಹು-ಹಂತದ ಗಣಿತ"],
-        ["ಮಿಶ್ರ ಕ್ರಿಯೆ (ಗುಣಾಕಾರ + ಸಂಕಲನ)", "ಬೇರೆ ಬೇರೆ ದರದ ವಸ್ತುಗಳನ್ನು ಖರೀದಿಸಿ ಒಟ್ಟು ಬಿಲ್ ಕಂಡುಹಿಡಿಯುವ ಲೆಕ್ಕಗಳು.", "ದರಪಟ್ಟಿ", "ವ್ಯಾವಹಾರಿಕ ಗಣಿತ"],
-        ["ಮಿಶ್ರ ಕ್ರಿಯೆ (ಗುಣಾಕಾರ + ಭಾಗಾಕಾರ)", "ಒಟ್ಟು ಉತ್ಪಾದನೆ ಕಂಡುಹಿಡಿದು ಹಲವು ಅಂಗಡಿಗಳಿಗೆ ಸಮವಾಗಿ ಹಂಚುವ ಲೆಕ್ಕಗಳು.", "ಕೇಸ್ ಸ್ಟಡಿ", "ಉನ್ನತ ತರ್ಕ"],
-        ["ಲಾಭ ಮತ್ತು ನಷ್ಟ (ಪ್ರಾಥಮಿಕ)", "ಕೊಂಡ ಬೆಲೆ ಮತ್ತು ಮಾರಿದ ಬೆಲೆ ಆಧರಿಸಿ ಲಾಭ/ನಷ್ಟ ಕಂಡುಹಿಡಿಯುವ ಲೆಕ್ಕಗಳು.", "ವ್ಯವಹಾರ ಕಾರ್ಡ್", "ಆರ್ಥಿಕ ಜ್ಞಾನ"],
-        ["ಸರಾಸರಿ ಕಂಡುಹಿಡಿಯುವ ಲೆಕ್ಕಗಳು", "5 ದಿನಗಳ ಆದಾಯ ಅಥವಾ ವಿದ್ಯಾರ್ಥಿಗಳ ಅಂಕಗಳ ಸರಾಸರಿ ಕಂಡುಹಿಡಿಯುವ ಲೆಕ್ಕಗಳು.", "ಕಪ್ಪುಹಲಗೆ", "ದತ್ತಾಂಶ ವಿಶ್ಲೇಷಣೆ"],
-        ["ಭಿನ್ನರಾಶಿ ಪದಗಳ ಅನ್ವಯ", "ಅರ್ಧ, ಕಾಲು, ಮುಕ್ಕಾಲು, ಒಂದೂವರೆ ಪದಗಳನ್ನು ವಾಕ್ಯರೂಪದ ಲೆಕ್ಕಗಳಲ್ಲಿ ಬಳಸುವುದು.", "ಭಿನ್ನರಾಶಿ ಕಾರ್ಡ್", "ವ್ಯಾವಹಾರಿಕ ಅರ್ಥ"],
-        ["ಸ್ವತಃ ವಾಕ್ಯರೂಪದ ಲೆಕ್ಕ ರಚನೆ", "ಕೊಟ್ಟಿರುವ 4 ಅಂಕಿಯ ಸಂಖ್ಯೆಗಳಿಂದ ಸ್ವತಃ ವ್ಯಾವಹಾರಿಕ ವಾಕ್ಯರೂಪದ ಲೆಕ್ಕ ತಯಾರಿಸುವುದು.", "ನೋಟ್‌ಬುಕ್", "ಸೃಜನಶೀಲತೆ"],
-        ["ಮೌಖಿಕ ವಾಕ್ಯರೂಪದ ಲೆಕ್ಕಗಳು (11-14)", "ನಿತ್ಯಜೀವನದ ತ್ವರಿತ ವಾಕ್ಯರೂಪದ ಪ್ರಶ್ನೆಗಳನ್ನು ಮೌಖಿಕವಾಗಿ ಬಿಡಿಸುವ ಅಭ್ಯಾಸ.", "ಮೌಖಿಕ ಪ್ರಶ್ನೆ", "ಮೌಖಿಕ (11-14)"],
-        ["ಗುಂಪು ಚರ್ಚೆ ಮತ್ತು ದೋಷ ತಿದ್ದುಪಡಿ", "ಕಠಿಣ ಲೆಕ್ಕಗಳನ್ನು ಗುಂಪಿನಲ್ಲಿ ಬಿಡಿಸಿ ಸರಿಯಾದ ಹಂತಗಳನ್ನು ಚರ್ಚಿಸುವುದು.", "ಗುಂಪು ಹಾಳೆ", "ಸಹಪಾಠಿ ಕಲಿಕೆ"],
-        ["LO-3 ವಾಕ್ಯರೂಪದ ಲೆಕ್ಕ ಮೌಲ್ಯಮಾಪನ", "ನಾಲ್ಕೂ ಮೂಲ ಕ್ರಿಯೆಗಳು ಮತ್ತು ಮೌಖಿಕ (11-14) ವಾಕ್ಯರೂಪದ ಲೆಕ್ಕಗಳ ಅಂತಿಮ ಪರಿಶೀಲನೆ.", "ಮೌಲ್ಯಮಾಪನ ಪಟ್ಟಿ", "LO-3 ಸಾಧನೆ"]
-      ]
-    },
-    lo4: {
-      "4-5": [
-        ["ನಾಣ್ಯ ಮತ್ತು ನೋಟುಗಳ ಪರಿಚಯ (ಹಣ)", "1, 2, 5, 10 ನಾಣ್ಯಗಳು ಹಾಗೂ 10 ರಿಂದ 500 ರವರೆಗಿನ ನೋಟುಗಳ ಪ್ರಾಯೋಗಿಕ ಪರಿಚಯ.", "ಆಟದ ಹಣ", "ಹಣದ ಗುರುತು"],
-        ["ಚಿಲ್ಲರೆ ಹಣದ ವಿನಿಮಯ", "100 ರೂ. ನೋಟನ್ನು 10, 20, 50 ರ ನೋಟುಗಳಲ್ಲಿ ಚಿಲ್ಲರೆ ಮಾಡುವ ಅಭ್ಯಾಸ.", "ನೋಟು & ನಾಣ್ಯ", "ವ್ಯವಹಾರ ಜ್ಞಾನ"],
-        ["ತರಗತಿ ಅಂಗಡಿ (ಖರೀದಿ-ಬಾಕಿ)", "1 ರಿಂದ 999 ರೂ. ಒಳಗಿನ ವಸ್ತು ಖರೀದಿಸಿ ಉಳಿದ ಚಿಲ್ಲರೆ ಹಣ ಲೆಕ್ಕ ಹಾಕುವುದು.", "ತರಗತಿ ಅಂಗಡಿ", "ಹಣದ ಅನ್ವಯ"],
-        ["ಸಣ್ಣ ಖರೀದಿ ಬಿಲ್ ತಯಾರಿಕೆ", "3-4 ವಸ್ತುಗಳ ದರ ನೋಡಿ ಸಣ್ಣ ಬಿಲ್ ತಯಾರಿಸಿ ಒಟ್ಟು ಮೊತ್ತ ಕಂಡುಹಿಡಿಯುವುದು.", "ಬಿಲ್ ಮಾದರಿ", "ಬಿಲ್ ಓದು"],
-        ["ಗಡಿಯಾರ ಓದುವುದು (ಸಮಯ)", "ಗಂಟೆ ಮತ್ತು ನಿಮಿಷದ ಮುಳ್ಳು ಗುರುತಿಸಿ ಪೂರ್ಣ ಗಂಟೆ, ಕಾಲು, ಅರ್ಧ ಸಮಯ ಹೇಳುವುದು.", "ಮಾದರಿ ಗಡಿಯಾರ", "ಸಮಯ ಓದು"],
-        ["ಕ್ಯಾಲೆಂಡರ್ ಓದು", "ಕ್ಯಾಲೆಂಡರ್ ನೋಡಿ ತಿಂಗಳು, ದಿನ, ವಾರ, ರಜಾದಿನ ಮತ್ತು ಹುಟ್ಟುಹಬ್ಬ ಗುರುತಿಸುವುದು.", "ಕ್ಯಾಲೆಂಡರ್", "ಕಾಲ ಗಣನೆ"],
-        ["ಸಮಯದ ಸರಳ ಲೆಕ್ಕಗಳು", "ಶಾಲೆ ಪ್ರಾರಂಭವಾಗುವ ಮತ್ತು ಬಿಡುವ ಸಮಯದ ನಡುವಿನ ಒಟ್ಟು ಗಂಟೆಗಳನ್ನು ಲೆಕ್ಕ ಹಾಕುವುದು.", "ಕಪ್ಪುಹಲಗೆ", "ಸಮಯ ವ್ಯತ್ಯಾಸ"],
-        ["ಉದ್ದದ ಅಳತೆ (ಸೆಂ.ಮೀ / ಮೀಟರ್)", "ಸ್ಕೇಲ್ ಬಳಸಿ ಪುಸ್ತಕ, ಪೆನ್ಸಿಲ್ ಅಳೆಯುವುದು ಹಾಗೂ 1 ಮೀಟರ್ = 100 ಸೆಂ.ಮೀ ತಿಳಿಯುವುದು.", "ಸ್ಕೇಲ್ & ಟೇಪ್", "ಉದ್ದ ಅಳತೆ"],
-        ["ತೂಕದ ಅಳತೆ (ಗ್ರಾಂ / ಕಿ.ಗ್ರಾಂ)", "1 ಕಿ.ಗ್ರಾಂ = 1000 ಗ್ರಾಂ, ಅರ್ಧ ಕಿ.ಗ್ರಾಂ = 500 ಗ್ರಾಂ ಎಂಬುದನ್ನು ತಕ್ಕಡಿಯಿಂದ ತಿಳಿಯುವುದು.", "ತಕ್ಕಡಿ & ಬಟ್ಟು", "ತೂಕ ಅಳತೆ"],
-        ["ಸಾಮರ್ಥ್ಯದ ಅಳತೆ (ಲೀಟರ್ / ಮಿ.ಲೀ)", "1 ಲೀಟರ್ = 1000 ಮಿ.ಲೀ; ಹಾಲು ಮತ್ತು ನೀರಿನ ಬಾಟಲಿ ಮೇಲಿನ ಅಳತೆ ಓದುವುದು.", "ಅಳತೆ ಪಾತ್ರೆ", "ಸಾಮರ್ಥ್ಯ ಜ್ಞಾನ"],
-        ["ದತ್ತಾಂಶ ಸಂಗ್ರಹಣೆ (Data)", "ತರಗತಿಯ ಮಕ್ಕಳ ಇಷ್ಟದ ಹಣ್ಣು ಅಥವಾ ಆಟದ ಮಾಹಿತಿ ಸಂಗ್ರಹಿಸಿ ಪಟ್ಟಿ ಮಾಡುವುದು.", "ದಾಖಲೆ ಪಟ್ಟಿ", "ದತ್ತಾಂಶ ಸಂಗ್ರಹ"],
-        ["ಚಿತ್ರನಕ್ಷೆ (Pictograph) ಓದು", "ಸರಳ ಚಿತ್ರನಕ್ಷೆ ನೋಡಿ ಅತಿ ಹೆಚ್ಚು, ಅತಿ ಕಡಿಮೆ ಮತ್ತು ಒಟ್ಟು ಸಂಖ್ಯೆ ಹೇಳುವುದು.", "ಚಿತ್ರನಕ್ಷೆ ಚಾರ್ಟ್", "ದತ್ತಾಂಶ ಓದು"],
-        ["ಪರಿಸರ ಅಳತೆ ಚಟುವಟಿಕೆ", "ತರಗತಿ ಕೊಠಡಿಯ ಉದ್ದ, ಟೇಬಲ್ ಎತ್ತರ ಅಳೆದು ನೋಟ್‌ಬುಕ್‌ನಲ್ಲಿ ದಾಖಲಿಸುವುದು.", "ಅಳತೆ ಟೇಪ್", "ಪ್ರಾಯೋಗಿಕ ಅಳತೆ"],
-        ["ಮೌಖಿಕ ಅನ್ವಯ (16-19)", "ಸಮಯ, ಹಣ, ಅಳತೆ ಮತ್ತು ದತ್ತಾಂಶ ಆಧಾರಿತ ಮೌಖಿಕ ವ್ಯಾವಹಾರಿಕ ಪ್ರಶ್ನೆಗಳು.", "ಮೌಖಿಕ ಪ್ರಶ್ನೆ", "ಮೌಖಿಕ (16-19)"],
-        ["LO-4 ನಿತ್ಯಜೀವನದ ಅನ್ವಯ ಮೌಲ್ಯಮಾಪನ", "ಸಮಯ, ಹಣ, ಅಳತೆ, ದತ್ತಾಂಶ ಮತ್ತು ಮೌಖಿಕ (16-19) ಪ್ರಶ್ನೆಗಳ ಪ್ರಾಯೋಗಿಕ ಪರಿಶೀಲನೆ.", "ಮೌಲ್ಯಮಾಪನ ಪಟ್ಟಿ", "LO-4 ಸಾಧನೆ"]
-      ],
-      "6-10": [
-        ["ಸಮಯದ ಪರಿವರ್ತನೆ & 24 ಗಂಟೆ ಗಡಿಯಾರ", "ಗಂಟೆ-ನಿಮಿಷ-ಸೆಕೆಂಡ್ ಪರಿವರ್ತನೆ ಹಾಗೂ ರೈಲ್ವೆ 24 ಗಂಟೆ ಗಡಿಯಾರದ ಸಮಯ ಓದುವುದು.", "ರೈಲ್ವೆ ವೇಳಾಪಟ್ಟಿ", "ಸಮಯ ನಿಖರತೆ"],
-        ["ಪ್ರಯಾಣದ ಅವಧಿ ಲೆಕ್ಕಾಚಾರ", "ಬಸ್/ರೈಲು ಹೊರಡುವ ಮತ್ತು ತಲುಪುವ ಸಮಯದಿಂದ ಪ್ರಯಾಣದ ಒಟ್ಟು ಅವಧಿ ಕಂಡುಹಿಡಿಯುವುದು.", "ವೇಳಾಪಟ್ಟಿ", "ಸಮಯ ಅನ್ವಯ"],
-        ["ದೊಡ್ಡ ಬಿಲ್ & ರಿಯಾಯಿತಿ (ಹಣ)", "1 ರಿಂದ 9999 ರೂ. ವ್ಯಾಪ್ತಿಯ ಖರೀದಿ ಬಿಲ್ ತಯಾರಿಸಿ ರಿಯಾಯಿತಿ (Discount) ಕಳೆಯುವುದು.", "ಖರೀದಿ ರಸೀದಿ", "ಆರ್ಥಿಕ ವ್ಯವಹಾರ"],
-        ["ಆದಾಯ, ಖರ್ಚು ಮತ್ತು ಉಳಿತಾಯ", "ಕುಟುಂಬದ ಮಾಸಿಕ ಬಜೆಟ್ ತಯಾರಿಸಿ ಉಳಿತಾಯ ಮತ್ತು ಲಾಭ-ನಷ್ಟ ಲೆಕ್ಕ ಹಾಕುವುದು.", "ಬಜೆಟ್ ಹಾಳೆ", "ಆರ್ಥಿಕ ಯೋಜನೆ"],
-        ["ಬ್ಯಾಂಕ್ ವ್ಯವಹಾರ & ಸರಳ ಬಡ್ಡಿ (ಪರಿಚಯ)", "ಬ್ಯಾಂಕ್ ಚಲನ್ ತುಂಬುವುದು ಹಾಗೂ ಅಸಲು, ಬಡ್ಡಿದರ, ಕಾಲ ಆಧಾರಿತ ಸರಳ ಬಡ್ಡಿ ತಿಳಿಯುವುದು.", "ಬ್ಯಾಂಕ್ ಚಲನ್", "ಬ್ಯಾಂಕಿಂಗ್ ಜ್ಞಾನ"],
-        ["ಮೆಟ್ರಿಕ್ ಅಳತೆಗಳ ಪರಿವರ್ತನೆ", "ಕಿ.ಮೀ-ಮೀಟರ್, ಕಿ.ಗ್ರಾಂ-ಗ್ರಾಂ, ಲೀಟರ್-ಮಿ.ಲೀ ಗಳ ದಶಮಾಂಶ ಪರಿವರ್ತನೆ ಅಭ್ಯಾಸ.", "ಅಳತೆ ಚಾರ್ಟ್", "ಏಕಮಾನ ಪರಿವರ್ತನೆ"],
-        ["ಸುತ್ತಳತೆ ಮತ್ತು ವಿಸ್ತೀರ್ಣ (ಅಳತೆ)", "ಆಯತಾಕಾರದ ಮೈದಾನ, ಹೊಲ ಅಥವಾ ಕೊಠಡಿಯ ಸುತ್ತಳತೆ ಮತ್ತು ವಿಸ್ತೀರ್ಣ ಕಂಡುಹಿಡಿಯುವುದು.", "ಅಳತೆ ಟೇಪ್", "ರೇಖಾಗಣಿತ ಅಳತೆ"],
-        ["ತೂಕ ಮತ್ತು ದರದ ಲೆಕ್ಕ", "1 ಕಿ.ಗ್ರಾಂ ಬೆಲೆ ಕೊಟ್ಟಾಗ 2.5 ಕಿ.ಗ್ರಾಂ ಅಥವಾ 750 ಗ್ರಾಂ ಬೆಲೆ ಕಂಡುಹಿಡಿಯುವುದು.", "ಮಾರುಕಟ್ಟೆ ದರಪಟ್ಟಿ", "ವ್ಯಾವಹಾರಿಕ ದರ"],
-        ["ಸಾಮರ್ಥ್ಯ ಮತ್ತು ಘನಫಲ (ನೀರಿನ ಟ್ಯಾಂಕ್)", "ದಿನನಿತ್ಯದ ನೀರಿನ ಬಳಕೆ ಮತ್ತು ಟ್ಯಾಂಕ್ ಸಾಮರ್ಥ್ಯದ ಲೀಟರ್ ಲೆಕ್ಕಾಚಾರ.", "ಲೆಕ್ಕದ ಕಾರ್ಡ್", "ಸಾಮರ್ಥ್ಯ ಅನ್ವಯ"],
-        ["ದತ್ತಾಂಶ ಸಂಗ್ರಹ & ಆವೃತ್ತಿ ಕೋಷ್ಟಕ", "ವಿದ್ಯಾರ್ಥಿಗಳ ಎತ್ತರ, ಅಂಕ ಅಥವಾ ಹಾಜರಾತಿ ಸಂಗ್ರಹಿಸಿ ಆವೃತ್ತಿ ಕೋಷ್ಟಕ (Tally Marks) ರಚನೆ.", "ದಾಖಲೆ ಪಟ್ಟಿ", "ದತ್ತಾಂಶ ವರ್ಗೀಕರಣ"],
-        ["ಸ್ತಂಭ ನಕ್ಷೆ (Bar Graph) ಓದು ಮತ್ತು ರಚನೆ", "ಮಳೆ, ಬೆಳೆ ಅಥವಾ ಅಂಕಗಳ ಸ್ತಂಭ ನಕ್ಷೆ ಓದಿ ಪ್ರಶ್ನೆಗಳಿಗೆ ಉತ್ತರಿಸುವುದು.", "ಗ್ರಾಫ್ ಹಾಳೆ", "ನಕ್ಷೆ ಗ್ರಹಿಕೆ"],
-        ["ಸರಾಸರಿ ಮತ್ತು ಶೇಕಡಾವಾರು (ವ್ಯಾವಹಾರಿಕ)", "ಪರೀಕ್ಷೆಯ ಅಂಕಗಳ ಶೇಕಡಾವಾರು ಮತ್ತು ಮಾಸಿಕ ಖರ್ಚಿನ ಸರಾಸರಿ ಕಂಡುಹಿಡಿಯುವುದು.", "ಅಂಕಪಟ್ಟಿ ಮಾದರಿ", "ದತ್ತಾಂಶ ವಿಶ್ಲೇಷಣೆ"],
-        ["ದೈನಂದಿನ ವ್ಯವಹಾರ ಯೋಜನೆ (Project)", "ಮನೆಯ 1 ವಾರದ ಖರ್ಚಿನ ದಾಖಲೆ ಮಾಡಿ ಒಟ್ಟು ಖರ್ಚು ಮತ್ತು ನಕ್ಷೆ ತಯಾರಿಸುವುದು.", "ಯೋಜನಾ ವಹಿ", "ನೈಜ ಅನ್ವಯ"],
-        ["ಮೌಖಿಕ ಅನ್ವಯ (16-19)", "ಸಮಯ, ಹಣ, ಅಳತೆ ಮತ್ತು ದತ್ತಾಂಶ ಆಧಾರಿತ ತ್ವರಿತ ಮೌಖಿಕ ಪ್ರಶ್ನೆಗಳು.", "ಮೌಖಿಕ ಪ್ರಶ್ನೆ", "ಮೌಖಿಕ (16-19)"],
-        ["LO-4 ನಿತ್ಯಜೀವನದ ಅನ್ವಯ ಮೌಲ್ಯಮಾಪನ", "ಸಮಯ, ಹಣ, ಅಳತೆ, ದತ್ತಾಂಶ ಮತ್ತು ಮೌಖಿಕ (16-19) ಕೌಶಲ್ಯಗಳ ಅಂತಿಮ ಪರಿಶೀಲನೆ.", "ಮೌಲ್ಯಮಾಪನ ಪಟ್ಟಿ", "LO-4 ಸಾಧನೆ"]
-      ]
-    }
-  };
-
-  /* ---------- CLASS-WISE DIFFERENTIATION ---------- */
-  function getClassProfile(cls) {
-    if (cls <= 5) {
-      return {
-        group: "4-5",
-        level: "ಪ್ರಾಥಮಿಕ ಹಂತ (ತರಗತಿ 4-5)",
-        range: "ಸಂಖ್ಯೆ/ಮೂಲಕ್ರಿಯೆ/ವಾಕ್ಯರೂಪ/ಅನ್ವಯ: 1 ರಿಂದ 999 (ಕನಿಷ್ಠ 3 ಅಂಕಿ)",
-        strategy: "4 ಮತ್ತು 5ನೇ ತರಗತಿಯವರಿಗೆ ಮೂರ್ತ ಸಾಧನಗಳನ್ನು (ಮಣಿಮಾಲೆ, ಕಡ್ಡಿ, ಆಟದ ಹಣ, ಗಡಿಯಾರ) ಬಳಸಿ 1 ರಿಂದ 999 ವ್ಯಾಪ್ತಿಯಲ್ಲಿ ಅಭ್ಯಾಸ ನೀಡಬೇಕು. ಪ್ರತಿ ಹಂತದಲ್ಲೂ ಮೌಖಿಕ ಗಣಿತಕ್ಕೆ ಒತ್ತು ನೀಡಬೇಕು.",
-        adaptNote: "ಸಂಖ್ಯಾ ಮಿತಿ 1 ರಿಂದ 999 ಇರಲಿ; ಪ್ರಾಯೋಗಿಕ ಸಾಧನಗಳನ್ನು ಬಳಸಿ."
-      };
-    } else if (cls <= 8) {
-      return {
-        group: "6-10",
-        level: "ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಹಂತ (ತರಗತಿ 6-8)",
-        range: "ಸಂಖ್ಯೆ/ಮೂಲಕ್ರಿಯೆ/ವಾಕ್ಯರೂಪ/ಅನ್ವಯ: 1 ರಿಂದ 9999 (ಕನಿಷ್ಠ 4 ಅಂಕಿ)",
-        strategy: "6 ರಿಂದ 8ನೇ ತರಗತಿಯವರಿಗೆ ಕಲಿಕಾ ಮಟ್ಟದ ಗುಂಪುಗಳನ್ನು (Ability Grouping) ಮಾಡಿ 4 ಅಂಕಿಯ (1 ರಿಂದ 9999) ಮೂಲ ಕ್ರಿಯೆಗಳು, ಬಹು-ಹಂತದ ವಾಕ್ಯರೂಪದ ಲೆಕ್ಕಗಳು ಮತ್ತು ನಿತ್ಯಜೀವನದ ಅನ್ವಯ ಅಭ್ಯಾಸ ನೀಡಬೇಕು.",
-        adaptNote: "ಸಂಖ್ಯಾ ಮಿತಿ 1 ರಿಂದ 9999 ಇರಲಿ; ಜೋಡಿ ಅಭ್ಯಾಸ ಮತ್ತು ತಾಳೆ ನೋಡುವಿಕೆ ಮಾಡಿಸಿ."
-      };
-    } else {
-      return {
-        group: "6-10",
-        level: "ಪ್ರೌಢ ಹಂತ (ತರಗತಿ 9-10)",
-        range: "ಸಂಖ್ಯೆ/ಮೂಲಕ್ರಿಯೆ/ವಾಕ್ಯರೂಪ/ಅನ್ವಯ: 1 ರಿಂದ 9999 (ಕನಿಷ್ಠ 4 ಅಂಕಿ)",
-        strategy: "9 ಮತ್ತು 10ನೇ ತರಗತಿಯ FLN ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಗೌರವಯುತ ಹಾಗೂ ವೇಗದ ಪರಿಹಾರ ಬೋಧನೆ ನಡೆಸಬೇಕು. 4 ಅಂಕಿಯ ನಿಖರ ಲೆಕ್ಕಾಚಾರ, ವ್ಯಾವಹಾರಿಕ ವಾಕ್ಯರೂಪದ ಲೆಕ್ಕಗಳು ಹಾಗೂ ಗ್ರಾಫ್/ಬಜೆಟ್ ಅನ್ವಯಕ್ಕೆ ಒತ್ತು ನೀಡಬೇಕು.",
-        adaptNote: "ಸಂಖ್ಯಾ ಮಿತಿ 1 ರಿಂದ 9999 ಇರಲಿ; ಪರೀಕ್ಷೆ ಮತ್ತು ನಿತ್ಯ ವ್ಯವಹಾರಕ್ಕೆ ಜೋಡಿಸಿ."
-      };
-    }
-  }
-
-  let selectedLO = "all";
-
-  /* ---------- INIT LO TABS ---------- */
-  function initTabs() {
-    const container = document.getElementById("sgkmath26-loTabs");
-    let html = `<button type="button" class="sgkmath26-tab sgkmath26-active" data-lo="all" onclick="sgkmath26_selectLO('all')">ಎಲ್ಲಾ ಕಲಿಕಾ ಫಲಗಳು (LO-1 ರಿಂದ LO-4)</button>`;
-    loKeys.forEach(k => {
-      html += `<button type="button" class="sgkmath26-tab" data-lo="${k}" onclick="sgkmath26_selectLO('${k}')">${LOs[k].short}</button>`;
-    });
-    container.innerHTML = html;
-    sgkmath26_selectLO("all");
-  }
-
-  window.sgkmath26_selectLO = function(lo) {
-    selectedLO = lo;
-    document.querySelectorAll("#sgkmath26-loTabs .sgkmath26-tab").forEach(btn => {
-      btn.classList.toggle("sgkmath26-active", btn.getAttribute("data-lo") === lo);
-    });
-    const descBox = document.getElementById("sgkmath26-loDesc");
-    if (lo === "all") {
-      descBox.innerHTML = `<b>ಸಮಗ್ರ ಕ್ರಿಯಾ ಯೋಜನೆ (LO-1 ರಿಂದ LO-4):</b> ಆಯ್ಕೆಮಾಡಿದ ದಿನಗಳನ್ನು ಸಮಾನವಾಗಿ ವಿಂಗಡಿಸಿ ಅಂಕಿ/ಸಂಖ್ಯೆಗಳ ಹಂತ (LO-1), ಮೂಲ ಕ್ರಿಯೆಗಳ ಹಂತ (LO-2), ವಾಕ್ಯರೂಪದ ಲೆಕ್ಕಗಳ ಹಂತ (LO-3) ಮತ್ತು ನಿತ್ಯಜೀವನದಲ್ಲಿ ಅನ್ವಯ ಹಂತ (LO-4) ಎಲ್ಲವನ್ನೂ ಒಳಗೊಂಡ ದಿನವಾರು ಯೋಜನೆ ತಯಾರಿಸಲಾಗುತ್ತದೆ.`;
-    } else {
-      descBox.innerHTML = `<b>${toEngNums(LOs[lo].title)}</b><br><span style="color:#475569;font-size:0.94rem;"><b>ಹಂತಗಳು:</b> ${toEngNums(LOs[lo].stages)}<br><b>ಉದ್ದೇಶ:</b> ${toEngNums(LOs[lo].goal)}</span>`;
-    }
-  };
-
-  /* ---------- BUILD DAY-WISE LIST FOR SELECTED DAYS ---------- */
-  function buildDayList(loKey, classGroup, totalDays) {
-    const base = activitiesDB[loKey][classGroup];
-    const result = [];
-    const extraActs = [
-      ["ಪರಿಹಾರ ಬೋಧನೆ ಮತ್ತು ಪುನರಾವರ್ತನೆ", "ಹಿಂದಿನ ದಿನಗಳಲ್ಲಿ ಕಠಿಣವೆನಿಸಿದ ಗಣಿತದ ಹಂತಗಳನ್ನು ಸಣ್ಣ ಗುಂಪುಗಳಲ್ಲಿ ಶಿಕ್ಷಕರ ಮಾರ್ಗದರ್ಶನದಲ್ಲಿ ಪುನರಾವರ್ತಿಸುವುದು.", "ಅಭ್ಯಾಸ ಪುಸ್ತಕ & ಕಾರ್ಡ್", "ದೋಷ ನಿವಾರಣೆ"],
-      ["ಸಹಪಾಠಿ ಕಲಿಕೆ (Peer Learning)", "ಮುಂದುವರಿದ ವಿದ್ಯಾರ್ಥಿಗಳೊಂದಿಗೆ FLN ವಿದ್ಯಾರ್ಥಿಗಳ ಜೋಡಿ ಮಾಡಿ ಲೆಕ್ಕ ಬಿಡಿಸುವ ಅಭ್ಯಾಸ.", "ಜೋಡಿ ಕಾರ್ಯಹಾಳೆ", "ಪರಸ್ಪರ ಸಹಕಾರ"],
-      ["ಗಣಿತ ಆಟಗಳು ಮತ್ತು ಮೌಖಿಕ ಅಭ್ಯಾಸ", "ಮಗ್ಗಿ ಸ್ಪರ್ಧೆ, ತ್ವರಿತ ಲೆಕ್ಕ ಮತ್ತು ಫ್ಲ್ಯಾಶ್‌ಕಾರ್ಡ್ ಆಟಗಳ ಮೂಲಕ ಗಣಿತದ ವೇಗ ಹೆಚ್ಚಿಸುವುದು.", "ಫ್ಲ್ಯಾಶ್‌ಕಾರ್ಡ್", "ಮೌಖಿಕ ವೇಗ"],
-      ["ವೈಯಕ್ತಿಕ ಪ್ರಗತಿ ಪರಿಶೀಲನೆ", "ಪ್ರತಿ ವಿದ್ಯಾರ್ಥಿಯ ಲೆಕ್ಕಗಳನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ಪರಿಶೀಲಿಸಿ ಪ್ರಗತಿ ವಹಿಯಲ್ಲಿ ದಾಖಲಿಸುವುದು.", "ಪ್ರಗತಿ ವಹಿ", "ನಿರಂತರ ಮೌಲ್ಯಮಾಪನ"],
-      ["ಸಮಗ್ರ ಅಭ್ಯಾಸ ಮತ್ತು ದೃಢೀಕರಣ", "ಲಿಖಿತ ಮತ್ತು ಮೌಖಿಕ ಎರಡೂ ಕೌಶಲ್ಯಗಳ ಒಟ್ಟು ಅಭ್ಯಾಸ ನೀಡಿ ಮುಂದಿನ ಹಂತಕ್ಕೆ ಸಿದ್ಧಗೊಳಿಸುವುದು.", "ಅಭ್ಯಾಸ ಹಾಳೆ", "ಸಾಮರ್ಥ್ಯ ದೃಢೀಕರಣ"]
-    ];
-
-    for (let i = 0; i < totalDays; i++) {
-      if (i < base.length) {
-        result.push({ lo: loKey, act: base[i] });
-      } else {
-        const cycleIdx = (i - base.length) % extraActs.length;
-        result.push({ lo: loKey, act: extraActs[cycleIdx] });
-      }
-    }
-    return result;
-  }
-
-  /* ---------- GENERATE ACTION PLAN ---------- */
-  window.sgkmath26_generatePlan = function() {
-    const school = toEngNums(document.getElementById("sgkmath26-school").value.trim()) || "ಸರ್ಕಾರಿ ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ";
-    const teacher = toEngNums(document.getElementById("sgkmath26-teacher").value.trim()) || "ವಿಷಯ ಶಿಕ್ಷಕರು";
-    const cls = parseInt(document.getElementById("sgkmath26-class").value, 10);
-    const totalDays = parseInt(document.getElementById("sgkmath26-days").value, 10);
-    const fromDate = toEngNums(document.getElementById("sgkmath26-from").value) || "____-__-__";
-    const toDate = toEngNums(document.getElementById("sgkmath26-to").value) || "____-__-__";
-
-    const profile = getClassProfile(cls);
-    let planRows = [];
-
-    if (selectedLO === "all") {
-      const baseCount = Math.floor(totalDays / 4);
-      let remainder = totalDays % 4;
-      loKeys.forEach(k => {
-        let countForLO = baseCount + (remainder > 0 ? 1 : 0);
-        if (remainder > 0) remainder--;
-        if (countForLO > 0) {
-          planRows = planRows.concat(buildDayList(k, profile.group, countForLO));
-        }
-      });
-    } else {
-      planRows = buildDayList(selectedLO, profile.group, totalDays);
-    }
-
-    const loHeadingText = selectedLO === "all"
-      ? "ಎಲ್ಲಾ FLN ಗಣಿತ ಕಲಿಕಾ ಫಲಗಳು (LO-1 ರಿಂದ LO-4)"
-      : LOs[selectedLO].title;
-
-    let html = `
-      <div class="sgkmath26-doc-header">
-        <h2 style="color:#0f172a; margin:0; font-size:1.45rem;">FLN ಗಣಿತ ದಿನವಾರು ಕ್ರಿಯಾ ಯೋಜನೆ (${totalDays} ದಿನಗಳು)</h2>
-        <h3 style="margin:6px 0 0; color:#334155; font-size:1.15rem;">${school}</h3>
-        <div class="sgkmath26-doc-meta">
-          <div><b>ವಿಷಯ:</b> ಗಣಿತ (FLN - ಕನ್ನಡ ಮಾಧ್ಯಮ)</div>
-          <div><b>ತರಗತಿ:</b> Class ${cls} (${profile.level})</div>
-          <div><b>ವಿಷಯ ಶಿಕ್ಷಕರು:</b> ${teacher}</div>
-          <div><b>ಅವಧಿ:</b> ${fromDate} ರಿಂದ ${toDate} (${totalDays} ದಿನ)</div>
+        <div class="sg_sa2_grid">
+          <div class="sg_sa2_field">
+            <label class="sg_sa2_label" for="sg_sa2_school_input">शाळेचे नाव (School Name)</label>
+            <input type="text" id="sg_sa2_school_input" class="sg_sa2_input" value="सरकारी उच्च प्राथमिक मराठी शाळा">
+          </div>
+          <div class="sg_sa2_field">
+            <label class="sg_sa2_label" for="sg_sa2_exam_input">परीक्षेचे नाव (Exam Name)</label>
+            <input type="text" id="sg_sa2_exam_input" class="sg_sa2_input" value="संकलित मूल्यमापन - 2 (SA-2 परीक्षा)">
+          </div>
+          <div class="sg_sa2_field">
+            <label class="sg_sa2_label" for="sg_sa2_year_input">शैक्षणिक वर्ष (Academic Year)</label>
+            <input type="text" id="sg_sa2_year_input" class="sg_sa2_input" value="2026-27">
+          </div>
+          <div class="sg_sa2_field">
+            <label class="sg_sa2_label" for="sg_sa2_date_input">दिनांक (Date)</label>
+            <input type="text" id="sg_sa2_date_input" class="sg_sa2_input" value="____ / ____ / 2026">
+          </div>
+          <div class="sg_sa2_field">
+            <label class="sg_sa2_label" for="sg_sa2_time_input">वेळ (Time)</label>
+            <input type="text" id="sg_sa2_time_input" class="sg_sa2_input" value="90 मिनिटे">
+          </div>
         </div>
-      </div>
 
-      <div class="sgkmath26-strategy">
-        <b>ಗುರಿ ಕಲಿಕಾ ಫಲ (Target LO):</b> ${toEngNums(loHeadingText)}<br>
-        <b>ಸಂಖ್ಯಾ ಮಿತಿ:</b> ${toEngNums(profile.range)}<br>
-        <b>Class ${cls} ಬೋಧನಾ ತಂತ್ರ:</b> ${toEngNums(profile.strategy)}
-      </div>
+        <!-- Marks Selection Tabs: 30 / 40 / 50 -->
+        <div class="sg_sa2_marks_bar" role="group" aria-label="गुण निवडा">
+          <span class="sg_sa2_marks_label">एकूण गुण निवडा:</span>
+          <button type="button" class="sg_sa2_marks_btn" data-marks="30">30 गुण (19 प्रश्न)</button>
+          <button type="button" class="sg_sa2_marks_btn sg_sa2_active" data-marks="40">40 गुण (24 प्रश्न)</button>
+          <button type="button" class="sg_sa2_marks_btn" data-marks="50">50 गुण (29 प्रश्न)</button>
+        </div>
 
-      <div class="sgkmath26-table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th style="width:10%; text-align:center;">ದಿನ</th>
-              <th style="width:17%;">ಕಲಿಕಾ ಫಲ</th>
-              <th style="width:21%;">ಚಟುವಟಿಕೆಯ ಹೆಸರು</th>
-              <th style="width:34%;">ವಿವರವಾದ ಅನುಷ್ಠಾನ (Class ${cls})</th>
-              <th style="width:18%;">ಸಾಮಗ್ರಿ &amp; ಮೌಲ್ಯಮಾಪನ</th>
-            </tr>
-          </thead>
-          <tbody>
-    `;
+        <!-- Action Buttons -->
+        <div class="sg_sa2_actions">
+          <button type="button" id="sg_sa2_btn_generate" class="sg_sa2_btn sg_sa2_btn_primary">
+            🔄 नवीन प्रश्नपत्रिका तयार करा
+          </button>
+          <button type="button" id="sg_sa2_btn_print" class="sg_sa2_btn sg_sa2_btn_print">
+            🖨️ प्रिंट / PDF डाउनलोड करा
+          </button>
+        </div>
+      </section>
 
-    planRows.forEach((item, idx) => {
-      const loLabel = item.lo.toUpperCase().replace("LO", "LO-");
-      const act = item.act;
-      html += `
-        <tr>
-          <td style="text-align:center; font-weight:700;">Day ${idx + 1}</td>
-          <td><span class="sgkmath26-badge">${loLabel}</span><br><span style="font-size:0.84rem; color:#475569;">${toEngNums(LOs[item.lo].short.split(": ")[1])}</span></td>
-          <td><b>${toEngNums(act[0])}</b></td>
-          <td>${toEngNums(act[1])}<br><span style="font-size:0.84rem; color:#475569;"><i>Class ${cls} ಸೂಚನೆ: ${toEngNums(profile.adaptNote)}</i></span></td>
-          <td><b>ಸಾಮಗ್ರಿ:</b> ${toEngNums(act[2])}<br><b>ಮೌಲ್ಯಮಾಪನ:</b> ${toEngNums(act[3])}</td>
-        </tr>
-      `;
-    });
+      <!-- Mode Selection Tabs -->
+      <nav class="sg_sa2_tabs sg_sa2_no_print" role="tablist" aria-label="दृश्य निवडा">
+        <button type="button" class="sg_sa2_tab_btn sg_sa2_active" data-tab="qp" role="tab">
+          1. फक्त प्रश्नपत्रिका
+        </button>
+        <button type="button" class="sg_sa2_tab_btn" data-tab="qp_lines" role="tab">
+          2. उत्तर लिहिण्याच्या ओळींसह प्रश्नपत्रिका
+        </button>
+        <button type="button" class="sg_sa2_tab_btn" data-tab="ak" role="tab">
+          3. उत्तरसूची (Answer Key)
+        </button>
+        <button type="button" class="sg_sa2_tab_btn" data-tab="bp" role="tab">
+          4. ब्लूप्रिंट (Blueprint)
+        </button>
+      </nav>
 
-    html += `
-          </tbody>
-        </table>
-      </div>
+      <!-- Printable Paper Area -->
+      <main id="sg_sa2_output_sheet" class="sg_sa2_paper_sheet">
+        <!-- Dynamic Content Rendered Here -->
+      </main>
+    </div>
+  </div>
 
-      <div class="sgkmath26-ref-box">
-        <h4 style="margin:0 0 8px; color:#0f172a; font-size:1.02rem;">ಆಧಾರ ಸಾಮಗ್ರಿಗಳು, ಶೈಕ್ಷಣಿಕ ಪುಸ್ತಕಗಳು ಮತ್ತು ಬೋಧನೋಪಕರಣಗಳು (TLM)</h4>
-        <ul>
-          <li><b>ಪಠ್ಯಪುಸ್ತಕಗಳು:</b> ಕರ್ನಾಟಕ ರಾಜ್ಯ ಪಠ್ಯಕ್ರಮದ Class ${cls} ಗಣಿತ ಪಠ್ಯಪುಸ್ತಕ (KTBS / NCERT ಗಣಿತ ಪ್ರಕಾಶ್) ಮತ್ತು ನಿಪುಣ್ ಭಾರತ್ FLN ಗಣಿತ ಅಭ್ಯಾಸ ಪುಸ್ತಿಕೆ.</li>
-          <li><b>ಅಭ್ಯಾಸ ಪುಸ್ತಕಗಳು:</b> 1 ರಿಂದ 30 ಮಗ್ಗಿ ಪುಸ್ತಕ, ನಲಿ-ಕಲಿ ಗಣಿತ ಕಾರ್ಡ್‌ಗಳು ಮತ್ತು SmartGuruji FLN ಪರಿಹಾರ ಬೋಧನಾ ಕಾರ್ಯಹಾಳೆಗಳು.</li>
-          <li><b>ಬೋಧನೋಪಕರಣಗಳು (TLM):</b> ಮಣಿಮಾಲೆ, ಬೇಸ್-ಟೆನ್ ಬ್ಲಾಕ್‌ಗಳು, ಸ್ಥಾನಬೆಲೆ ಕಾರ್ಡ್‌ಗಳು, ಆಟದ ಹಣ (Play Money), ಮಾದರಿ ಗಡಿಯಾರ, ಅಳತೆ ಟೇಪ್, ತಕ್ಕಡಿ ಮತ್ತು ಗ್ರಾಫ್ ಹಾಳೆ.</li>
-          <li><b>ಡಿಜಿಟಲ್ ಸಂಪನ್ಮೂಲಗಳು:</b> ದೀಕ್ಷಾ ಆ್ಯಪ್ (DIKSHA App) ಗಣಿತ FLN ವಿಡಿಯೋಗಳು ಮತ್ತು SmartGuruji ಆನ್‌ಲೈನ್ ಅಭ್ಯಾಸ ಸಾಧನಗಳು.</li>
-        </ul>
-      </div>
+  <script>
+    (function () {
+      'use strict';
 
-      <div class="sgkmath26-sign-row">
-        <div>ದಿನಾಂಕ: ${fromDate}</div>
-        <div>ವಿಷಯ ಶಿಕ್ಷಕರ ಸಹಿ</div>
-        <div>ಮುಖ್ಯೋಪಾಧ್ಯಾಯರ ಸಹಿ</div>
-      </div>
-    `;
+      /* ============================================================
+         CHAPTER METADATA (PART-2: CHAPTERS 7 TO 12)
+         ============================================================ */
+      const SG_SA2_CHAPTERS = {
+        7: 'प्रकरण 7: निसर्गातील उष्णतेचे संक्रमण',
+        8: 'प्रकरण 8: वेळ आणि गतीचे मापन',
+        9: 'प्रकरण 9: प्राण्यांमधील जैविक क्रिया',
+        10: 'प्रकरण 10: वनस्पतींमधील जैविक क्रिया',
+        11: 'प्रकरण 11: प्रकाश: सावल्या आणि प्रतिबिंब',
+        12: 'प्रकरण 12: पृथ्वी, चंद्र आणि सूर्य'
+      };
 
-    document.getElementById("sgkmath26-plan-content").innerHTML = toEngNums(html);
-    const wrap = document.getElementById("sgkmath26-plan-wrap");
-    wrap.classList.remove("sgkmath26-hidden");
-    wrap.scrollIntoView({ behavior: "smooth" });
-  };
+      /* ============================================================
+         BLUEPRINT CONFIGURATIONS FOR 30, 40, AND 50 MARKS
+         ============================================================ */
+      const SG_SA2_CONFIGS = {
+        30: {
+          marks: 30,
+          totalQ: 19,
+          defaultTime: '60 मिनिटे',
+          secCounts: { s1: 4, s2: 6, s3: 2, s4: 5, s5: 2 },
+          plan: {
+            s1: [7, 8, 9, 11],
+            s2: [8, 9, 10, 11, 11, 12],
+            s3: [8, 9],
+            s4: [8, 9, 11, 12, 12],
+            s5: [7, 10]
+          },
+          objectives: [
+            { name: 'ज्ञान (Knowledge)', q: 6, m: 8 },
+            { name: 'आकलन (Understanding)', q: 10, m: 12 },
+            { name: 'उपयोजन (Application)', q: 2, m: 6 },
+            { name: 'कौशल्य/प्रशंसा (Appreciation/Skill)', q: 1, m: 4 }
+          ]
+        },
+        40: {
+          marks: 40,
+          totalQ: 24,
+          defaultTime: '90 मिनिटे',
+          secCounts: { s1: 4, s2: 10, s3: 2, s4: 4, s5: 4 },
+          plan: {
+            s1: [7, 8, 10, 12],
+            s2: [7, 7, 8, 8, 9, 9, 10, 11, 11, 12],
+            s3: [9, 11],
+            s4: [10, 10, 12, 12],
+            s5: [7, 8, 9, 11]
+          },
+          objectives: [
+            { name: 'ज्ञान (Knowledge)', q: 8, m: 10 },
+            { name: 'आकलन (Understanding)', q: 12, m: 14 },
+            { name: 'उपयोजन (Application)', q: 3, m: 12 },
+            { name: 'कौशल्य/प्रशंसा (Appreciation/Skill)', q: 1, m: 4 }
+          ]
+        },
+        50: {
+          marks: 50,
+          totalQ: 29,
+          defaultTime: '2 तास (120 मिनिटे)',
+          secCounts: { s1: 6, s2: 10, s3: 2, s4: 6, s5: 5 },
+          plan: {
+            s1: [7, 8, 9, 10, 11, 12],
+            s2: [7, 7, 8, 8, 9, 9, 10, 10, 11, 12],
+            s3: [9, 10],
+            s4: [7, 8, 11, 12, 12, 12],
+            s5: [7, 8, 9, 10, 11]
+          },
+          objectives: [
+            { name: 'ज्ञान (Knowledge)', q: 10, m: 12 },
+            { name: 'आकलन (Understanding)', q: 14, m: 18 },
+            { name: 'उपयोजन (Application)', q: 4, m: 16 },
+            { name: 'कौशल्य/प्रशंसा (Appreciation/Skill)', q: 1, m: 4 }
+          ]
+        }
+      };
 
-  /* ---------- RESET ---------- */
-  window.sgkmath26_reset = function() {
-    document.getElementById("sgkmath26-school").value = "";
-    document.getElementById("sgkmath26-teacher").value = "";
-    document.getElementById("sgkmath26-class").value = "6";
-    document.getElementById("sgkmath26-days").value = "15";
-    document.getElementById("sgkmath26-from").value = "";
-    document.getElementById("sgkmath26-to").value = "";
-    document.getElementById("sgkmath26-plan-content").innerHTML = "";
-    document.getElementById("sgkmath26-plan-wrap").classList.add("sgkmath26-hidden");
-    sgkmath26_selectLO("all");
-  };
+      /* ============================================================
+         OFFICIAL LBA QUESTION BANK (PART-2: CHAPTERS 7 TO 12)
+         ============================================================ */
+      const SG_SA2_BANK = {
+        /* SECTION I: MCQs (1 Mark each) */
+        s1: [
+          // Chapter 7
+          { id: 'c7_m1', ch: 7, q: 'स्थायू पदार्थांमधील (उदा. धातूचा चमचा) उष्णतेचे संक्रमण मुख्यत्वे कोणत्या प्रक्रियेद्वारे होते?', opts: ['(a) अभिसरण', '(b) वहन', '(c) प्रारण / उत्सर्जन', '(d) बाष्पीभवन'], a: '(b) वहन' },
+          { id: 'c7_m2', ch: 7, q: 'दिवसा समुद्राकडून जमिनीकडे थंड हवा वाहण्याच्या घटनेला काय म्हणतात?', opts: ['(a) भू-वारा', '(b) प्रारण', '(c) समुद्र वारा', '(d) बाष्पीभवन'], a: '(c) समुद्र वारा' },
+          { id: 'c7_m3', ch: 7, q: 'उष्णता कोणत्या वस्तूपासून प्रवाहित होते?', opts: ['(a) कमी तापमानापासून जास्त तापमानाकडे', '(b) जास्त तापमानापासून कमी तापमानाकडे', '(c) फक्त समान तापमान असलेल्या वस्तूंमध्ये', '(d) कोणत्याही दिशेने नाही'], a: '(b) जास्त तापमानापासून कमी तापमानाकडे' },
+          { id: 'c7_m4', ch: 7, q: 'द्रव आणि वायू पदार्थांमध्ये होणाऱ्या उष्णता संक्रमणाचा मुख्य प्रकार कोणता आहे?', opts: ['(a) वहन', '(b) अभिसरण', '(c) प्रारण', '(d) सांद्रीभवन'], a: '(b) अभिसरण' },
+          { id: 'c7_m5', ch: 7, q: 'सूर्यापासून पृथ्वीपर्यंत उष्णता पोहोचण्याची पद्धत कोणती आहे?', opts: ['(a) प्रारण / उत्सर्जन', '(b) अभिसरण', '(c) वहन', '(d) गोठण'], a: '(a) प्रारण / उत्सर्जन' },
+          { id: 'c7_m6', ch: 7, q: 'खालीलपैकी कोणता पदार्थ उष्णतेचा सुवाहक नाही?', opts: ['(a) तांबे', '(b) ॲल्युमिनियम', '(c) प्लास्टिक', '(d) लोखंड'], a: '(c) प्लास्टिक' },
+          { id: 'c7_m7', ch: 7, q: 'हिवाळ्यात काळ्या किंवा गडद रंगाचे कपडे वापरण्याची शिफारस करण्याचे कारण काय आहे?', opts: ['(a) ते उष्णता उत्सर्जित करतात', '(b) ते अधिक उष्णता शोषून घेतात', '(c) ते उष्णता अडवत नाहीत', '(d) ते प्रकाश परावर्तित करतात'], a: '(b) ते अधिक उष्णता शोषून घेतात' },
 
-  /* ---------- CLEAN A4 PDF PRINT (IFRAME ISOLATION) ---------- */
-  window.sgkmath26_printPlan = function() {
-    const wrap = document.getElementById("sgkmath26-plan-wrap");
-    if (!wrap || wrap.classList.contains("sgkmath26-hidden") || !wrap.innerText.trim()) {
-      alert("ದಯವಿಟ್ಟು ಮೊದಲು ಕ್ರಿಯಾ ಯೋಜನೆಯನ್ನು ತಯಾರಿಸಿ.");
-      return;
-    }
+          // Chapter 8
+          { id: 'c8_m1', ch: 8, q: 'वेगाचे (चाल) एस.आय. (SI) एकक कोणते आहे?', opts: ['(a) किमी/तास (km/h)', '(b) मीटर/सेकंद (m/s)', '(c) मीटर/मिनिट (m/min)', '(d) किमी/मिनिट (km/min)'], a: '(b) मीटर/सेकंद (m/s)' },
+          { id: 'c8_m2', ch: 8, q: 'वाहनांनी कापलेले एकूण अंतर मोजण्यासाठी वापरले जाणारे उपकरण कोणते?', opts: ['(a) स्पीडोमीटर', '(b) ओडोमीटर', '(c) थर्मामीटर', '(d) बॅरोमीटर'], a: '(b) ओडोमीटर' },
+          { id: 'c8_m3', ch: 8, q: 'वाहनाचा तात्काळ वेग किमी/तास (km/h) मध्ये थेट दर्शवणारे उपकरण कोणते?', opts: ['(a) ओडोमीटर', '(b) अँमीटर', '(c) स्पीडोमीटर', '(d) गॅल्व्हानोमीटर'], a: '(c) स्पीडोमीटर' },
+          { id: 'c8_m4', ch: 8, q: 'साध्या लोलकाची गती ही कोणत्या प्रकारच्या गतीचे उदाहरण आहे?', opts: ['(a) रेषीय गती', '(b) वर्तुळाकार गती', '(c) आंदोलनी किंवा आवर्ती गती', '(d) यापैकी नाही'], a: '(c) आंदोलनी किंवा आवर्ती गती' },
+          { id: 'c8_m5', ch: 8, q: 'वेळेचे मूळ एस.आय. (SI) एकक कोणते आहे?', opts: ['(a) तास', '(b) मिनिट', '(c) सेकंद', '(d) दिवस'], a: '(c) सेकंद' },
+          { id: 'c8_m6', ch: 8, q: 'अंतर शोधण्यासाठी योग्य सूत्र कोणते आहे?', opts: ['(a) अंतर = वेग × वेळ', '(b) अंतर = वेग ÷ वेळ', '(c) अंतर = वेळ ÷ वेग', '(d) अंतर = 1 ÷ (वेग × वेळ)'], a: '(a) अंतर = वेग × वेळ' },
+          { id: 'c8_m7', ch: 8, q: 'शाळेच्या धावण्याच्या स्पर्धेत वेळ मोजण्यासाठी वापरले जाणारे घड्याळ कोणते?', opts: ['(a) मनगटी घड्याळ', '(b) पाण्याचे घड्याळ', '(c) सावली', '(d) स्टॉपवॉच'], a: '(d) स्टॉपवॉच' },
 
-    const content = document.getElementById("sgkmath26-plan-content").innerHTML;
-    const iframe = document.createElement("iframe");
-    iframe.style.position = "fixed";
-    iframe.style.right = "0";
-    iframe.style.bottom = "0";
-    iframe.style.width = "0";
-    iframe.style.height = "0";
-    iframe.style.border = "0";
-    document.body.appendChild(iframe);
+          // Chapter 9
+          { id: 'c9_m1', ch: 9, q: 'रक्तातील द्रवरूप भागाला काय म्हणतात?', opts: ['(a) रक्तपेशी', '(b) प्लाझ्मा (रक्तद्रव्य)', '(c) हिमोग्लोबिन', '(d) प्लेटलेट्स'], a: '(b) प्लाझ्मा (रक्तद्रव्य)' },
+          { id: 'c9_m2', ch: 9, q: 'रक्ताला लाल रंग देणारे आणि ऑक्सिजन वाहून नेणारे रंगद्रव्य कोणते?', opts: ['(a) क्लोरोफिल', '(b) मेलॅनिन', '(c) हिमोग्लोबिन', '(d) इन्सुलिन'], a: '(c) हिमोग्लोबिन' },
+          { id: 'c9_m3', ch: 9, q: 'शरीरात प्रवेश करणाऱ्या रोगजंतूंविरुद्ध लढणाऱ्या रक्तपेशी कोणत्या?', opts: ['(a) तांबड्या रक्तपेशी (RBC)', '(b) पांढऱ्या रक्तपेशी (WBC)', '(c) रक्तबिंबिका (प्लेटलेट्स)', '(d) प्लाझ्मा'], a: '(b) पांढऱ्या रक्तपेशी (WBC)' },
+          { id: 'c9_m4', ch: 9, q: 'मानवी हृदयामध्ये कप्प्यांची (खोल्यांची) संख्या किती असते?', opts: ['(a) 2', '(b) 3', '(c) 4', '(d) 6'], a: '(c) 4' },
+          { id: 'c9_m5', ch: 9, q: 'हृदयाचे ठोके मोठे करून ऐकण्यासाठी डॉक्टरांकडून कोणते उपकरण वापरले जाते?', opts: ['(a) थर्मामीटर', '(b) स्टेथोस्कोप', '(c) सूक्ष्मदर्शक', '(d) बॅरोमीटर'], a: '(b) स्टेथोस्कोप' },
+          { id: 'c9_m6', ch: 9, q: 'मानवी उत्सर्जन संस्थेचा मुख्य अवयव कोणता आहे?', opts: ['(a) फुफ्फुसे', '(b) यकृत', '(c) मूत्रपिंड (किडनी)', '(d) जठर'], a: '(c) मूत्रपिंड (किडनी)' },
+          { id: 'c9_m7', ch: 9, q: 'निरोगी प्रौढ व्यक्तीच्या विश्रांतीच्या स्थितीतील नाडीचा दर प्रति मिनिट किती असतो?', opts: ['(a) 50 ते 60', '(b) 72 ते 80', '(c) 90 ते 100', '(d) 100 ते 120'], a: '(b) 72 ते 80' },
 
-    const win = iframe.contentWindow;
-    win.document.open();
-    win.document.write(`
-      <!DOCTYPE html>
-      <html lang="kn">
-      <head>
-        <meta charset="UTF-8">
-        <title>SmartGuruji - FLN Kannada Maths Action Plan</title>
-        <style>
-          html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-          body { font-family: "Noto Sans Kannada", "Nirmala UI", "Tunga", "Segoe UI", Arial, sans-serif; color: #1e293b; line-height: 1.55; margin: 0; padding: 10px; background: #fff; }
-          * { box-sizing: border-box; }
-          .sgkmath26-doc-header { text-align: center; border-bottom: 2px solid #0f172a; padding-bottom: 12px; margin-bottom: 14px; }
-          .sgkmath26-doc-meta { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; background: #f1f5f9 !important; padding: 10px; border-radius: 6px; font-size: 13px; margin-top: 10px; text-align: left; }
-          .sgkmath26-strategy { background: #eff6ff !important; border-left: 4px solid #0284c7; padding: 10px 12px; border-radius: 4px; margin-bottom: 14px; font-size: 13px; }
-          table { width: 100%; border-collapse: collapse; font-size: 12.5px; page-break-inside: auto; }
-          tr { page-break-inside: avoid; page-break-after: auto; }
-          thead { display: table-header-group; }
-          th, td { border: 1px solid #cbd5e1; padding: 7px 8px; text-align: left; vertical-align: top; }
-          th { background: #0f172a !important; color: #ffffff !important; }
-          tr:nth-child(even) td { background: #f8fafc !important; }
-          .sgkmath26-badge { display: inline-block; background: #ccfbf1 !important; color: #0f766e !important; border-radius: 12px; padding: 2px 7px; font-size: 11px; font-weight: 700; }
-          .sgkmath26-ref-box { margin-top: 16px; padding: 12px; background: #f8fafc !important; border: 1px dashed #94a3b8; border-radius: 6px; font-size: 12.5px; page-break-inside: avoid; }
-          .sgkmath26-ref-box ul { margin: 6px 0 0; padding-left: 18px; }
-          .sgkmath26-sign-row { display: flex; justify-content: space-between; margin-top: 34px; font-weight: 700; font-size: 13px; page-break-inside: avoid; }
-          .sgkmath26-watermark { position: fixed; right: 16px; bottom: 10px; font-size: 14px; font-weight: 800; color: #64748b; opacity: 0.35; font-style: italic; z-index: 9999; font-family: Arial, sans-serif; }
-          @page { size: A4; margin: 14mm; }
-        </style>
-      </head>
-      <body>
-        <div class="sgkmath26-watermark">SmartGuruji</div>
-        ${content}
-      </body>
-      </html>
-    `);
-    win.document.close();
+          // Chapter 10
+          { id: 'c10_m1', ch: 10, q: 'वनस्पतींमध्ये मातीतून पाणी आणि खनिजांचे मुळांमार्फत पानांपर्यंत वहन करणारी संवाहक ऊती कोणती?', opts: ['(a) फ्लोएम (रसवाहिनी)', '(b) झायलम (जलवाहिनी)', '(c) पॅरेन्कायमा', '(d) कँबियम'], a: '(b) झायलम (जलवाहिनी)' },
+          { id: 'c10_m2', ch: 10, q: 'पानांमध्ये तयार झालेले अन्न वनस्पतींच्या सर्व भागांपर्यंत पोहोचवणारी ऊती कोणती?', opts: ['(a) झायलम', '(b) फ्लोएम (रसवाहिनी)', '(c) पर्णरंध्रे', '(d) मूलरोम'], a: '(b) फ्लोएम (रसवाहिनी)' },
+          { id: 'c10_m3', ch: 10, q: 'वनस्पतींच्या पानांच्या खालच्या बाजूस असणाऱ्या लहान छिद्रांना काय म्हणतात?', opts: ['(a) रक्षक पेशी', '(b) पर्णरंध्रे (Stomata)', '(c) जलवाहिन्या', '(d) मूलरोम'], a: '(b) पर्णरंध्रे (Stomata)' },
+          { id: 'c10_m4', ch: 10, q: 'पर्णरंध्रांचे उघडणे आणि बंद होणे नियंत्रित करणाऱ्या पेशी कोणत्या आहेत?', opts: ['(a) रक्षक पेशी', '(b) एपिडर्मल पेशी', '(c) फ्लोएम पेशी', '(d) खोडाच्या पेशी'], a: '(a) रक्षक पेशी' },
+          { id: 'c10_m5', ch: 10, q: 'ज्या प्रक्रियेद्वारे वनस्पती अतिरिक्त पाण्याचा वाफेच्या स्वरूपात पर्णरंध्रांवाटे त्याग करतात, तिला काय म्हणतात?', opts: ['(a) प्रकाशसंश्लेषण', '(b) श्वसन', '(c) बाष्पोत्सर्जन', '(d) उत्सर्जन'], a: '(c) बाष्पोत्सर्जन' },
+          { id: 'c10_m6', ch: 10, q: 'वनस्पतींमधील पेशीय श्वसनाच्या वेळी कोणता वायू बाहेर टाकला जातो?', opts: ['(a) ऑक्सिजन', '(b) नायट्रोजन', '(c) कार्बन डायऑक्साइड', '(d) हायड्रोजन'], a: '(c) कार्बन डायऑक्साइड' },
 
-    setTimeout(() => {
-      win.focus();
-      win.print();
-      setTimeout(() => { document.body.removeChild(iframe); }, 1500);
-    }, 600);
-  };
+          // Chapter 11
+          { id: 'c11_m1', ch: 11, q: 'खालीलपैकी कोणता प्रकाशाचा नैसर्गिक स्रोत आहे?', opts: ['(a) आरसा', '(b) चंद्र', '(c) वीज चमकणे', '(d) विजेचा बल्ब'], a: '(c) वीज चमकणे' },
+          { id: 'c11_m2', ch: 11, q: 'चंद्र चमकतो कारण...', opts: ['(a) तो स्वतःचा प्रकाश उत्सर्जित करतो', '(b) तो सूर्याच्या प्रकाशाचे परावर्तन करतो', '(c) त्याच्या आत आग आहे', '(d) तो पारदर्शक आहे'], a: '(b) तो सूर्याच्या प्रकाशाचे परावर्तन करतो' },
+          { id: 'c11_m3', ch: 11, q: 'प्रकाश नेहमी कोणत्या मार्गाने प्रवास करतो?', opts: ['(a) वक्र रेषेत', '(b) सरळ रेषेत', '(c) झिग-झॅग मार्गाने', '(d) वर्तुळाकार मार्गाने'], a: '(b) सरळ रेषेत' },
+          { id: 'c11_m4', ch: 11, q: 'पिनहोल कॅमेऱ्याद्वारे तयार होणारी प्रतिमा कशी असते?', opts: ['(a) सुलट आणि वास्तव', '(b) उलटी आणि आभासी', '(c) उलटी आणि वास्तव', '(d) सुलट आणि आभासी'], a: '(c) उलटी आणि वास्तव' },
+          { id: 'c11_m5', ch: 11, q: 'कॅलिडोस्कोप कोणत्या तत्त्वावर काम करतो?', opts: ['(a) प्रकाशाचे विक्षेपण', '(b) अपवर्तन', '(c) डोळ्यांची रचना', '(d) बहुविध परावर्तन'], a: '(d) बहुविध परावर्तन' },
+          { id: 'c11_m6', ch: 11, q: 'पाण्यावरील पृष्ठभागाच्या वरील वस्तू पाहण्यासाठी पाणबुड्यांमध्ये कोणते उपकरण वापरले जाते?', opts: ['(a) सूक्ष्मदर्शक', '(b) दुर्बीण', '(c) पेरिस्कोप', '(d) कॅलिडोस्कोप'], a: '(c) पेरिस्कोप' },
+          { id: 'c11_m7', ch: 11, q: 'सूर्यप्रकाशाला पृथ्वीपर्यंत पोहोचण्यासाठी लागणारा वेळ किती आहे?', opts: ['(a) 8 तास', '(b) 8 मिनिटे 20 सेकंद', '(c) 2 सेकंद', '(d) 1 तास'], a: '(b) 8 मिनिटे 20 सेकंद' },
 
-  initTabs();
-})();
-</script>
+          // Chapter 12
+          { id: 'c12_m1', ch: 12, q: 'पृथ्वी स्वतःच्या अक्षावर कोणत्या दिशेने फिरते?', opts: ['(a) पूर्व ते पश्चिम', '(b) पश्चिम ते पूर्व', '(c) उत्तर ते दक्षिण', '(d) दक्षिण ते उत्तर'], a: '(b) पश्चिम ते पूर्व' },
+          { id: 'c12_m2', ch: 12, q: 'पृथ्वीला स्वतःभोवती एक फेरी पूर्ण करण्यासाठी लागणारा वेळ किती?', opts: ['(a) 12 तास', '(b) 365 दिवस', '(c) 24 तास', '(d) 30 दिवस'], a: '(c) 24 तास' },
+          { id: 'c12_m3', ch: 12, q: 'पृथ्वीच्या परिवलनामुळे (स्वतःभोवती फिरण्यामुळे) काय घडते?', opts: ['(a) ऋतू बदलणे', '(b) ग्रहण', '(c) दिवस आणि रात्र', '(d) भरती-ओहोटी'], a: '(c) दिवस आणि रात्र' },
+          { id: 'c12_m4', ch: 12, q: 'खालीलपैकी पृथ्वीचा एकमेव नैसर्गिक उपग्रह कोणता?', opts: ['(a) सूर्य', '(b) मंगळ', '(c) चंद्र', '(d) शुक्र'], a: '(c) चंद्र' },
+          { id: 'c12_m5', ch: 12, q: 'चंद्रग्रहण तेव्हा होते जेव्हा...', opts: ['(a) चंद्र, सूर्य आणि पृथ्वीच्या मध्ये येतो', '(b) पृथ्वी, सूर्य आणि चंद्राच्या मध्ये येते', '(c) सूर्य, पृथ्वी आणि चंद्राच्या मध्ये येतो', '(d) चंद्र पृथ्वीपासून खूप दूर असतो'], a: '(b) पृथ्वी, सूर्य आणि चंद्राच्या मध्ये येते' },
+          { id: 'c12_m6', ch: 12, q: 'सूर्यग्रहण तेव्हा होते जेव्हा...', opts: ['(a) पृथ्वी, सूर्य आणि चंद्राच्या मध्ये येते', '(b) चंद्र, सूर्य आणि पृथ्वीच्या मध्ये येतो', '(c) सूर्य, पृथ्वी आणि चंद्राच्या मध्ये येतो', '(d) पौर्णिमेचा दिवस असतो'], a: '(b) चंद्र, सूर्य आणि पृथ्वीच्या मध्ये येतो' }
+        ],
+
+        /* SECTION II: Very Short Answer (1 Mark each) */
+        s2: [
+          // Chapter 7
+          { id: 'c7_v1', ch: 7, subType: 'fib', q: 'रिकामी जागा भरा: घन पदार्थांमध्ये उष्णतेचे संक्रमण मुख्यतः ____________ पद्धतीने होते.', a: 'वहन (Conduction)' },
+          { id: 'c7_v2', ch: 7, subType: 'fib', q: 'रिकामी जागा भरा: कोणत्याही माध्यमाच्या मदतीशिवाय होणाऱ्या उष्णता संक्रमणाच्या प्रक्रियेला ____________ म्हणतात.', a: 'प्रारण / उत्सर्जन (Radiation)' },
+          { id: 'c7_v3', ch: 7, subType: 'tf', q: 'चूक की बरोबर ते लिहा: तांबे, ॲल्युमिनियम आणि लोखंड यांसारखे धातू उष्णतेचे चांगले वाहक आहेत.', a: 'बरोबर' },
+          { id: 'c7_v4', ch: 7, subType: 'tf', q: 'चूक की बरोबर ते लिहा: रात्री जमिनीकडून समुद्राकडे वाहणाऱ्या थंड वाऱ्याला भू-वारा म्हणतात.', a: 'बरोबर' },
+          { id: 'c7_v5', ch: 7, subType: 'one', q: 'तापमान मोजण्यासाठी वापरले जाणारे प्रमाणित SI एकक कोणते?', a: 'केल्व्हिन (K).' },
+          { id: 'c7_v6', ch: 7, subType: 'one', q: 'माठात ठेवलेले पाणी थंड होण्यास कोणती प्रक्रिया कारणीभूत असते?', a: 'बाष्पीभवन (Evaporation).' },
+          { id: 'c7_v7', ch: 7, subType: 'one', q: 'स्वयंपाकाच्या भांड्यांचे दांडे प्लास्टिक किंवा लाकडाचे का बनवले जातात?', a: 'प्लास्टिक आणि लाकूड हे उष्णतेचे दुर्वाहक आहेत, त्यामुळे भांडे गरम असतानाही दांडी थंड राहते.' },
+
+          // Chapter 8
+          { id: 'c8_v1', ch: 8, subType: 'fib', q: 'रिकामी जागा भरा: साध्या लोलकाच्या धातूच्या गोळ्याला ____________ म्हणतात.', a: 'बॉब (गोलक)' },
+          { id: 'c8_v2', ch: 8, subType: 'fib', q: 'रिकामी जागा भरा: एकसमान गतीमधील वस्तूचा अंतर-वेळ आलेख ____________ असतो.', a: 'सरळ रेषा' },
+          { id: 'c8_v3', ch: 8, subType: 'tf', q: 'चूक की बरोबर ते लिहा: वेळेचे मूळ एकक (SI एकक) तास आहे.', a: 'चूक (वेळेचे SI एकक सेकंद आहे).' },
+          { id: 'c8_v4', ch: 8, subType: 'tf', q: 'चूक की बरोबर ते लिहा: साध्या लोलकाला एक दोलन पूर्ण करण्यासाठी लागणाऱ्या वेळेस आवर्तकाळ म्हणतात.', a: 'बरोबर' },
+          { id: 'c8_v5', ch: 8, subType: 'one', q: 'वेग (चाल) म्हणजे काय?', a: 'एखाद्या वस्तूने एकक वेळेत कापलेले अंतर म्हणजे वेग होय.' },
+          { id: 'c8_v6', ch: 8, subType: 'one', q: 'नियतकालिक गतीचे (Periodic Motion) एक उदाहरण द्या.', a: 'साध्या लोलकाची गती (किंवा सूर्याभोवती फिरणाऱ्या पृथ्वीची गती).' },
+          { id: 'c8_v7', ch: 8, subType: 'fib', q: 'रिकामी जागा भरा: जगातील सर्वात मोठे दगडी घड्याळ ____________ हे आहे.', a: 'सम्राट यंत्र (जयपूर)' },
+
+          // Chapter 9
+          { id: 'c9_v1', ch: 9, subType: 'fib', q: 'रिकामी जागा भरा: दुखापत झाल्यावर रक्त गोठण्यास मदत करणाऱ्या रक्तपेशी ____________ या आहेत.', a: 'प्लेटलेट्स (रक्तबिंबिका)' },
+          { id: 'c9_v2', ch: 9, subType: 'fib', q: 'रिकामी जागा भरा: हृदयाच्या लयबद्ध आकुंचन आणि शिथिलीकरणाला एकत्रितपणे ____________ म्हणतात.', a: 'हृदयाचे ठोके' },
+          { id: 'c9_v3', ch: 9, subType: 'fib', q: 'रिकामी जागा भरा: मूत्रपिंड निकामी झालेल्या रुग्णाच्या रक्ताचे कृत्रिम पद्धतीने गाळण करण्याच्या प्रक्रियेला ____________ म्हणतात.', a: 'डायलिसिस' },
+          { id: 'c9_v4', ch: 9, subType: 'one', q: 'रक्ताभिसरण संस्थेचे तीन मुख्य घटक कोणते आहेत?', a: 'रक्त, रक्तवाहिन्या आणि हृदय.' },
+          { id: 'c9_v5', ch: 9, subType: 'one', q: 'मानवी मूत्रात आढळणारा प्रमुख नायट्रोजनयुक्त टाकाऊ पदार्थ कोणता आहे?', a: 'युरिया.' },
+          { id: 'c9_v6', ch: 9, subType: 'one', q: 'मासे त्यांचा पेशीय टाकाऊ कचरा कोणत्या स्वरूपात उत्सर्जित करतात?', a: 'अमोनिया वायूच्या स्वरूपात.' },
+
+          // Chapter 10
+          { id: 'c10_v1', ch: 10, subType: 'fib', q: 'रिकामी जागा भरा: मुळांना पाणी शोषून घेण्यासाठी पृष्ठभाग वाढवणाऱ्या सूक्ष्म रचनांना ____________ म्हणतात.', a: 'मूलरोम (Root hairs)' },
+          { id: 'c10_v2', ch: 10, subType: 'fib', q: 'रिकामी जागा भरा: पानांच्या पृष्ठभागावर असलेल्या सूक्ष्म छिद्रांना ____________ म्हणतात.', a: 'पर्णरंध्रे (Stomata)' },
+          { id: 'c10_v3', ch: 10, subType: 'one', q: 'झायलम (जलवाहिनी) ऊतीचे मुख्य कार्य काय आहे?', a: 'मुळांपासून पाणी आणि विरघळलेली खनिजे वर पानांपर्यंत पोहोचवणे.' },
+          { id: 'c10_v4', ch: 10, subType: 'one', q: 'फ्लोएम (अन्नवाहिनी) ऊतीचे मुख्य कार्य काय आहे?', a: 'पानांमध्ये तयार झालेले अन्न वनस्पतीच्या इतर सर्व भागांपर्यंत पोहोचवणे.' },
+          { id: 'c10_v5', ch: 10, subType: 'one', q: 'उंच झाडांमध्ये मुळांपासून शेंड्यापर्यंत पाणी वर चढण्यास कोणते मुख्य बल कारणीभूत असते?', a: 'बाष्पोत्सर्जनाचा खेचाव / चोषण बल (Transpirational pull).' },
+          { id: 'c10_v6', ch: 10, subType: 'one', q: 'वनस्पतींच्या मुळांना श्वसनासाठी लागणारा ऑक्सिजन कोठून मिळतो?', a: 'मातीच्या कणांमध्ये असलेल्या हवेच्या पोकळ्यांमधून.' },
+
+          // Chapter 11
+          { id: 'c11_v1', ch: 11, subType: 'fib', q: 'रिकामी जागा भरा: तेल लावलेला कागद किंवा फ्रॉस्टेड काच ज्यामधून प्रकाश अंशतः जातो, त्यांना ____________ वस्तू म्हणतात.', a: 'अर्धपारदर्शक (पारभासी)' },
+          { id: 'c11_v2', ch: 11, subType: 'fib', q: 'सहसंबंध पूर्ण करा: काच : पारदर्शक :: भिंत : ____________.', a: 'अपारदर्शक' },
+          { id: 'c11_v3', ch: 11, subType: 'fib', q: 'सहसंबंध पूर्ण करा: प्रदीप्त वस्तू : सूर्य :: अप्रदीप्त वस्तू : ____________.', a: 'चंद्र (किंवा पुस्तक / टेबल)' },
+          { id: 'c11_v4', ch: 11, subType: 'one', q: 'प्रकाशाचा कोणता गुणधर्म सावली तयार करतो?', a: 'प्रकाशाचे सरळ रेषेतील संक्रमण (प्रकाश सरळ रेषेत प्रवास करतो).' },
+          { id: 'c11_v5', ch: 11, subType: 'one', q: 'प्रदीप्त वस्तूंची दोन उदाहरणे द्या.', a: 'सूर्य, तारे, जळणारी मेणबत्ती किंवा विजेचा बल्ब.' },
+          { id: 'c11_v6', ch: 11, subType: 'one', q: 'कोणत्या प्रकारच्या आरशात प्रतिमा नेहमी सुलटी आणि वस्तूपेक्षा लहान दिसते?', a: 'बहिर्वक्र आरसा (Convex mirror).' },
+
+          // Chapter 12
+          { id: 'c12_v1', ch: 12, subType: 'fib', q: 'रिकामी जागा भरा: पृथ्वीचे स्वतःच्या अक्षाभोवती फिरणे याला ____________ म्हणतात.', a: 'परिवलन (Rotation)' },
+          { id: 'c12_v2', ch: 12, subType: 'fib', q: 'रिकामी जागा भरा: पृथ्वीवरील ऋतू बदल हा तिच्या अक्षाच्या ____________ मुळे होतो.', a: 'कलण्यामुळे / झुकावामुळे (Tilt)' },
+          { id: 'c12_v3', ch: 12, subType: 'tf', q: 'चूक की बरोबर ते लिहा: लीप वर्ष दर चार वर्षांनी येते आणि त्यात 366 दिवस असतात.', a: 'बरोबर' },
+          { id: 'c12_v4', ch: 12, subType: 'tf', q: 'चूक की बरोबर ते लिहा: आपण सूर्यग्रहण उघड्या डोळ्यांनी थेट पाहिले पाहिजे.', a: 'चूक (सूर्यग्रहण कधीही उघड्या डोळ्यांनी थेट पाहू नये).' },
+          { id: 'c12_v5', ch: 12, subType: 'one', q: 'सूर्यग्रहण म्हणजे काय?', a: 'जेव्हा चंद्र सूर्य आणि पृथ्वीच्या मध्ये येतो व त्याची सावली पृथ्वीवर पडते, तेव्हा सूर्यग्रहण होते.' },
+          { id: 'c12_v6', ch: 12, subType: 'one', q: 'चंद्रग्रहण म्हणजे काय?', a: 'जेव्हा पृथ्वी सूर्य आणि चंद्राच्या मध्ये येते व तिची सावली चंद्रावर पडते, तेव्हा चंद्रग्रहण होते.' }
+        ],
+
+        /* SECTION III: Short Application / Formula / Match (1 Mark each) */
+        s3: [
+          { id: 'c7_a1', ch: 7, q: 'उष्णता सुवाहक (Conductor) म्हणजे काय? एक उदाहरण द्या.', a: 'ज्या पदार्थांमधून उष्णता सहजपणे प्रवाहित होते, त्यांना उष्णतेचे सुवाहक म्हणतात. उदा. तांबे, लोखंड.' },
+          { id: 'c7_a2', ch: 7, q: 'समुद्र वारा (Sea Breeze) म्हणजे काय?', a: 'दिवसा समुद्राकडून जमिनीकडे वाहणाऱ्या थंड हवेच्या प्रवाहाला समुद्र वारा म्हणतात.' },
+
+          { id: 'c8_a1', ch: 8, q: 'चाल (वेग) मोजण्यासाठी वापरले जाणारे सूत्र लिहा.', a: 'चाल (वेग) = कापलेले अंतर ÷ लागलेला वेळ' },
+          { id: 'c8_a2', ch: 8, q: 'ओडोमीटरचा (Odometer) उपयोग काय आहे?', a: 'वाहनाने कापलेले एकूण अंतर किलोमीटरमध्ये मोजण्यासाठी ओडोमीटरचा वापर केला जातो.' },
+          { id: 'c8_a3', ch: 8, q: 'स्पीडोमीटरचा (Speedometer) उपयोग काय आहे?', a: 'धावत्या वाहनाचा तात्कालिक वेग थेट km/h मध्ये मोजण्यासाठी स्पीडोमीटर वापरला जातो.' },
+
+          { id: 'c9_a1', ch: 9, q: 'उत्सर्जन (Excretion) म्हणजे काय?', a: 'सजीवांच्या पेशींमध्ये तयार होणारे विषारी टाकाऊ पदार्थ शरीराबाहेर टाकण्याच्या प्रक्रियेला उत्सर्जन म्हणतात.' },
+          { id: 'c9_a2', ch: 9, q: 'पक्षी आणि सरपटणारे प्राणी (पाल/साप) यांच्याद्वारे उत्सर्जित होणारा टाकाऊ पदार्थ कोणता आहे?', a: 'पांढरे अर्ध-घन युरिक आम्ल (Uric acid).' },
+          { id: 'c9_a3', ch: 9, q: 'धमनी (Artery) म्हणजे काय?', a: 'हृदयापासून शरीराच्या विविध भागांपर्यंत ऑक्सिजनयुक्त रक्त वाहून नेणाऱ्या रक्तवाहिन्यांना धमनी म्हणतात.' },
+
+          { id: 'c10_a1', ch: 10, q: 'संवहनी ऊती (Vascular tissue) म्हणजे काय?', a: 'वनस्पतींमधील विशेष ऊती (झायलम आणि फ्लोएम) ज्या पाणी, खनिजे आणि अन्नाच्या वहनास मदत करतात.' },
+          { id: 'c10_a2', ch: 10, q: 'बाष्पोत्सर्जन (Transpiration) म्हणजे काय?', a: 'वनस्पतीच्या पानांमधून (पर्णरंध्रांवाटे) अतिरिक्त पाणी वाफेच्या रूपात बाहेर टाकण्याच्या प्रक्रियेला बाष्पोत्सर्जन म्हणतात.' },
+          { id: 'c10_a3', ch: 10, q: 'दिवसा वातावरणातून वनस्पतींद्वारे प्रकाशसंश्लेषणासाठी कोणता मुख्य वायू घेतला जातो?', a: 'कार्बन डायऑक्साइड (CO2).' },
+
+          { id: 'c11_a1', ch: 11, q: 'जर तुम्ही सपाट आरशापासून 2 मीटर अंतरावर उभे असाल, तर तुमची प्रतिमा आरशाच्या मागे किती अंतरावर दिसेल?', a: 'प्रतिमा आरशाच्या मागे 2 मीटर अंतरावर दिसेल.' },
+          { id: 'c11_a2', ch: 11, q: 'रुग्णवाहिकेच्या (Ambulance) समोर "AMBULANCE" हा शब्द उलटा का लिहिला जातो?', a: 'पुढील वाहनांच्या चालकाला त्यांच्या मागील दृश्य आरशात (Rear-view mirror) तो सरळ वाचता यावा म्हणून.' },
+          { id: 'c11_a3', ch: 11, q: 'सावली तयार होण्याचे मुख्य कारण काय आहे?', a: 'जेव्हा अपारदर्शक वस्तू प्रकाशाच्या मार्गात येते आणि प्रकाश अडवते, तेव्हा सावली तयार होते.' },
+
+          { id: 'c12_a1', ch: 12, q: 'समुद्राच्या पातळीत दिवसातून दोनदा होणाऱ्या नियमित चढ-उताराला काय म्हणतात?', a: 'भरती-ओहोटी (Tides).' },
+          { id: 'c12_a2', ch: 12, q: 'ध्रुव तारा आकाशात जवळपास स्थिर का दिसतो?', a: 'तो थेट पृथ्वीच्या परिवलन अक्षाच्या रेषेवर स्थित असल्यामुळे स्थिर दिसतो.' }
+        ],
+
+        /* SECTION IV: Short Answer — 2 Sentences (2 Marks each) */
+        s4: [
+          // Chapter 7
+          { id: 'c7_s1', ch: 7, q: 'उष्णतेचे दोन चांगले वाहक आणि दोन खराब वाहक (दुर्वाहक) यांची उदाहरणे द्या.', a: 'चांगले वाहक (सुवाहक): तांबे, ॲल्युमिनियम. खराब वाहक (दुर्वाहक): लाकूड, प्लास्टिक.' },
+          { id: 'c7_s2', ch: 7, q: 'उन्हाळ्यात फिकट रंगाचे कपडे घालणे अधिक आरामदायक का असते?', a: 'फिकट रंगाचे कपडे फार कमी उष्णता शोषून घेतात आणि सूर्यप्रकाशातील बहुतांश उष्णता परावर्तित करतात. त्यामुळे आपले शरीर थंड राहते.' },
+          { id: 'c7_s3', ch: 7, q: 'उष्णता वहन (Heat Conduction) म्हणजे काय? एक उदाहरण द्या.', a: 'वस्तूच्या उष्ण टोकापासून थंड टोकाकडे कणांची प्रत्यक्ष हालचाल न होता उष्णतेचे संक्रमण होण्याच्या प्रक्रियेला वहन म्हणतात. उदा. गरम चहाच्या कपात ठेवलेला धातूचा चमचा गरम होतो.' },
+          { id: 'c7_s4', ch: 7, q: 'ओले कपडे उन्हात वाळत घातल्यास ते लवकर का सुकतात?', a: 'सूर्याचे अधिक तापमान बाष्पीभवनाचा वेग वाढवते. त्यामुळे ओल्या कपड्यांमधील पाणी लवकर वाफेत रूपांतरित होऊन कपडे सुकतात.' },
+
+          // Chapter 8
+          { id: 'c8_s1', ch: 8, q: 'एकसमान गती आणि असमान गती यांमधील दोन फरक लिहा.', a: '1) एकसमान गतीमध्ये वस्तू समान वेळेत समान अंतर कापते, तर असमान गतीमध्ये समान वेळेत असमान अंतर कापते. 2) एकसमान गतीचा अंतर-वेळ आलेख सरळ रेषा असतो, तर असमान गतीचा वक्र रेषा असतो.' },
+          { id: 'c8_s2', ch: 8, q: 'स्पीडोमीटर आणि ओडोमीटरमधील फरक सांगा.', a: 'स्पीडोमीटर वाहनाचा चालू तात्कालिक वेग km/h मध्ये दाखवतो, तर ओडोमीटर वाहनाने कापलेले एकूण अंतर किलोमीटरमध्ये मोजतो.' },
+          { id: 'c8_s3', ch: 8, q: 'प्राचीन काळात लोकांनी वेळ मोजण्यासाठी वापरलेल्या तीन साधनांची नावे सांगा.', a: 'सूर्यघड्याळ (Sundial), जलघड्याळ (Water clock) आणि वाळूचे घड्याळ (Hourglass).' },
+          { id: 'c8_s4', ch: 8, q: 'एका कारला 180 किमी अंतर कापण्यासाठी 3 तास लागतात, तर कारची चाल (वेग) किमी/तास मध्ये काढा.', a: 'दिलेले: अंतर = 180 किमी, वेळ = 3 तास. चाल = अंतर ÷ वेळ = 180 ÷ 3 = 60 किमी/तास.' },
+
+          // Chapter 9
+          { id: 'c9_s1', ch: 9, q: 'धमनी आणि शिरा यांच्यातील दोन मुख्य फरक लिहा.', a: '1) धमनी हृदयापासून ऑक्सिजनयुक्त रक्त शरीराकडे नेते, तर शिरा कार्बन डायऑक्साइडयुक्त रक्त परत हृदयाकडे आणतात. 2) धमनीच्या भिंती जाड व लवचिक असतात, तर शिरांच्या भिंती पातळ असून त्यात झडपा असतात.' },
+          { id: 'c9_s2', ch: 9, q: 'पांढऱ्या रक्तपेशी (WBC) आणि प्लेटलेट्स आपल्या शरीरासाठी का महत्त्वाच्या असतात?', a: 'पांढऱ्या रक्तपेशी रोगजंतूंचा नाश करून शरीराचे रक्षण करतात. प्लेटलेट्स जखमेच्या ठिकाणी रक्त गोठवून जास्त रक्तस्राव थांबवतात.' },
+          { id: 'c9_s3', ch: 9, q: 'रक्ताचे प्रमुख घटक सांगा आणि त्यांची कार्ये लिहा.', a: '1) प्लाझ्मा: पोषक द्रव्यांची वाहतूक करतो. 2) RBC: ऑक्सिजनचे वहन करते. 3) WBC: जंतूंशी लढते. 4) प्लेटलेट्स: रक्त गोठण्यास मदत करतात.' },
+          { id: 'c9_s4', ch: 9, q: 'वेगवेगळ्या प्राण्यांद्वारे उत्सर्जित होणारे प्रमुख नायट्रोजनयुक्त टाकाऊ पदार्थ कोणते आहेत? उदाहरणे द्या.', a: '1) अमोनिया: जलचर प्राणी (उदा. मासे). 2) युरिया: सस्तन प्राणी (उदा. मानव). 3) युरिक आम्ल: पक्षी व सरपटणारे प्राणी (उदा. सरडे, कबूतर).' },
+
+          // Chapter 10
+          { id: 'c10_s1', ch: 10, q: 'झायलम आणि फ्लोएम ऊतींमधील दोन मुख्य फरक लिहा.', a: '1) झायलम पाणी व खनिजांचे वहन फक्त वरच्या दिशेने करते, तर फ्लोएम अन्नाचे वहन दोन्ही दिशांनी करते. 2) झायलमच्या पेशी बहुतेक मृत असतात, तर फ्लोएमच्या पेशी जिवंत असतात.' },
+          { id: 'c10_s2', ch: 10, q: 'पानांवर असलेल्या पर्णरंध्रांची दोन मुख्य कार्ये लिहा.', a: '1) प्रकाशसंश्लेषण आणि श्वसनादरम्यान CO2 व O2 वायूंची देवाणघेवाण करणे. 2) बाष्पोत्सर्जनाद्वारे अतिरिक्त पाणी वाफेच्या रूपात बाहेर टाकणे.' },
+          { id: 'c10_s3', ch: 10, q: 'वनस्पतींमधील बाष्पोत्सर्जनाचे दोन उपयोग सांगा.', a: '1) पाणी व खनिजे वर चढण्यासाठी बाष्पोत्सर्जन खेचाव (ओढ) निर्माण करते. 2) वनस्पतीच्या शरीराला थंडावा देण्याचे काम करते.' },
+          { id: 'c10_s4', ch: 10, q: 'वनस्पतींमधील श्वसन आणि प्रकाशसंश्लेषण यातील फरक स्पष्ट करा.', a: 'प्रकाशसंश्लेषण फक्त दिवसा सूर्यप्रकाशात अन्न तयार करण्यासाठी होते व ऑक्सिजन मुक्त करते. श्वसन रात्रंदिवस चालते, ज्यात ऊर्जा मिळते व कार्बन डायऑक्साइड बाहेर टाकला जातो.' },
+
+          // Chapter 11
+          { id: 'c11_s1', ch: 11, q: 'सपाट आरशाने तयार केलेल्या प्रतिमेची दोन मुख्य वैशिष्ट्ये सांगा.', a: '1) प्रतिमा आभासी आणि सुलट असते. 2) प्रतिमेचा आकार वस्तूच्या आकाराएवढाच असतो व ती पार्श्व-उलट (डावे-उजवे) असते.' },
+          { id: 'c11_s2', ch: 11, q: 'सावली तयार होण्यासाठी आवश्यक असलेले तीन महत्त्वाचे घटक कोणते आहेत?', a: '1) प्रकाशाचा स्रोत, 2) प्रकाश अडवणारी अपारदर्शक वस्तू, आणि 3) सावली पडण्यासाठी पडदा (भिंत किंवा जमीन).' },
+          { id: 'c11_s3', ch: 11, q: 'एखाद्या वस्तूचा रंग तिच्या सावलीच्या रंगावर का परिणाम करत नाही?', a: 'सावली म्हणजे प्रकाशाच्या अनुपस्थितीमुळे तयार झालेला अंधाराचा प्रदेश असतो. त्यामुळे वस्तूचा रंग कोणताही असला तरी सावली नेहमी काळी/गडद असते.' },
+          { id: 'c11_s4', ch: 11, q: 'आपतन कोन आणि परावर्तन कोन म्हणजे काय?', a: 'आपती किरण आणि स्तंभिका यांच्यातील कोन म्हणजे आपतन कोन. परावर्तित किरण आणि स्तंभिका यांच्यातील कोन म्हणजे परावर्तन कोन.' },
+
+          // Chapter 12
+          { id: 'c12_s1', ch: 12, q: 'चंद्र सूर्यापेक्षा खूप लहान असूनही खग्रास सूर्यग्रहणाच्या वेळी तो सूर्याला पूर्णपणे कसा झाकू शकतो?', a: 'चंद्र सूर्याच्या तुलनेत लहान असला तरी तो पृथ्वीपासून सूर्यापेक्षा सुमारे 400 पट जास्त जवळ आहे. त्यामुळे दोघेही आकाशात समान आकाराचे दिसतात.' },
+          { id: 'c12_s2', ch: 12, q: 'भारतीय क्रिकेट संघाने डिसेंबर महिन्यात ऑस्ट्रेलियाला जाताना कोणत्या प्रकारचे कपडे (उन्हाळी की हिवाळी) सोबत नेले पाहिजेत? का?', a: 'संघाने उन्हाळ्याचे कपडे न्यावेत. कारण डिसेंबरमध्ये ऑस्ट्रेलिया (दक्षिण गोलार्ध) सूर्याकडे झुकलेला असतो आणि तेथे उन्हाळा असतो.' },
+          { id: 'c12_s3', ch: 12, q: 'चंद्रग्रहण पाहणे सुरक्षित असते, पण सूर्यग्रहणाकडे थेट पाहणे धोकादायक का असते?', a: 'सूर्यग्रहण थेट पाहिल्याने तीव्र सौर किरणांमुळे डोळ्यांच्या पडद्याला कायमची इजा होऊ शकते, तर चंद्रग्रहणात केवळ परावर्तित सूर्यप्रकाश असतो जो निरुपद्रवी असतो.' },
+          { id: 'c12_s4', ch: 12, q: 'सूर्यग्रहण आणि चंद्रग्रहणाच्या वेळी सूर्य, पृथ्वी व चंद्र यांची योग्य रेषीय स्थिती लिहा.', a: 'सूर्यग्रहण: सूर्य — चंद्र — पृथ्वी (चंद्र मध्यभागी). चंद्रग्रहण: सूर्य — पृथ्वी — चंद्र (पृथ्वी मध्यभागी).' }
+        ],
+
+        /* SECTION V: Long Answer / Application & Appreciation/Skill (4 Marks each) */
+        s5: [
+          // Chapter 7
+          {
+            id: 'c7_l1', ch: 7,
+            q: '(अ) उष्णता संक्रमणाच्या 3 प्रमुख पद्धतींची योग्य उदाहरणांसह तुलना करा.\n(ब) गरम पाण्यात ठेवलेला धातूचा चमचा गरम होण्यासाठी कोणती पद्धत कारणीभूत असते?',
+            a: '(अ) 1. वहन (Conduction): कणांच्या हालचालीशिवाय स्थायूंमध्ये उष्णतेचे संक्रमण होते (उदा. धातूची पट्टी तापवणे). 2. अभिसरण (Convection): कणांच्या प्रत्यक्ष गतीद्वारे द्रव व वायूत उष्णतेचे संक्रमण होते (उदा. उकळते पाणी). 3. प्रारण (Radiation): माध्यमाशिवाय उष्णतेचे संक्रमण होते (उदा. सूर्याची उष्णता).\n(ब) वहन (Conduction).'
+          },
+          {
+            id: 'c7_l2', ch: 7,
+            q: '(अ) उष्णता अभिसरणाच्या तत्त्वाच्या आधारे समुद्र वारा आणि भू-वारा कसा निर्माण होतो ते स्पष्ट करा.\n(ब) किनारी भागातील घरांच्या खिडक्या समुद्राकडे तोंड करून का बांधल्या जातात?',
+            a: '(अ) समुद्र वारा (दिवसा): जमीन समुद्रापेक्षा लवकर तापते; जमिनीवरील गरम हवा वर जाते व तिची जागा घेण्यासाठी समुद्रावरील थंड हवा जमिनीकडे वाहते. भू-वारा (रात्री): जमीन लवकर थंड होते; समुद्रावरील उबदार हवा वर जाते व जमिनीवरील थंड हवा समुद्राकडे वाहते.\n(ब) दिवसा वाहणारा थंड समुद्र वारा घरात येऊन खोल्या हवेशीर व थंड राहाव्यात म्हणून.'
+          },
+          {
+            id: 'c7_l3', ch: 7,
+            q: '(अ) बाष्पीभवन झाल्यामुळे थंडावा निर्माण होतो हे स्पष्ट करणारी दैनंदिन जीवनातील 3 उदाहरणे द्या.\n(ब) हिवाळ्यात लोकरीचे कपडे आपल्याला उबदार ठेवण्यास कशी मदत करतात?',
+            a: '(अ) 1. उन्हाळ्यात मातीच्या मडक्यातील पाणी थंड राहणे. 2. अंगावरील घाम वाळताना थंड वाटणे. 3. तळहातावर सॅनिटायझर लावल्यास थंडावा जाणवणे.\n(ब) लोकर उष्णतेची दुर्वाहक आहे. तिच्या तंतूंमध्ये हवा अडकते जी शरीरातील उष्णता बाहेर जाण्यापासून रोखते व शरीर उबदार राहते.'
+          },
+
+          // Chapter 8
+          {
+            id: 'c8_l1', ch: 8,
+            q: '(अ) एकसमान रेषीय गती आणि असमान रेषीय गती यांच्यातील फरक योग्य उदाहरणांसह स्पष्ट करा.\n(ब) राघव 50 किमी/तास वेगाने बसने प्रवास करत आहे. पोहोचण्यासाठी 2 तास लागत असतील, तर ते शहर किती दूर आहे?',
+            a: '(अ) एकसमान रेषीय गती: सरळ मार्गावर स्थिर वेगाने जाणारी वस्तू (समान वेळेत समान अंतर). उदा. रिकाम्या महामार्गावर 50 किमी/तास वेगाने जाणारी कार. असमान रेषीय गती: सरळ मार्गावर बदलत्या वेगाने जाणारी वस्तू. उदा. शहरातील वाहतुकीतून जाणारी बस.\n(ब) अंतर = वेग × वेळ = 50 × 2 = 100 किमी.'
+          },
+          {
+            id: 'c8_l2', ch: 8,
+            q: '(अ) चाल, अंतर आणि वेळ यांच्यातील संबंध सांगणारी तीन सूत्रे लिहा.\n(ब) सोडवा: एक साधे लोलक 20 आंदोलने पूर्ण करण्यासाठी 40 सेकंद घेते, तर त्याचा आवर्तकाळ काढा.',
+            a: '(अ) तीन सूत्रे: 1) वेग = अंतर ÷ वेळ, 2) अंतर = वेग × वेळ, 3) वेळ = अंतर ÷ वेग.\n(ब) आवर्तकाळ = एकूण वेळ ÷ आंदोलनांची संख्या = 40 ÷ 20 = 2 सेकंद.'
+          },
+          {
+            id: 'c8_l3', ch: 8,
+            q: 'खालील संख्यात्मक उदाहरणे सोडवा:\n(अ) एक धावपटू 25 सेकंदात 200 मीटर अंतर पार करतो, तर त्याचा वेग किती आहे?\n(ब) एक बस 60 किमी/तास वेगाने 2.5 तास प्रवास करते, तर तिने कापलेले एकूण अंतर किती असेल?',
+            a: '(अ) वेग = अंतर ÷ वेळ = 200 मीटर ÷ 25 सेकंद = 8 मी/से (m/s).\n(ब) अंतर = वेग × वेळ = 60 × 2.5 = 150 किमी.'
+          },
+
+          // Chapter 9
+          {
+            id: 'c9_l1', ch: 9,
+            q: '(अ) मानवी हृदयाची रचना (कप्पे आणि त्यांची कार्ये) स्पष्ट करा.\n(ब) हृदयातील कोणती रचना ऑक्सिजनयुक्त आणि ऑक्सिजनविरहित रक्त वेगळे ठेवण्यास मदत करते?',
+            a: '(अ) मानवी हृदयात 4 कप्पे असतात: दोन वरचे कप्पे (अलिंद) आणि दोन खालचे कप्पे (निलय). उजवे कप्पे शरीरातून कार्बन डायऑक्साइडयुक्त रक्त घेऊन फुफ्फुसांकडे पाठवतात. डावे कप्पे फुफ्फुसांकडून ऑक्सिजनयुक्त रक्त घेऊन संपूर्ण शरीरात पंप करतात.\n(ब) पडदा (Septum) नावाची अंतर्गत विभाजन भिंत रक्त वेगळे ठेवते.'
+          },
+          {
+            id: 'c9_l2', ch: 9,
+            q: '(अ) मानवी उत्सर्जन संस्थेतील मुख्य अवयवांची नावे लिहून मूत्र बाहेर टाकण्याचा मार्ग स्पष्ट करा.\n(ब) डायलिसिस (Dialysis) म्हणजे काय? त्याची आवश्यकता कधी भासते?',
+            a: '(अ) मुख्य अवयव: मूत्रपिंडाची एक जोडी, मूत्रवाहिन्यांची एक जोडी, मूत्राशय आणि मूत्रमार्ग. मार्ग: मूत्रपिंडात गाळलेले मूत्र → मूत्रवाहिन्या → मूत्राशयात साठवण → मूत्रमार्गातून बाहेर.\n(ब) मूत्रपिंड निकामी झाल्यावर यंत्राच्या मदतीने रक्तातील टाकाऊ पदार्थ कृत्रिमरीत्या गाळण्याच्या प्रक्रियेला डायलिसिस म्हणतात.'
+          },
+          {
+            id: 'c9_l3', ch: 9,
+            q: '(अ) धमनीच्या भिंती जाड व लवचिक का असतात?\n(ब) शिरांमध्ये झडपा (Valves) का आवश्यक असतात?\n(क) स्वतंत्र रक्ताभिसरण संस्था नसतानाही स्पंज आणि हायड्रामध्ये पोषक द्रव्यांचे वहन कसे होते?',
+            a: '(अ) हृदयातून पंप केलेले रक्त धमनीमधून जास्त दाबाने वाहते, त्यामुळे धमनी फुटू नये म्हणून भिंती जाड व लवचिक असतात.\n(ब) रक्त फक्त एकाच दिशेने हृदयाकडे वाहावे आणि मागे फिरू नये म्हणून शिरांमध्ये झडपा असतात.\n(क) स्पंज व हायड्रा पाण्यात राहतात; त्यांच्या शरीरात येणारे पाणी अन्न व ऑक्सिजन आणते आणि बाहेर जाणारे पाणी टाकाऊ पदार्थ वाहून नेते.'
+          },
+
+          // Chapter 10
+          {
+            id: 'c10_l1', ch: 10,
+            q: '(अ) वनस्पतीचे खोड पाण्याचे वरच्या दिशेने वहन करते हे दाखवण्यासाठी एका साध्या प्रयोगाचे वर्णन करा.\n(ब) उंच झाडांमध्ये मुळांपासून शेंड्यापर्यंत पाणी वर कसे चढते?',
+            a: '(अ) प्रयोग: पांढरी फुले असलेली एक ताजी फांदी (उदा. गुलछडी) घ्या. तिचे कापलेले टोक लाल शाई मिसळलेल्या पाण्याच्या बीकरमध्ये काही तास ठेवा. खोडाचा आडवा छेद पाहिल्यास लाल रंगाने रंगलेल्या जलवाहिन्या (झायलम) दिसतात.\n(ब) मुळांचा दाब आणि पानांमधील बाष्पोत्सर्जनामुळे निर्माण होणाऱ्या चोषण बलामुळे (ओढीमुळे) पाणी वर चढते.'
+          },
+          {
+            id: 'c10_l2', ch: 10,
+            q: '(अ) प्रकाशसंश्लेषण आणि श्वसन या प्रक्रियांदरम्यान दिवस व रात्रीच्या वेळी वायूंची देवाणघेवाण कशी होते?\n(ब) "रात्रीच्या वेळी दाट झाडाखाली झोपू नये" या सल्ल्यामागील शास्त्रीय कारण काय आहे?',
+            a: '(अ) दिवसा दोन्ही प्रक्रिया घडतात; श्वसनातील CO2 प्रकाशसंश्लेषणात वापरला जातो व अतिरिक्त ऑक्सिजन बाहेर सोडला जातो. रात्री प्रकाशसंश्लेषण थांबते व वनस्पती फक्त श्वसन करून O2 घेतात आणि CO2 सोडतात.\n(ब) रात्री झाडाभोवती कार्बन डायऑक्साइडचे प्रमाण जास्त होते, त्यामुळे त्याखाली झोपल्यास श्वास घेण्यास त्रास होऊ शकतो.'
+          },
+          {
+            id: 'c10_l3', ch: 10,
+            q: '(अ) वनस्पतींमधील बाष्पोत्सर्जनाचे तीन मुख्य उपयोग लिहा.\n(ब) पाणी गळती रोखण्यासाठी वाळवंटी वनस्पतींमध्ये (उदा. कॅक्टस) कोणते अनुकूलन आढळते?',
+            a: '(अ) 1. उंच झाडांमध्ये पाणी व खनिजे वर नेण्यासाठी बाष्पोत्सर्जन ओढ निर्माण करते. 2. वनस्पतीला थंडावा देते. 3. पेशींचा ताठरपणा टिकवून ठेवते.\n(ब) पानांचे रूपांतर काट्यांमध्ये होते आणि खोड मांसल, हिरवे व मेणयुक्त आवरणाचे असते.'
+          },
+
+          // Chapter 11
+          {
+            id: 'c11_l1', ch: 11,
+            q: '(अ) पारदर्शक, अर्धपारदर्शक आणि अपारदर्शक वस्तू म्हणजे काय? प्रत्येकी एक उदाहरण द्या.\n(ब) सकाळी 9 वाजता, दुपारी 12 वाजता आणि दुपारी 4 वाजता सावलीच्या लांबीत होणारा बदल स्पष्ट करा.',
+            a: '(अ) पारदर्शक: प्रकाश पूर्णपणे आरपार जातो (उदा. स्वच्छ काच). अर्धपारदर्शक: प्रकाश अंशतः आरपार जातो (उदा. बटर पेपर). अपारदर्शक: प्रकाश अजिबात आरपार जात नाही (उदा. लाकूड, दगड).\n(ब) सकाळी 9 वाजता सावली लांब असते; दुपारी 12 वाजता सूर्य डोक्यावर असल्याने सावली सर्वात लहान असते; दुपारी 4 वाजता सावली पुन्हा लांब होते.'
+          },
+          {
+            id: 'c11_l2', ch: 11,
+            q: 'प्रकाशाचा रेषीय मार्ग आणि सावलीची निर्मिती यावर आधारित सूर्यग्रहण आणि चंद्रग्रहण कसे होते ते सविस्तर स्पष्ट करा.',
+            a: 'प्रकाश सरळ रेषेत प्रवास करतो आणि सूर्य, पृथ्वी व चंद्र या अपारदर्शक वस्तू आहेत.\n1. सूर्यग्रहण: जेव्हा चंद्र सूर्य आणि पृथ्वीच्या मध्ये सरळ रेषेत येतो, तेव्हा चंद्र सूर्यप्रकाश अडवतो व पृथ्वीवर त्याची सावली पडते.\n2. चंद्रग्रहण: जेव्हा पृथ्वी सूर्य आणि चंद्राच्या मध्ये सरळ रेषेत येते, तेव्हा पृथ्वीची मोठी सावली चंद्रावर पडते व चंद्र झाकला जातो.'
+          },
+          {
+            id: 'c11_l3', ch: 11,
+            q: '(अ) सपाट आरशाने (Plane Mirror) तयार केलेल्या प्रतिमेची चार प्रमुख वैशिष्ट्ये सांगा.\n(ब) पिनहोल कॅमेऱ्यामध्ये झाडाच्या प्रतिमेची वैशिष्ट्ये काय असतात?',
+            a: '(अ) सपाट आरशातील प्रतिमा: 1. आभासी व सुलट असते. 2. वस्तूच्या आकाराएवढीच असते. 3. आरशामागे तितक्याच अंतरावर असते. 4. पार्श्व-उलट (डावे-उजवे) असते.\n(ब) पिनहोल कॅमेऱ्यातील प्रतिमा खरी (वास्तव), उलट, नैसर्गिक रंगाची व आकाराने लहान असते.'
+          },
+
+          // Chapter 12
+          {
+            id: 'c12_l1', ch: 12,
+            q: '(अ) पृथ्वीचे परिवलन (Rotation) आणि परिभ्रमण (Revolution) यांमधील तीन प्रमुख फरक लिहा.\n(ब) जर पृथ्वीचा अक्ष कललेला नसता तर काय परिणाम झाला असता?',
+            a: '(अ) 1. परिवलन म्हणजे स्वतःच्या अक्षावर फिरणे; परिभ्रमण म्हणजे सूर्याभोवती फिरणे. 2. परिवलनाला 24 तास लागतात; परिभ्रमणाला 365.25 दिवस लागतात. 3. परिवलनामुळे दिवस-रात्र होतात; परिभ्रमणामुळे ऋतू बदलतात.\n(ब) अक्ष सरळ असता तर वर्षभर ऋतूंमध्ये कोणताच बदल झाला नसता आणि सर्वत्र 12 तास दिवस व 12 तास रात्र राहिली असती.'
+          },
+          {
+            id: 'c12_l2', ch: 12,
+            q: '(अ) उत्तर गोलार्ध आणि दक्षिण गोलार्धात ऋतू एकमेकांच्या विरुद्ध का असतात? स्पष्ट करा.\n(ब) टॉर्च, एक मोठा चेंडू आणि एक लहान चेंडू वापरून चंद्रग्रहणाची प्रतिकृती कशी दाखवाल?',
+            a: '(अ) पृथ्वीच्या अक्षाच्या कलण्यामुळे जेव्हा उत्तर गोलार्ध सूर्याकडे झुकलेला असतो तेव्हा तेथे उन्हाळा असतो, तर त्याच वेळी दक्षिण गोलार्ध सूर्यापासून दूर झुकलेला असल्याने तेथे हिवाळा असतो.\n(ब) टॉर्च (सूर्य), मोठा चेंडू (पृथ्वी) आणि लहान चेंडू (चंद्र) सरळ रेषेत ठेवून टॉर्च लावल्यास मोठ्या चेंडूची सावली लहान चेंडूवर पडते; यातून चंद्रग्रहण स्पष्ट होते.'
+          }
+        ]
+      };
+
+      /* ============================================================
+         APPLICATION STATE
+         ============================================================ */
+      const sgState = {
+        marks: 40,
+        activeTab: 'qp', // 'qp' | 'qp_lines' | 'ak' | 'bp'
+        paper: null
+      };
+
+      /* ============================================================
+         UTILITY: FISHER-YATES SHUFFLE
+         ============================================================ */
+      function sgShuffle(arr) {
+        const copy = arr.slice();
+        for (let i = copy.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          const temp = copy[i];
+          copy[i] = copy[j];
+          copy[j] = temp;
+        }
+        return copy;
+      }
+
+      /* ============================================================
+         GENERATE RANDOMIZED PAPER STRICTLY FOLLOWING BLUEPRINT
+         ============================================================ */
+      function sgGeneratePaper() {
+        const cfg = SG_SA2_CONFIGS[sgState.marks];
+        const usedIds = new Set();
+
+        function pickForSection(secKey, chapterList) {
+          const pool = SG_SA2_BANK[secKey];
+          const picked = [];
+          chapterList.forEach(function (chNum) {
+            const candidates = sgShuffle(
+              pool.filter(function (item) {
+                return item.ch === chNum && !usedIds.has(item.id);
+              })
+            );
+            if (candidates.length > 0) {
+              usedIds.add(candidates[0].id);
+              picked.push(candidates[0]);
+            } else {
+              const anyCand = sgShuffle(
+                pool.filter(function (item) { return !usedIds.has(item.id); })
+              );
+              if (anyCand.length > 0) {
+                usedIds.add(anyCand[0].id);
+                picked.push(anyCand[0]);
+              }
+            }
+          });
+          return picked;
+        }
+
+        const s1 = pickForSection('s1', cfg.plan.s1);
+        const s2 = pickForSection('s2', cfg.plan.s2);
+        const s3 = pickForSection('s3', cfg.plan.s3);
+        const s4 = pickForSection('s4', cfg.plan.s4);
+        const s5 = pickForSection('s5', cfg.plan.s5);
+
+        sgState.paper = { s1: s1, s2: s2, s3: s3, s4: s4, s5: s5 };
+        sgRender();
+      }
+
+      /* ============================================================
+         HELPER: ESCAPE HTML
+         ============================================================ */
+      function sgEsc(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function sgFormatLines(text) {
+        return sgEsc(text).replace(/\n/g, '<br>');
+      }
+
+      function sgRuledLines(count) {
+        let html = '<div class="sg_sa2_ans_lines_box">';
+        for (let i = 0; i < count; i++) {
+          html += '<div class="sg_sa2_ruled_line"></div>';
+        }
+        html += '</div>';
+        return html;
+      }
+
+      /* ============================================================
+         BUILD COMMON PRINTABLE EXAM HEADER
+         ============================================================ */
+      function sgBuildHeader(docTypeLabel, showStudentRow) {
+        const school = sgEsc(document.getElementById('sg_sa2_school_input').value || 'शाळेचे नाव');
+        const exam = sgEsc(document.getElementById('sg_sa2_exam_input').value || 'संकलित मूल्यमापन - 2 (SA-2)');
+        const year = sgEsc(document.getElementById('sg_sa2_year_input').value || '2026-27');
+        const date = sgEsc(document.getElementById('sg_sa2_date_input').value || '____ / ____ / 2026');
+        const time = sgEsc(document.getElementById('sg_sa2_time_input').value || '90 मिनिटे');
+        const marks = sgState.marks;
+
+        let html = '<div class="sg_sa2_exam_header">';
+        html += '<div class="sg_sa2_school_title">' + school + '</div>';
+        html += '<div class="sg_sa2_exam_title">' + exam + ' (' + year + ') — ' + docTypeLabel + '</div>';
+        html += '<div class="sg_sa2_meta_row">';
+        html += '<span>इयत्ता: 7 वी</span>';
+        html += '<span>विषय: विज्ञान (Science)</span>';
+        html += '<span>एकूण गुण: ' + marks + '</span>';
+        html += '<span>वेळ: ' + time + '</span>';
+        html += '<span>दिनांक: ' + date + '</span>';
+        html += '</div>';
+        if (showStudentRow) {
+          html += '<div class="sg_sa2_student_row">';
+          html += '<span>विद्यार्थ्याचे नाव: ________________________________________</span>';
+          html += '<span>हजेरी क्र.: ________</span>';
+          html += '</div>';
+        }
+        html += '</div>';
+        return html;
+      }
+
+      /* ============================================================
+         RENDER: QUESTION PAPER (WITH OR WITHOUT LINES)
+         ============================================================ */
+      function sgRenderQuestionPaper(withLines) {
+        const p = sgState.paper;
+        const label = withLines ? 'प्रश्नपत्रिका (उत्तर लिहिण्याच्या ओळींसह)' : 'प्रश्नपत्रिका';
+        let html = sgBuildHeader(label, true);
+        let qNum = 1;
+
+        const sections = [
+          {
+            key: 's1',
+            roman: 'विभाग I',
+            title: 'योग्य पर्याय निवडून लिहा.',
+            perMark: 1,
+            items: p.s1
+          },
+          {
+            key: 's2',
+            roman: 'विभाग II',
+            title: 'अतिलघुत्तरी प्रश्न (रिकाम्या जागा भरा / चूक की बरोबर / एका वाक्यात उत्तरे लिहा).',
+            perMark: 1,
+            items: p.s2
+          },
+          {
+            key: 's3',
+            roman: 'विभाग III',
+            title: 'लघुत्तरी / उपयोजन आधारित प्रश्नांची एका वाक्यात उत्तरे लिहा.',
+            perMark: 1,
+            items: p.s3
+          },
+          {
+            key: 's4',
+            roman: 'विभाग IV',
+            title: 'खालील प्रश्नांची दोन वाक्यांत उत्तरे लिहा.',
+            perMark: 2,
+            items: p.s4
+          },
+          {
+            key: 's5',
+            roman: 'विभाग V',
+            title: 'खालील प्रश्नांची सविस्तर उत्तरे लिहा.',
+            perMark: 4,
+            items: p.s5
+          }
+        ];
+
+        sections.forEach(function (sec) {
+          const startQ = qNum;
+          const endQ = qNum + sec.items.length - 1;
+          const secMarks = sec.items.length * sec.perMark;
+
+          html += '<div class="sg_sa2_q_section">';
+          html += '<div class="sg_sa2_q_sec_title">';
+          html += '<span>' + sec.roman + ' (प्र. ' + startQ + ' ते ' + endQ + ') : ' + sec.title + '</span>';
+          html += '<span class="sg_sa2_q_sec_marks">' + sec.items.length + ' × ' + sec.perMark + ' = ' + secMarks + ' गुण</span>';
+          html += '</div>';
+
+          sec.items.forEach(function (item) {
+            html += '<div class="sg_sa2_q_block">';
+            html += '<div class="sg_sa2_q_text"><span class="sg_sa2_q_num">' + qNum + '.</span> ' + sgFormatLines(item.q) + '</div>';
+
+            if (sec.key === 's1' && item.opts) {
+              html += '<div class="sg_sa2_mcq_grid">';
+              item.opts.forEach(function (opt) {
+                html += '<div>' + sgEsc(opt) + '</div>';
+              });
+              html += '</div>';
+              if (withLines) {
+                html += '<div class="sg_sa2_ans_mcq_line">उत्तर: ( ______ ) ______________________________________________________</div>';
+              }
+            } else if (withLines) {
+              if (sec.key === 's2') {
+                if (item.subType === 'fib' || item.subType === 'tf') {
+                  html += sgRuledLines(1);
+                } else {
+                  html += sgRuledLines(2);
+                }
+              } else if (sec.key === 's3') {
+                html += sgRuledLines(2);
+              } else if (sec.key === 's4') {
+                html += sgRuledLines(4);
+              } else if (sec.key === 's5') {
+                html += sgRuledLines(9);
+              }
+            }
+
+            html += '</div>';
+            qNum++;
+          });
+
+          html += '</div>';
+        });
+
+        html += '<div class="sg_sa2_watermark_screen">SmartGuruji</div>';
+        return html;
+      }
+
+      /* ============================================================
+         RENDER: ANSWER KEY
+         ============================================================ */
+      function sgRenderAnswerKey() {
+        const p = sgState.paper;
+        let html = sgBuildHeader('आदर्श उत्तरसूची (Answer Key)', false);
+        let qNum = 1;
+
+        const sections = [
+          { roman: 'विभाग I : योग्य पर्याय (MCQ)', perMark: 1, items: p.s1 },
+          { roman: 'विभाग II : अतिलघुत्तरी प्रश्न', perMark: 1, items: p.s2 },
+          { roman: 'विभाग III : लघुत्तरी / उपयोजन प्रश्न', perMark: 1, items: p.s3 },
+          { roman: 'विभाग IV : दोन वाक्यांत उत्तरे', perMark: 2, items: p.s4 },
+          { roman: 'विभाग V : सविस्तर उत्तरे', perMark: 4, items: p.s5 }
+        ];
+
+        sections.forEach(function (sec) {
+          const secMarks = sec.items.length * sec.perMark;
+          html += '<div class="sg_sa2_q_section">';
+          html += '<div class="sg_sa2_q_sec_title">';
+          html += '<span>' + sec.roman + '</span>';
+          html += '<span class="sg_sa2_q_sec_marks">' + sec.items.length + ' × ' + sec.perMark + ' = ' + secMarks + ' गुण</span>';
+          html += '</div>';
+
+          sec.items.forEach(function (item) {
+            html += '<div class="sg_sa2_ak_item">';
+            html += '<div class="sg_sa2_ak_q">प्र. ' + qNum + ': ' + sgFormatLines(item.q) + '</div>';
+            html += '<div class="sg_sa2_ak_a"><strong>उत्तर:</strong> ' + sgFormatLines(item.a) + '</div>';
+            html += '</div>';
+            qNum++;
+          });
+
+          html += '</div>';
+        });
+
+        html += '<div class="sg_sa2_watermark_screen">SmartGuruji</div>';
+        return html;
+      }
+
+      /* ============================================================
+         RENDER: BLUEPRINT
+         ============================================================ */
+      function sgRenderBlueprint() {
+        const cfg = SG_SA2_CONFIGS[sgState.marks];
+        const p = sgState.paper;
+        let html = sgBuildHeader('ब्लूप्रिंट (Blueprint)', false);
+
+        // 1. Chapter-wise Weightage Table
+        html += '<div class="sg_sa2_bp_heading">1. प्रकरणनिहाय गुण विभागणी (Chapter-wise Weightage)</div>';
+        html += '<div class="sg_sa2_table_wrap"><table class="sg_sa2_table">';
+        html += '<thead><tr>';
+        html += '<th>प्रकरण</th><th>विभाग I (1M)</th><th>विभाग II (1M)</th><th>विभाग III (1M)</th><th>विभाग IV (2M)</th><th>विभाग V (4M)</th><th>एकूण प्रश्न</th><th>एकूण गुण</th>';
+        html += '</tr></thead><tbody>';
+
+        let grandQ = 0;
+        let grandM = 0;
+        const colTotals = { s1: 0, s2: 0, s3: 0, s4: 0, s5: 0 };
+
+        [7, 8, 9, 10, 11, 12].forEach(function (ch) {
+          const c1 = p.s1.filter(function (x) { return x.ch === ch; }).length;
+          const c2 = p.s2.filter(function (x) { return x.ch === ch; }).length;
+          const c3 = p.s3.filter(function (x) { return x.ch === ch; }).length;
+          const c4 = p.s4.filter(function (x) { return x.ch === ch; }).length;
+          const c5 = p.s5.filter(function (x) { return x.ch === ch; }).length;
+
+          colTotals.s1 += c1;
+          colTotals.s2 += c2;
+          colTotals.s3 += c3;
+          colTotals.s4 += c4;
+          colTotals.s5 += c5;
+
+          const rowQ = c1 + c2 + c3 + c4 + c5;
+          const rowM = c1 * 1 + c2 * 1 + c3 * 1 + c4 * 2 + c5 * 4;
+          grandQ += rowQ;
+          grandM += rowM;
+
+          html += '<tr>';
+          html += '<td class="sg_sa2_td_left">' + SG_SA2_CHAPTERS[ch] + '</td>';
+          html += '<td>' + (c1 ? c1 + ' (' + c1 + ')' : '-') + '</td>';
+          html += '<td>' + (c2 ? c2 + ' (' + c2 + ')' : '-') + '</td>';
+          html += '<td>' + (c3 ? c3 + ' (' + c3 + ')' : '-') + '</td>';
+          html += '<td>' + (c4 ? c4 + ' (' + (c4 * 2) + ')' : '-') + '</td>';
+          html += '<td>' + (c5 ? c5 + ' (' + (c5 * 4) + ')' : '-') + '</td>';
+          html += '<td><strong>' + rowQ + '</strong></td>';
+          html += '<td><strong>' + rowM + '</strong></td>';
+          html += '</tr>';
+        });
+
+        html += '<tr class="sg_sa2_total_row">';
+        html += '<td class="sg_sa2_td_left">एकूण (Total)</td>';
+        html += '<td>' + colTotals.s1 + ' (' + colTotals.s1 + ')</td>';
+        html += '<td>' + colTotals.s2 + ' (' + colTotals.s2 + ')</td>';
+        html += '<td>' + colTotals.s3 + ' (' + colTotals.s3 + ')</td>';
+        html += '<td>' + colTotals.s4 + ' (' + (colTotals.s4 * 2) + ')</td>';
+        html += '<td>' + colTotals.s5 + ' (' + (colTotals.s5 * 4) + ')</td>';
+        html += '<td>' + grandQ + '</td>';
+        html += '<td>' + grandM + '</td>';
+        html += '</tr></tbody></table></div>';
+
+        // 2. Objective-wise Weightage Table
+        html += '<div class="sg_sa2_bp_heading">2. उद्दिष्टनिहाय गुण विभागणी (Objective-wise Weightage)</div>';
+        html += '<div class="sg_sa2_table_wrap"><table class="sg_sa2_table">';
+        html += '<thead><tr><th>उद्दिष्ट (Objective)</th><th>प्रश्नांची संख्या</th><th>एकूण गुण</th><th>टक्केवारी (%)</th></tr></thead><tbody>';
+
+        let objTotalQ = 0;
+        let objTotalM = 0;
+        cfg.objectives.forEach(function (o) {
+          objTotalQ += o.q;
+          objTotalM += o.m;
+          const pct = Math.round((o.m / cfg.marks) * 100);
+          html += '<tr>';
+          html += '<td class="sg_sa2_td_left">' + o.name + '</td>';
+          html += '<td>' + o.q + '</td>';
+          html += '<td>' + o.m + '</td>';
+          html += '<td>' + pct + '%</td>';
+          html += '</tr>';
+        });
+
+        html += '<tr class="sg_sa2_total_row">';
+        html += '<td class="sg_sa2_td_left">एकूण (Total)</td>';
+        html += '<td>' + objTotalQ + '</td>';
+        html += '<td>' + objTotalM + '</td>';
+        html += '<td>100%</td>';
+        html += '</tr></tbody></table></div>';
+
+        // 3. Question Type Table
+        html += '<div class="sg_sa2_bp_heading">3. प्रश्नप्रकारनिहाय रचना (Question Type Summary)</div>';
+        html += '<div class="sg_sa2_table_wrap"><table class="sg_sa2_table">';
+        html += '<thead><tr><th>विभाग</th><th>प्रश्नाचा प्रकार</th><th>प्रश्नांची संख्या</th><th>प्रति प्रश्न गुण</th><th>एकूण गुण</th></tr></thead><tbody>';
+
+        const qTypes = [
+          ['विभाग I', 'बहुपर्यायी प्रश्न (MCQ)', cfg.secCounts.s1, 1],
+          ['विभाग II', 'अतिलघुत्तरी प्रश्न (रिकाम्या जागा / चूक-बरोबर / एका वाक्यात)', cfg.secCounts.s2, 1],
+          ['विभाग III', 'लघुत्तरी / उपयोजन प्रश्न (एका वाक्यात / सूत्र)', cfg.secCounts.s3, 1],
+          ['विभाग IV', 'लघुत्तरी प्रश्न (दोन वाक्यांत उत्तरे)', cfg.secCounts.s4, 2],
+          ['विभाग V', 'दीर्घोत्तरी प्रश्न (सविस्तर उत्तरे)', cfg.secCounts.s5, 4]
+        ];
+
+        qTypes.forEach(function (row) {
+          html += '<tr>';
+          html += '<td><strong>' + row[0] + '</strong></td>';
+          html += '<td class="sg_sa2_td_left">' + row[1] + '</td>';
+          html += '<td>' + row[2] + '</td>';
+          html += '<td>' + row[3] + '</td>';
+          html += '<td>' + (row[2] * row[3]) + '</td>';
+          html += '</tr>';
+        });
+
+        html += '<tr class="sg_sa2_total_row">';
+        html += '<td colspan="2" class="sg_sa2_td_left">एकूण (Total)</td>';
+        html += '<td>' + cfg.totalQ + '</td>';
+        html += '<td>—</td>';
+        html += '<td>' + cfg.marks + '</td>';
+        html += '</tr></tbody></table></div>';
+
+        html += '<div class="sg_sa2_watermark_screen">SmartGuruji</div>';
+        return html;
+      }
+
+      /* ============================================================
+         MASTER RENDER FUNCTION
+         ============================================================ */
+      function sgRender() {
+        const container = document.getElementById('sg_sa2_output_sheet');
+        const cfg = SG_SA2_CONFIGS[sgState.marks];
+        document.getElementById('sg_sa2_paper_badge').textContent = cfg.marks + ' गुण | ' + cfg.totalQ + ' प्रश्न';
+
+        if (!sgState.paper) return;
+
+        if (sgState.activeTab === 'qp') {
+          container.innerHTML = sgRenderQuestionPaper(false);
+        } else if (sgState.activeTab === 'qp_lines') {
+          container.innerHTML = sgRenderQuestionPaper(true);
+        } else if (sgState.activeTab === 'ak') {
+          container.innerHTML = sgRenderAnswerKey();
+        } else if (sgState.activeTab === 'bp') {
+          container.innerHTML = sgRenderBlueprint();
+        }
+      }
+
+      /* ============================================================
+         EVENT LISTENERS
+         ============================================================ */
+      const root = document.getElementById('sg_sa2_sci7_root');
+
+      root.querySelectorAll('.sg_sa2_marks_btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const selected = parseInt(btn.getAttribute('data-marks'), 10);
+          if (selected === sgState.marks) return;
+          sgState.marks = selected;
+
+          root.querySelectorAll('.sg_sa2_marks_btn').forEach(function (b) {
+            b.classList.remove('sg_sa2_active');
+          });
+          btn.classList.add('sg_sa2_active');
+
+          document.getElementById('sg_sa2_time_input').value = SG_SA2_CONFIGS[selected].defaultTime;
+          sgGeneratePaper();
+        });
+      });
+
+      root.querySelectorAll('.sg_sa2_tab_btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          sgState.activeTab = btn.getAttribute('data-tab');
+          root.querySelectorAll('.sg_sa2_tab_btn').forEach(function (b) {
+            b.classList.remove('sg_sa2_active');
+          });
+          btn.classList.add('sg_sa2_active');
+          sgRender();
+        });
+      });
+
+      [
+        'sg_sa2_school_input',
+        'sg_sa2_exam_input',
+        'sg_sa2_year_input',
+        'sg_sa2_date_input',
+        'sg_sa2_time_input'
+      ].forEach(function (id) {
+        document.getElementById(id).addEventListener('input', sgRender);
+      });
+
+      document.getElementById('sg_sa2_btn_generate').addEventListener('click', sgGeneratePaper);
+
+      document.getElementById('sg_sa2_btn_print').addEventListener('click', function () {
+        window.print();
+      });
+
+      // Initial Load
+      sgGeneratePaper();
+    })();
+  </script>
+
 </body>
 </html>
